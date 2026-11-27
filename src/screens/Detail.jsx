@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks'
 import { byId, breadcrumb, areaColor, principleById, lessonOf } from '../data'
-import { state, markSeen, toggleSave, answerQuiz, lessonState } from '../store'
+import { state, markSeen, toggleSave, answerQuiz, lessonState, toggleLearned } from '../store'
 import { Rich, Term, termInfo } from '../components/rich'
 import { VIS, Visual } from '../diagrams/registry'
 import { Icon, WImg, Crumb, Back } from '../components/ui'
@@ -92,8 +92,8 @@ export function Detail ({ id }) {
               <div class="rel">
                 {c.related.map(r => {
                   const rc = byId.value[r]; if (!rc) return null
-                  const seen = !!state.value.seen[r]
-                  return <a key={r} href={'#/t/' + r} class={seen ? '' : 'unseen'}><b style="font-size:14px">{rc.name}</b><small>{seen ? 'già vista' : 'da scoprire'}</small></a>
+                  const seen = !!state.value.learned?.[r]
+                  return <a key={r} href={'#/t/' + r} class={seen ? '' : 'unseen'}><b style="font-size:14px">{rc.name}</b><small>{seen ? 'studiata' : 'da studiare'}</small></a>
                 })}
               </div>
             </section>
@@ -103,11 +103,12 @@ export function Detail ({ id }) {
             <section>
               <h2 class="section-title">Per approfondire</h2>
               <p class="muted" style="margin:0 0 10px;font-size:14.5px;line-height:1.5">Persone e concetti citati in questa scheda. Le parole sottolineate nel testo si possono toccare.</p>
-              <div class="deep">{c.terms.map(t => { const i = termInfo(t); return i && <div key={t} class={'deep-item ' + i.kind}><Term id={t} label={i.name} /><small>{i.kind === 'card' ? (state.value.seen[t] ? 'scheda · già letta' : 'scheda · da leggere') : i.kind === 'gloss' ? 'lessico' : 'in arrivo'}</small></div> })}</div>
+              <div class="deep">{c.terms.map(t => { const i = termInfo(t); return i && <div key={t} class={'deep-item ' + i.kind}><Term id={t} label={i.name} /><small>{i.kind === 'card' ? (state.value.learned?.[t] ? 'scheda · studiata' : 'scheda · da studiare') : i.kind === 'gloss' ? 'lessico' : 'in arrivo'}</small></div> })}</div>
             </section>
           )}
 
           <SelfCheck c={c} />
+          <LearnedCheck id={c.id} />
           <PathNav id={c.id} />
 
           <a class="btn" style="border-color:var(--accent);color:var(--accent)" href={'#/mappa/' + c.id}><Icon.map s={18} />Vedi sulla mappa</a>
@@ -158,11 +159,25 @@ function PathNav ({ id }) {
   return (
     <section class="card" style="padding:14px 16px;display:flex;flex-direction:column;gap:10px">
       <div class="crumb" style="display:block">percorso · {m.title} · lezione {k + 1} di {m.lessons.length}</div>
-      <div style="font-size:14.5px;color:var(--text-2)">{st === 2 ? 'Lezione completata: letta e verificata.' : st === 1 ? 'Letta. Rispondi giusto alle domande qui sopra per completarla.' : ''}</div>
+      <div style="font-size:14.5px;color:var(--text-2)">{st === 2 ? 'Lezione completata: studiata e verificata.' : st === 1 ? 'Studiata. Rispondi giusto alle domande qui sopra per completarla.' : 'Quando l\'hai capita, metti la spunta qui sopra.'}</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
         {prev ? <a class="btn small" href={'#/t/' + prev.id}>← {byId.value[prev.id]?.name}</a> : <a class="btn small" href={'#/percorso/' + m.id}>Il modulo</a>}
         {next ? <a class="btn small primary" href={'#/t/' + next.id}>{byId.value[next.id]?.name} →</a> : <a class="btn small primary" href={'#/percorso/' + m.id}>Fine modulo →</a>}
       </div>
+    </section>
+  )
+}
+
+// La spunta di fine scheda: segna (o toglie) la scheda come studiata
+function LearnedCheck ({ id }) {
+  const on = !!state.value.learned?.[id]
+  return (
+    <section class={'learned' + (on ? ' on' : '')}>
+      <button class="learned-btn" role="checkbox" aria-checked={on} onClick={() => toggleLearned(id)}>
+        <span class="learned-box" aria-hidden="true">{on ? '✓' : ''}</span>
+        <span><b>{on ? 'Studiata' : 'L\'ho studiata'}</b>
+          <small>{on ? 'Tocca di nuovo per toglierla, se vuoi rileggerla. Ora entra nel quiz e nel ripasso.' : 'Segnala solo quando l\'hai capita: entrerà nel quiz e nel ripasso.'}</small></span>
+      </button>
     </section>
   )
 }

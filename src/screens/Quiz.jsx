@@ -17,7 +17,8 @@ const patch = (p) => save({ ...session.value, ...p })
 const best = () => { try { return +localStorage.getItem('nosce-lampo-best') || 0 } catch (e) { return 0 } }
 
 // ---------- costruzione delle domande (solo schede già viste) ----------
-const seenCards = () => cards.value.filter(c => state.value.seen[c.id])
+// il quiz usa solo le schede che hai segnato come studiate
+const seenCards = () => cards.value.filter(c => state.value.learned?.[c.id])
 const cardQs = (list) => list.flatMap(c => c.quiz.map((x, qi) => ({ t: 'card', key: c.id + ':' + qi, cid: c.id, qi })))
 const withOrder = (it) => ({ ...it, order: shuffle(byId.value[it.cid].quiz[it.qi].options.map((_, i) => i)) })
 
@@ -86,7 +87,7 @@ function view (it) {
   return { c, q: `Da quale idea cardine nasce: ${c.name}?`, opts: it.opts.map(id => ({ k: id, label: principleById.value[id]?.name })), correct: c.principles[0], expl: p?.text }
 }
 
-const ago = (ts) => { const d = Math.floor((Date.now() - ts) / 86400000); return d <= 0 ? 'vista oggi' : d === 1 ? 'vista ieri' : `vista ${d} giorni fa` }
+const ago = (ts) => { const d = Math.floor((Date.now() - ts) / 86400000); return d <= 0 ? 'studiata oggi' : d === 1 ? 'studiata ieri' : `studiata ${d} giorni fa` }
 const Ico = ({ d, c = 'var(--accent)' }) => <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={c} stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={d} /></svg>
 
 // ---------- schermate ----------
@@ -96,10 +97,10 @@ function Home () {
   const areas = (index.value?.areas || []).map(a => ({ a, n: cardQs(seen.filter(c => c.area === a.id)).length })).filter(x => x.n)
   return (
     <main class="scroll hide-sb" style="padding:4px 16px 20px;display:flex;flex-direction:column;gap:10px">
-      <div class="mono muted" style="font-size:13px;letter-spacing:.5px">SCEGLI UNA MODALITÀ · SOLO SULLE {seen.length} SCHEDE CHE HAI VISTO</div>
+      <div class="mono muted" style="font-size:13px;letter-spacing:.5px">SCEGLI UNA MODALITÀ · solo sulle {seen.length} schede che hai segnato come studiate</div>
       {Object.entries(MODES).filter(([, m]) => !m.hidden).map(([id, m]) => {
         const n = available(id); const off = id === 'ripasso' ? cardQs(seen).length === 0 : n === 0
-        const extra = id === 'ripasso' ? (n ? `${Math.min(n, 8)} domande` : 'tutto ripassato') : id === 'lampo' ? (best() ? `record ${best()}` : 'nessun record') : id === 'area' ? `${areas.length} aree` : id === 'errori' ? (n ? `${n} da rifare` : 'nessun errore') : id === 'schema' && !n ? 'servono 4 schede viste' : `${n} domande`
+        const extra = id === 'ripasso' ? (n ? `${Math.min(n, 8)} domande` : 'tutto ripassato') : id === 'lampo' ? (best() ? `record ${best()}` : 'nessun record') : id === 'area' ? `${areas.length} aree` : id === 'errori' ? (n ? `${n} da rifare` : 'nessun errore') : id === 'schema' && !n ? 'servono 4 schede studiate' : `${n} domande`
         return (
           <div key={id}>
             <button class="card mode-tile" disabled={off} aria-expanded={id === 'area' ? pickArea : undefined}
@@ -168,7 +169,7 @@ function Play ({ s }) {
         </span>
       </div>
       {s.mode === 'lampo' ? <Timer s={s} /> : <div class="bar"><div style={{ width: (s.i / s.items.length * 100) + '%', background: 'var(--accent)' }} /></div>}
-      {it.t !== 'schema' && <div class="crumb"><span class="dot" style={{ background: areaColor(v.c) }} />Da: {v.c.name} · {ago(state.value.seen[v.c.id])}</div>}
+      {it.t !== 'schema' && <div class="crumb"><span class="dot" style={{ background: areaColor(v.c) }} />Da: {v.c.name} · {ago(state.value.learned?.[v.c.id])}</div>}
       <h2 style="margin:0;font-family:var(--sans);font-size:20px;line-height:1.35;font-weight:600">{v.q}</h2>
       {v.visual && <div class="quiz-vis"><Visual k={v.visual} mode="auto" /></div>}
       <div style="display:flex;flex-direction:column;gap:8px" role="group" aria-label="Risposte">
@@ -223,13 +224,13 @@ function Result ({ s }) {
 
 export function Quiz () {
   const s = session.value
-  const seenCount = Object.keys(state.value.seen).length
+  const seenCount = Object.keys(state.value.learned || {}).length
   const header = (
     <header style="padding:14px 20px 8px;display:flex;align-items:baseline;justify-content:space-between">
       <h1 style="margin:0;font-family:var(--display);font-size:28px;font-weight:400">Quiz</h1>
     </header>
   )
-  if (!seenCount) return <div class="screen">{header}<div class="empty">Non hai ancora visto nessuna scheda.<br />Scorri il feed: le domande arrivano solo su ciò che conosci.<div style="margin-top:16px"><a class="btn primary" href="#/feed">Vai al feed</a></div></div></div>
+  if (!seenCount) return <div class="screen">{header}<div class="empty">Non hai ancora segnato nessuna scheda come studiata.<br />Alla fine di ogni scheda c'è la spunta «L'ho studiata»: le domande arrivano solo su quelle.<div style="margin-top:16px"><a class="btn primary" href="#/feed">Vai al feed</a></div></div></div>
   return (
     <div class="screen">
       {header}

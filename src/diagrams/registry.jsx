@@ -4,6 +4,7 @@ import * as Ps from './psicologia'
 import * as Sk from './skinner'
 import * as Al from './altre'
 import * as O2 from './ondata2'
+import * as O3 from './ondata3'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -39,6 +40,24 @@ export const VIS = {
   cartesio: vis(O2.Cartesio),
   'test-turing': vis(O2.TestTuring),
   'linguaggio-privato': vis(O2.LinguaggioPrivato),
+  // ondata 3
+  'tre-sguardi': vis(O3.TreSguardi),
+  'memoria-lavoro': vis(O3.MemoriaLavoro),
+  'zona-sviluppo': vis(O3.ZonaSviluppo),
+  attaccamento: vis(O3.Attaccamento),
+  asch: vis(O3.Asch),
+  milgram: vis(O3.Milgram),
+  dissonanza: vis(O3.Dissonanza),
+  euristiche: vis(O3.Euristiche),
+  motivazione: vis(O3.Motivazione),
+  freud: vis(O3.Freud),
+  cultura: vis(O3.Cultura),
+  'sapir-whorf': vis(O3.SapirWhorf),
+  hume: vis(O3.Hume),
+  stoicismo: vis(O3.Stoicismo),
+  'etica-virtu': vis(O3.EticaVirtu),
+  utilitarismo: vis(O3.Utilitarismo),
+  'kant-imperativo': vis(O3.KantImperativo),
 }
 
 export function Visual ({ k, mode }) {

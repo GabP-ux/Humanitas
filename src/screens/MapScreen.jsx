@@ -150,11 +150,11 @@ function Graph ({ selected, onSelect }) {
           })}
           {nodes.map(n => {
             const p = pos[n.id]; const sel = n.id === selected
-            const seen = n.kind === 'principle' || !!state.value.seen[n.id]
+            const seen = n.kind === 'principle' || !!state.value.learned?.[n.id]
             const color = n.kind === 'principle' ? 'var(--text)' : (areaById.value[n.area]?.color || 'var(--gold)')
             return (
               <g key={n.id} class={'node ' + n.kind + (sel ? ' sel' : '')} transform={`translate(${p.x - n.w / 2} ${p.y - n.h / 2})`}
-                role="button" tabIndex={0} aria-label={n.label + (n.kind === 'card' ? (seen ? ', vista' : ', da scoprire') : ', idea cardine')} aria-pressed={sel}
+                role="button" tabIndex={0} aria-label={n.label + (n.kind === 'card' ? (seen ? ', studiata' : ', da studiare') : ', idea cardine')} aria-pressed={sel}
                 onClick={() => { if (!moved.current) onSelect(n.id) }} onKeyDown={(e) => { if (e.key === 'Enter') onSelect(n.id) }}>
                 {sel && <rect class="sel-ring" x="-6" y="-6" width={n.w + 12} height={n.h + 12} rx={n.h / 2 + 6} fill="none" stroke="var(--accent)" stroke-width="3" />}
                 <g class={n.kind === 'principle' ? 'lab' : null}>
@@ -182,14 +182,14 @@ function Graph ({ selected, onSelect }) {
 function Sheet ({ id }) {
   const c = byId.value[id]; const p = principleById.value[id]
   if (c) {
-    const seen = !!state.value.seen[c.id]
+    const seen = !!state.value.learned?.[c.id]
     return (
       <section class="sheet" aria-live="polite">
         <div class="grab" />
         <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
           <div style="min-width:0">
             <div style="font-family:var(--display);font-size:22px;font-weight:400">{c.name}</div>
-            <div class="mono muted" style="font-size:13px;text-transform:uppercase">{subById.value[c.sub]?.name} · {seen ? 'vista' : 'da scoprire'}</div>
+            <div class="mono muted" style="font-size:13px;text-transform:uppercase">{subById.value[c.sub]?.name} · {seen ? 'studiata' : 'da studiare'}</div>
           </div>
           <a class="btn primary small" href={'#/t/' + c.id} style="flex-shrink:0">Apri scheda</a>
         </div>
@@ -219,14 +219,14 @@ function Areas () {
       <div class="mono muted" style="font-size:13px;letter-spacing:.5px">DISCIPLINE E SCUOLE DI PENSIERO</div>
       {index.value.areas.map(a => {
         const list = cards.value.filter(c => c.area === a.id)
-        const seen = list.filter(c => state.value.seen[c.id]).length
+        const seen = list.filter(c => state.value.learned?.[c.id]).length
         const subs = index.value.subs.filter(s => s.area === a.id)
         const isOpen = open === a.id
         return (
           <div key={a.id} class="card area-card" style={isOpen ? `border-color:${a.color}` : ''}>
             <button onClick={() => setOpen(isOpen ? null : a.id)} aria-expanded={isOpen} style="all:unset;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px">
               <span style="display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600"><span class="dot" style={{ width: '10px', height: '10px', background: a.color }} />{a.name}</span>
-              <span class="mono muted" style="font-size:13px">{list.length ? `${seen}/${list.length} VISTE` : 'IN ARRIVO'}</span>
+              <span class="mono muted" style="font-size:13px">{list.length ? `${seen}/${list.length} STUDIATE` : 'IN ARRIVO'}</span>
             </button>
             {list.length > 0 && <div class="bar"><div style={{ width: (seen / list.length * 100) + '%', background: a.color }} /></div>}
             {isOpen && subs.map(s => {
@@ -234,7 +234,7 @@ function Areas () {
               return (
                 <div key={s.id} style="display:flex;flex-direction:column;gap:6px">
                   <div class="mono muted" style="font-size:13px;text-transform:uppercase">› {s.name}</div>
-                  <div class="chips">{sl.map(c => <a key={c.id} href={'#/t/' + c.id} class="chip" style={'text-decoration:none;' + (state.value.seen[c.id] ? `border-color:${a.color}55;color:var(--text)` : 'border-style:dashed;background:transparent')}>{c.name}</a>)}</div>
+                  <div class="chips">{sl.map(c => <a key={c.id} href={'#/t/' + c.id} class="chip" style={'text-decoration:none;' + (state.value.learned?.[c.id] ? `border-color:${a.color}55;color:var(--text)` : 'border-style:dashed;background:transparent')}>{c.name}</a>)}</div>
                 </div>
               )
             })}

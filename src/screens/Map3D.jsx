@@ -110,7 +110,7 @@ export function Map3D ({ selected, onSelect }) {
     const order = data.nodes.filter(n => pr[n.id]).sort((m, n) => pr[n.id].d - pr[m.id].d)
     const out = []
     for (const n of order) {
-      const q = pr[n.id], isP = n.kind === 'principle', seen = isP || !!state.value.seen[n.id]
+      const q = pr[n.id], isP = n.kind === 'principle', seen = isP || !!state.value.learned?.[n.id]
       const col = isP ? '#F5EBD6' : data.color[n.id]
       const fade = clamp(1.5 - q.d / (c.dist * 1.25), 0.25, 1)
       const r = clamp((isP ? 7 : 4.2) * q.f * 1.6, 1.6, isP ? 14 : 9)

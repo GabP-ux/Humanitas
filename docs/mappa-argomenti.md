@@ -2,12 +2,12 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**30 schede scritte su 83.**
+**47 schede scritte su 83.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
 
-- ⏳ ondata 3 · **Tre sguardi sull'essere umano** — Che cosa studiano psicologia, antropologia e filosofia, e in che cosa si differenziano.
+- ✅ **Tre sguardi sull'essere umano** — La stessa domanda, tre modi diversi di rispondere
 - ✅ **Il metodo sperimentale** — Come si scopre se un'idea sulla mente è vera? Si progetta un esperimento
 - ⏳ ondata 4 · **Nasce la psicologia** — Wundt apre il primo laboratorio nel 1879: la mente si studia con esperimenti e introspezione.
 - ✅ **L'osservazione partecipante** — Per capire una cultura bisogna viverci dentro
@@ -38,7 +38,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Eventi privati e pensiero** — Pensare è parlare a se stessi? Il comportamentismo e il pensiero
 - ✅ **Psicologia cognitiva** — Riaprire la scatola nera: la mente come elaboratore di informazioni
 - ⏳ ondata 4 · **La Gestalt** — Il tutto è diverso dalla somma delle parti: come il cervello organizza ciò che percepisce.
-- ⏳ ondata 3 · **La memoria di lavoro** — Il «banco di lavoro» della mente: pochi elementi, tenuti attivi mentre pensiamo.
+- ✅ **La memoria di lavoro** — Il piccolo banco di lavoro della mente
 - ⏳ ondata 4 · **L'attenzione** — Un filtro con capacità limitata: il cocktail party, il gorilla invisibile.
 - ✅ **Il test di Turing** — Se non riesci a distinguerla da una persona, la macchina pensa?
 - ✅ **La stanza cinese** — Rispondere bene in cinese senza capirne una parola
@@ -52,24 +52,24 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Chomsky e la grammatica universale** — Come fa un bambino a imparare una lingua in pochi anni, senza lezioni?
 - ✅ **Vygotskij e il linguaggio interiore** — Prima parliamo con gli altri, poi con noi stessi: così nasce il pensiero
 - ✅ **Wittgenstein e il linguaggio privato** — Può esistere una lingua che capisce solo chi la parla?
-- ⏳ ondata 3 · **La lingua cambia il pensiero?** — L'ipotesi della relatività linguistica e che cosa ne resta oggi.
+- ✅ **La lingua cambia il pensiero?** — Parlare una lingua diversa fa vedere il mondo in modo diverso?
 - ⏳ ondata 4 · **Significante e significato** — Saussure: la lingua come sistema di segni, punto di partenza dello strutturalismo.
 
 ## 5. Come cresciamo
 *Come cambiano il pensiero e i legami dall'infanzia all'età adulta?*
 
 - ✅ **Gli stadi di Piaget** — I bambini non sono adulti in miniatura: pensano in un altro modo
-- ⏳ ondata 3 · **La zona di sviluppo prossimale** — Ciò che un bambino sa fare con un aiuto oggi, domani lo farà da solo.
-- ⏳ ondata 3 · **L'attaccamento** — Bowlby e la «strange situation» di Ainsworth: il legame che dà sicurezza.
+- ✅ **La zona di sviluppo prossimale** — Ciò che oggi sai fare con un aiuto, domani lo farai da solo
+- ✅ **L'attaccamento** — Il legame che fa sentire al sicuro, e da cui si parte per esplorare
 - ⏳ ondata 5 · **Le fasi della vita** — Erikson: otto crisi psicosociali dalla fiducia di base all'integrità.
 - ⏳ ondata 4 · **Natura e cultura** — Geni o ambiente? Gemelli, adozioni e perché la domanda va posta in un altro modo.
 
 ## 6. Noi e gli altri
 *Quanto il comportamento dipende dalla situazione e dalle persone intorno?*
 
-- ⏳ ondata 3 · **Il conformismo** — Asch: dare una risposta sbagliata pur di non andare contro il gruppo.
-- ⏳ ondata 3 · **L'obbedienza all'autorità** — Milgram: fin dove si arriva se qualcuno in camice dice di continuare.
-- ⏳ ondata 3 · **La dissonanza cognitiva** — Festinger: quando azioni e convinzioni non tornano, cambiamo le convinzioni.
+- ✅ **Il conformismo** — Diresti una cosa palesemente sbagliata pur di non andare contro il gruppo?
+- ✅ **L'obbedienza all'autorità** — Fin dove arriva una persona comune se qualcuno in camice le dice di continuare?
+- ✅ **La dissonanza cognitiva** — Quando fai qualcosa contro ciò che pensi, spesso cambi ciò che pensi
 - ⏳ ondata 4 · **L'effetto spettatore** — Più persone guardano, meno è probabile che qualcuno aiuti.
 - ⏳ ondata 4 · **L'errore fondamentale di attribuzione** — Spieghiamo gli altri con il carattere e noi stessi con la situazione.
 - ⏳ ondata 5 · **L'esperimento della prigione di Stanford** — Un esperimento famosissimo e molto criticato: che cosa dimostra davvero.
@@ -77,7 +77,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 ## 7. Che cos'è una cultura
 *Che cosa tiene insieme una società, e come si capisce un modo di vivere diverso dal proprio?*
 
-- ⏳ ondata 3 · **Che cos'è la cultura** — Tylor (1871) e le definizioni successive: tutto ciò che si apprende vivendo in società.
+- ✅ **Che cos'è la cultura** — Tutto ciò che impariamo vivendo insieme agli altri
 - ✅ **Relativismo culturale** — Non giudicare un'usanza con il metro della propria cultura
 - ✅ **Il dono** — Nessun regalo è davvero gratis: dare, ricevere, ricambiare
 - ✅ **Riti di passaggio** — Separazione, soglia, ritorno: come le società segnano i cambiamenti
@@ -91,8 +91,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 ## 8. Come decidiamo
 *Siamo razionali? Che cosa ci motiva davvero?*
 
-- ⏳ ondata 3 · **Euristiche e bias** — Kahneman e Tversky: scorciatoie mentali utili che a volte sbagliano in modo prevedibile.
-- ⏳ ondata 3 · **Motivazione intrinseca ed estrinseca** — Deci e Ryan: quando un premio può far passare la voglia (e quando no).
+- ✅ **Euristiche e bias** — Scorciatoie mentali che funzionano quasi sempre, e sbagliano in modo prevedibile
+- ✅ **Motivazione intrinseca ed estrinseca** — Quando un premio può far passare la voglia di fare una cosa
 - ⏳ ondata 4 · **Pensiero veloce e lento** — Due modi di pensare: intuitivo e automatico, oppure lento e controllato.
 - ⏳ ondata 4 · **La piramide dei bisogni** — Maslow: un modello famosissimo, utile da conoscere insieme ai suoi limiti.
 - ⏳ ondata 5 · **L'avversione alle perdite** — Perdere 100 euro pesa più che guadagnarli: la teoria del prospetto.
@@ -100,9 +100,9 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 ## 9. Il bene e il giusto
 *Come si decide che cosa è giusto fare?*
 
-- ⏳ ondata 3 · **L'etica delle virtù** — Aristotele: diventare buoni con l'abitudine, cercando il giusto mezzo.
-- ⏳ ondata 3 · **L'utilitarismo** — Bentham e Mill: è giusto ciò che produce più felicità per più persone.
-- ⏳ ondata 3 · **L'imperativo categorico** — Kant: agire solo secondo regole che vorresti valessero per tutti.
+- ✅ **L'etica delle virtù** — Non che cosa devo fare, ma che persona voglio diventare
+- ✅ **L'utilitarismo** — È giusto ciò che produce più felicità per più persone
+- ✅ **L'imperativo categorico** — Agisci solo come vorresti che agissero tutti
 - ⏳ ondata 4 · **Il dilemma del carrello** — Deviare un tram per salvare cinque persone: che cosa ci dicono le nostre intuizioni.
 - ⏳ ondata 4 · **Il contratto sociale** — Hobbes, Locke, Rousseau: perché accettiamo leggi e governi.
 - ⏳ ondata 5 · **Il velo d'ignoranza** — Rawls: scegliere le regole della società senza sapere chi saremo.
@@ -110,8 +110,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 ## 10. Libertà e identità
 *Siamo liberi? Chi siamo, e come possiamo cambiare?*
 
-- ⏳ ondata 3 · **Freud e l'inconscio** — Es, Io e Super-io: la psicoanalisi, la sua influenza e le critiche che riceve.
-- ⏳ ondata 3 · **Lo stoicismo** — Distinguere ciò che dipende da noi da ciò che non dipende: un'idea antica dietro la terapia moderna.
+- ✅ **Freud e l'inconscio** — Gran parte della mente lavora dove non la vediamo
+- ✅ **Lo stoicismo** — Distinguere ciò che dipende da noi da ciò che non dipende da noi
 - ⏳ ondata 4 · **Libero arbitrio e determinismo** — Se ogni azione ha una causa, siamo ancora liberi? Anche Skinner ha detto la sua.
 - ⏳ ondata 4 · **La terapia cognitivo-comportamentale** — Pensieri, emozioni e comportamenti che si influenzano: come funziona una delle terapie più studiate.
 - ⏳ ondata 4 · **I cinque grandi tratti** — Il modello più usato per descrivere la personalità.
@@ -128,7 +128,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 ## 12. Come sappiamo che è vero
 *Che cosa rende una conoscenza affidabile, e quando la scienza cambia idea?*
 
-- ⏳ ondata 3 · **Il problema dell'induzione** — Hume: perché il sole sorgerà domani? Abitudine, causa ed effetto.
+- ✅ **Hume e il problema dell'induzione** — Perché sei sicuro che domani il sole sorgerà?
 - ⏳ ondata 4 · **La logica di Aristotele** — Il sillogismo: la prima teoria di come si ragiona correttamente.
 - ⏳ ondata 4 · **La falsificabilità** — Popper: una teoria è scientifica se può essere smentita dai fatti.
 - ⏳ ondata 4 · **Le rivoluzioni scientifiche** — Kuhn: i paradigmi e i momenti in cui una disciplina cambia modo di vedere.

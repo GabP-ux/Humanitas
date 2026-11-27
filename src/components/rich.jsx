@@ -22,7 +22,7 @@ export const termInfo = (id) => {
 export function Term ({ id, label }) {
   const c = byId.value[id]
   if (c) {
-    const seen = !!state.value.seen[id]
+    const seen = !!state.value.learned?.[id]
     return <a class={'term card-term' + (seen ? '' : ' new')} href={'#/t/' + id}>{label || c.name}</a>
   }
   return <button class="term gloss-term" onClick={(e) => { e.preventDefault(); termOpen.value = id }} aria-haspopup="dialog">{label || id}</button>

@@ -5,7 +5,8 @@ import { signal, effect } from '@preact/signals'
 const KEY = 'nosce-stato-v1'
 
 const empty = () => ({
-  seen: {},          // id scheda -> timestamp della prima visione
+  seen: {},          // id scheda -> timestamp della prima visione (ordine del feed)
+  learned: {},       // id scheda -> timestamp di quando l'hai segnata come studiata (la spunta)
   saved: {},         // id scheda -> { folder: id cartella | null, at }
   folders: [],       // [{ id, name }]
   quiz: {},          // "idScheda:indice" -> { box, due }
@@ -39,6 +40,10 @@ export const markSeen = (id) => {
   if (state.value.seen[id]) return
   update(s => { s.seen[id] = Date.now() })
 }
+
+// La spunta «studiata»: la metti tu alla fine della scheda, e la puoi togliere per rileggerla
+export const toggleLearned = (id) => update(s => { s.learned = s.learned || {}; if (s.learned[id]) delete s.learned[id]; else s.learned[id] = Date.now() })
+export const isLearned = (id) => !!state.value.learned?.[id]
 
 export const isSaved = (id) => !!state.value.saved[id]
 
@@ -74,9 +79,9 @@ export const deleteFolder = (id) => update(s => {
 // in una scatola che torna dopo più giorni; una sbagliata la riporta all'inizio.
 const DAYS = [0, 1, 3, 7, 16, 35]
 const DAY = 86400000
-// Stato di una lezione del percorso: 0 da leggere · 1 letta · 2 letta e verificata (tutte le domande giuste almeno una volta)
+// Stato di una lezione del percorso: 0 da studiare · 1 studiata (spunta) · 2 studiata e verificata (tutte le domande giuste almeno una volta)
 export const lessonState = (card) => {
-  if (!card || !state.value.seen[card.id]) return 0
+  if (!card || !state.value.learned?.[card.id]) return 0
   return card.quiz.every((_, i) => state.value.quiz[card.id + ':' + i]?.ok) ? 2 : 1
 }
 

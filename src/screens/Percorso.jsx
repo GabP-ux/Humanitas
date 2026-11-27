@@ -20,7 +20,7 @@ function nextLesson () {
 
 const Mark = ({ s, planned: p }) => p
   ? <span class="ls pl" aria-label="in arrivo">…</span>
-  : <span class={'ls s' + s} aria-label={['da leggere', 'letta', 'completata'][s]}>{s === 2 ? '✓' : s === 1 ? '•' : ''}</span>
+  : <span class={'ls s' + s} aria-label={['da studiare', 'studiata', 'studiata e verificata'][s]}>{s === 2 ? '✓' : s === 1 ? '•' : ''}</span>
 
 function Home () {
   const mods = modules.value
@@ -32,9 +32,9 @@ function Home () {
       {nx && <a class="card mod" href={'#/t/' + nx.l.id} style="border-color:var(--accent)">
         <span class="crumb" style="display:block">continua · {nx.m.title}</span>
         <span style="font-family:var(--display);font-size:24px;line-height:1.15">{byId.value[nx.l.id]?.name}</span>
-        <span class="btn primary" style="align-self:flex-start">Leggi la lezione →</span>
+        <span class="btn primary" style="align-self:flex-start">Vai alla lezione →</span>
       </a>}
-      <div class="mono muted" style="font-size:13.5px">{all.read} lette · {all.done} verificate · {all.total} pronte · {all.soon} in arrivo</div>
+      <div class="mono muted" style="font-size:13.5px">{all.read} studiate · {all.done} verificate · {all.total} pronte · {all.soon} in arrivo</div>
       {mods.map((m, n) => {
         const p = progress(m)
         return (
@@ -47,7 +47,7 @@ function Home () {
               </span>
             </span>
             <div class="bar"><div style={{ width: (p.total ? p.read / p.total * 100 : 0) + '%', background: 'var(--accent)' }} /></div>
-            <span class="mono muted" style="font-size:13px">{p.read}/{p.total} lette{p.done ? ` · ${p.done} verificate` : ''}{p.soon ? ` · ${p.soon} in arrivo` : ''}</span>
+            <span class="mono muted" style="font-size:13px">{p.read}/{p.total} studiate{p.done ? ` · ${p.done} verificate` : ''}{p.soon ? ` · ${p.soon} in arrivo` : ''}</span>
           </a>
         )
       })}
@@ -60,7 +60,7 @@ function Module ({ id }) {
   const n = mods.findIndex(m => m.id === id); const m = mods[n]
   if (!m) return <div class="empty">Modulo non trovato.</div>
   const p = progress(m)
-  const seenIds = ready(m).map(l => l.id).filter(x => state.value.seen[x])
+  const seenIds = ready(m).map(l => l.id).filter(x => state.value.learned?.[x])
   return (
     <main class="scroll hide-sb" style="padding:4px 16px 24px;display:flex;flex-direction:column;gap:14px">
       <section class="card detail-head">
@@ -85,7 +85,7 @@ function Module ({ id }) {
       </div>
       <div class="card" style="padding:14px 16px;display:flex;flex-direction:column;gap:10px">
         <b style="font-size:16px">Verifica del modulo</b>
-        <span style="font-size:14.5px;color:var(--text-2);line-height:1.45">{seenIds.length ? `Domande sulle lezioni che hai letto (${seenIds.length}). Le sbagliate tornano nel ripasso.` : 'Leggi almeno una lezione per sbloccare la verifica.'}</span>
+        <span style="font-size:14.5px;color:var(--text-2);line-height:1.45">{seenIds.length ? `Domande sulle lezioni che hai segnato come studiate (${seenIds.length}). Le sbagliate tornano nel ripasso.` : 'Segna almeno una lezione come studiata (la spunta in fondo alla scheda) per sbloccare la verifica.'}</span>
         <button class="btn primary" disabled={!seenIds.length} onClick={() => { start('modulo', { ids: seenIds, title: m.title }); route('quiz') }}>Inizia la verifica</button>
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">

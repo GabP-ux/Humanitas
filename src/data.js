@@ -27,4 +27,19 @@ export const breadcrumb = (c) => {
   const a = areaById.value[c.area]; const s = subById.value[c.sub]
   return [a?.name, s?.name].filter(Boolean).join(' › ')
 }
-export const areaColor = (c) => areaById.value[c.area]?.color || '#F0B44C'
+export const areaColor = (c) => areaById.value[c.area]?.color || '#8A5E0E'
+
+// Percorso e lessico
+export const modules = computed(() => index.value?.modules || [])
+export const planned = computed(() => index.value?.planned || {})
+export const glossary = computed(() => index.value?.glossary || {})
+// testo senza i segni dei collegamenti [[id|parola]]
+export const plain = (t) => (t || '').replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, (m, id, lab) => lab || id)
+// modulo e posizione di una scheda nel percorso
+export const lessonOf = (id) => {
+  for (const m of modules.value) {
+    const k = m.lessons.findIndex(l => l.id === id)
+    if (k >= 0) return { m, k }
+  }
+  return null
+}

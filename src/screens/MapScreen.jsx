@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState, useEffect } from 'preact/hooks'
-import { cards, byId, principleById, areaById, subById, index } from '../data'
+import { cards, byId, principleById, areaById, subById, index, plain } from '../data'
 import { state } from '../store'
 import { routeReplace } from '../router'
 import { graphData, simulate, declutter, clusters, clusterColor } from './mapLayout'
@@ -193,7 +193,7 @@ function Sheet ({ id }) {
           </div>
           <a class="btn primary small" href={'#/t/' + c.id} style="flex-shrink:0">Apri scheda</a>
         </div>
-        <p style="margin:0;font-size:14.5px;line-height:1.45;color:var(--text-2)">{c.short.split('. ')[0]}.</p>
+        <p style="margin:0;font-size:14.5px;line-height:1.45;color:var(--text-2)">{plain(c.short).split('. ')[0]}.</p>
       </section>
     )
   }

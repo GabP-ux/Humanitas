@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks'
-import { cards, breadcrumb, areaColor } from '../data'
+import { cards, breadcrumb, areaColor, plain } from '../data'
 import { state, markSeen, toggleSave } from '../store'
 import { VIS, Visual } from '../diagrams/registry'
 import { Icon, WImg, Crumb, ReadingPrefs } from '../components/ui'
@@ -38,7 +38,7 @@ function FeedItem ({ c, next, onSaved }) {
         {hasVis
           ? <Visual k={c.diagram} mode="auto" />
           : img && <WImg src={img.src} alt={img.cap} class="feed-photo" style={img.fit === 'contain' ? `object-fit:contain;background:${img.bg};padding:10px` : ''} />}
-        <p>{c.short}</p>
+        <p>{plain(c.short)}</p>
         <div class="chips">{c.uses.slice(0, 4).map(u => <span class="chip" key={u}>{u}</span>)}</div>
         <div style="margin-top:auto;display:flex;flex-direction:column;gap:10px">
           <a class="btn primary" href={'#/t/' + c.id}>Leggi la scheda <Icon.arrow /></a>

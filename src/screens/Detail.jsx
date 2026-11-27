@@ -1,6 +1,7 @@
-import { useEffect } from 'preact/hooks'
-import { byId, breadcrumb, areaColor, principleById } from '../data'
-import { state, markSeen, toggleSave } from '../store'
+import { useEffect, useState } from 'preact/hooks'
+import { byId, breadcrumb, areaColor, principleById, lessonOf } from '../data'
+import { state, markSeen, toggleSave, answerQuiz, lessonState } from '../store'
+import { Rich, Term, termInfo } from '../components/rich'
 import { VIS, Visual } from '../diagrams/registry'
 import { Icon, WImg, Crumb, Back } from '../components/ui'
 
@@ -25,7 +26,7 @@ export function Detail ({ id }) {
             <Crumb color={areaColor(c)} text={breadcrumb(c)} />
             <h1>{c.name}</h1>
             {c.aka && <div class="muted" style="font-size:15px;font-style:italic">{c.aka}</div>}
-            <p class="lead">{c.short}</p>
+            <p class="lead"><Rich t={c.short} /></p>
           </section>
 
           {v && (v.interactive
@@ -35,7 +36,7 @@ export function Detail ({ id }) {
           <section>
             <h2 class="section-title">Spiegazione</h2>
             <div style="display:flex;flex-direction:column;gap:12px">
-              {c.steps.map((s, i) => <div class="step" key={i}><span class="n">{i + 1}</span><p>{s}</p></div>)}
+              {c.steps.map((s, i) => <div class="step" key={i}><span class="n">{i + 1}</span><p><Rich t={s} /></p></div>)}
               {c.formula && <div class="card formula" style="border-radius:14px">{c.formula}</div>}
             </div>
           </section>
@@ -58,12 +59,12 @@ export function Detail ({ id }) {
             <section>
               <h2 class="section-title">Sviluppi, varianti e critiche</h2>
               <div style="display:flex;flex-direction:column;gap:8px">
-                {c.variants.map(v => <div class="card variant" key={v.name}><b>{v.name}</b><span>{v.text}</span></div>)}
+                {c.variants.map(v => <div class="card variant" key={v.name}><b>{v.name}</b><span><Rich t={v.text} /></span></div>)}
               </div>
             </section>
           )}
 
-          {c.note && <div class="card" style="padding:12px 14px;border-radius:14px;font-size:14.5px;line-height:1.5;color:var(--text-2);border-color:var(--gold);background:var(--note-bg)"><b style="color:var(--gold)">Da sapere · </b>{c.note}</div>}
+          {c.note && <div class="card" style="padding:12px 14px;border-radius:14px;font-size:14.5px;line-height:1.5;color:var(--text-2);border-color:var(--gold);background:var(--note-bg)"><b style="color:var(--gold)">Da sapere · </b><Rich t={c.note} /></div>}
 
           {c.uses.length > 0 && (
             <section>
@@ -98,6 +99,17 @@ export function Detail ({ id }) {
             </section>
           )}
 
+          {c.terms?.length > 0 && (
+            <section>
+              <h2 class="section-title">Per approfondire</h2>
+              <p class="muted" style="margin:0 0 10px;font-size:14.5px;line-height:1.5">Persone e concetti citati in questa scheda. Le parole sottolineate nel testo si possono toccare.</p>
+              <div class="deep">{c.terms.map(t => { const i = termInfo(t); return i && <div key={t} class={'deep-item ' + i.kind}><Term id={t} label={i.name} /><small>{i.kind === 'card' ? (state.value.seen[t] ? 'scheda · già letta' : 'scheda · da leggere') : i.kind === 'gloss' ? 'lessico' : 'in arrivo'}</small></div> })}</div>
+            </section>
+          )}
+
+          <SelfCheck c={c} />
+          <PathNav id={c.id} />
+
           <a class="btn" style="border-color:var(--accent);color:var(--accent)" href={'#/mappa/' + c.id}><Icon.map s={18} />Vedi sulla mappa</a>
           <div style="font-size:13.5px;color:var(--muted);border-top:1px solid var(--line-soft);padding-top:14px">
             Testo basato su: <a href={c.source.url} target="_blank" rel="noopener">{c.source.title}</a>
@@ -105,5 +117,52 @@ export function Detail ({ id }) {
         </div>
       </main>
     </div>
+  )
+}
+
+// Mettiti alla prova: le domande della scheda, subito dopo averla letta
+function SelfCheck ({ c }) {
+  const [picked, setPicked] = useState({})
+  useEffect(() => setPicked({}), [c.id])
+  return (
+    <section>
+      <h2 class="section-title">Mettiti alla prova</h2>
+      <div style="display:flex;flex-direction:column;gap:18px">
+        {c.quiz.map((q, qi) => {
+          const p = picked[qi]; const ans = p !== undefined
+          return (
+            <div key={c.id + qi} style="display:flex;flex-direction:column;gap:8px">
+              <div style="font-weight:600;font-size:16px;line-height:1.4">{q.q}</div>
+              {q.options.map((o, k) => {
+                const cls = !ans ? '' : k === q.correct ? 'right' : k === p ? 'wrong' : 'dim'
+                return <button key={k} class={'opt ' + cls} aria-disabled={ans} onClick={() => { if (ans) return; setPicked({ ...picked, [qi]: k }); answerQuiz(c.id + ':' + qi, k === q.correct) }}>{o}</button>
+              })}
+              {ans && <div class="step-note" role="status"><b style={{ color: p === q.correct ? 'var(--ok)' : 'var(--danger)' }}>{p === q.correct ? 'Esatto. ' : 'Non proprio. '}</b>{q.expl}</div>}
+            </div>
+          )
+        })}
+      </div>
+    </section>
+  )
+}
+
+// Posizione della scheda nel percorso, con lezione precedente e successiva
+function PathNav ({ id }) {
+  const where = lessonOf(id)
+  if (!where) return null
+  const { m, k } = where
+  const ready = m.lessons.filter(l => !l.planned)
+  const pos = ready.findIndex(l => l.id === id)
+  const prev = ready[pos - 1], next = ready[pos + 1]
+  const st = lessonState(byId.value[id])
+  return (
+    <section class="card" style="padding:14px 16px;display:flex;flex-direction:column;gap:10px">
+      <div class="crumb" style="display:block">percorso · {m.title} · lezione {k + 1} di {m.lessons.length}</div>
+      <div style="font-size:14.5px;color:var(--text-2)">{st === 2 ? 'Lezione completata: letta e verificata.' : st === 1 ? 'Letta. Rispondi giusto alle domande qui sopra per completarla.' : ''}</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        {prev ? <a class="btn small" href={'#/t/' + prev.id}>← {byId.value[prev.id]?.name}</a> : <a class="btn small" href={'#/percorso/' + m.id}>Il modulo</a>}
+        {next ? <a class="btn small primary" href={'#/t/' + next.id}>{byId.value[next.id]?.name} →</a> : <a class="btn small primary" href={'#/percorso/' + m.id}>Fine modulo →</a>}
+      </div>
+    </section>
   )
 }

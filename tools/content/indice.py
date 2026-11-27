@@ -10,6 +10,10 @@ subs = {
     "analisi-comportamento": ("psicologia", "Analisi del comportamento (Skinner)"),
     "oltre-comportamentismo": ("psicologia", "Oltre il comportamentismo"),
     "eredita": ("psicologia", "Eredità e applicazioni"),
+    "fondamenti": ("psicologia", "Metodi e fondamenti"),
+    "sviluppo": ("psicologia", "Psicologia dello sviluppo"),
+    "linguaggio-psi": ("psicologia", "Psicologia del linguaggio"),
+    "filosofia-linguaggio": ("filosofia", "Filosofia del linguaggio"),
     "antropologia-sociale": ("antropologia", "Antropologia economica e sociale"),
     "antropologia-rito": ("antropologia", "Antropologia del rito"),
     "teoria-metodo": ("antropologia", "Teoria e metodo"),
@@ -18,6 +22,10 @@ subs = {
     "filosofia-mente": ("filosofia", "Filosofia della mente"),
 }
 principles = [
+    {"id": "prove", "name": "Mettere alla prova",
+     "text": "Una conoscenza diventa affidabile quando si espone a verifiche: esperimenti con gruppi di controllo, controesempi, osservazioni ripetute sul campo, dubbi sistematici."},
+    {"id": "sviluppo", "name": "Sviluppo",
+     "text": "La mente non nasce già fatta: pensiero, linguaggio e legami cambiano crescendo, per maturazione e per incontro con gli altri."},
     {"id": "osservabile", "name": "Ciò che si osserva",
      "text": "Una scienza della mente può partire solo da ciò che chiunque può vedere e misurare: stimoli, azioni, conseguenze. È il punto di partenza del comportamentismo e la base di molte discussioni filosofiche su che cosa sia la mente."},
     {"id": "associazione", "name": "Associazione",

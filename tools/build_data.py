@@ -85,13 +85,128 @@ _reg = _reg[_reg.index('export const VIS'):]
 DIAGRAMS = set(_re.findall(r"^\s+'?([a-z0-9-]+)'?:\s*(?:anim|vis|\{)", _reg, _re.M))
 NO_DIAGRAM = []
 
+# ---------------- percorso, lessico e collegamenti nel testo ----------------
+import re
+LINK_RE = re.compile(r"\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]")
+
+
+def build_roadmap(percorso, ids):
+    """Moduli con lezioni: le schede scritte diventano {id}, quelle da scrivere {id,title,line,wave}."""
+    errors, mods, planned, placed = [], [], {}, []
+    for m in percorso.modules:
+        lessons = []
+        for l in m["lessons"]:
+            if isinstance(l, str):
+                if l not in ids:
+                    errors.append(f"[percorso {m['id']}] scheda inesistente: {l}")
+                lessons.append({"id": l})
+                placed.append(l)
+            else:
+                lid, title, line, wave = l
+                if lid in ids:   # scritta nel frattempo: diventa una lezione normale
+                    lessons.append({"id": lid}); placed.append(lid)
+                else:
+                    lessons.append({"id": lid, "title": title, "line": line, "wave": wave, "planned": True})
+                    planned[lid] = {"title": title, "line": line, "wave": wave, "module": m["id"]}
+                    placed.append(lid)
+        mods.append({**{k: m[k] for k in ("id", "title", "question", "intro")}, "lessons": lessons})
+    dup = {x for x in placed if placed.count(x) > 1}
+    if dup:
+        errors.append(f"lezioni ripetute nel percorso: {dup}")
+    missing = [i for i in ids if i not in placed]
+    return mods, planned, errors, missing
+
+
+def autolink(cards, targets, links):
+    """Collega la prima occorrenza di ogni parola chiave in ogni scheda (non a se stessa)."""
+    pats = sorted(links, key=lambda x: -len(x[0]))
+    for c in cards:
+        used = {c["id"]}
+
+        def link_text(t):
+            if not t:
+                return t
+            for phrase, tid in pats:
+                if tid in used or tid not in targets:
+                    continue
+                flags = 0 if phrase[0].isupper() else re.I
+                # niente collegamenti dentro altri collegamenti già messi
+                rx = re.compile(r"(?<![\w\[|])(" + re.escape(phrase) + r")(?![\w\]])", flags)
+                parts = LINK_RE.split(t)
+                # LINK_RE.split restituisce [testo, id, label, testo, id, label, ...]
+                out, done = [], False
+                for k in range(0, len(parts), 3):
+                    seg = parts[k]
+                    if not done:
+                        m = rx.search(seg)
+                        if m:
+                            seg = seg[:m.start()] + f"[[{tid}|{m.group(1)}]]" + seg[m.end():]
+                            done = True
+                    out.append(seg)
+                    if k + 1 < len(parts):
+                        out.append(f"[[{parts[k+1]}|{parts[k+2]}]]" if parts[k + 2] else f"[[{parts[k+1]}]]")
+                if done:
+                    used.add(tid)
+                    t = "".join(out)
+            return t
+        c["short"] = link_text(c["short"])
+        c["steps"] = [link_text(s) for s in c["steps"]]
+        c["variants"] = [{**v, "text": link_text(v["text"])} for v in c["variants"]]
+        c["note"] = link_text(c.get("note"))
+        c["terms"] = []
+        for f in [c["short"], *c["steps"], *[v["text"] for v in c["variants"]], c["note"] or ""]:
+            for tid, _ in LINK_RE.findall(f):
+                if tid not in c["terms"]:
+                    c["terms"].append(tid)
+
+
+def roadmap_md(mods):
+    L = ["# Mappa degli argomenti di Nosce", "",
+         "Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).", ""]
+    tot = done = 0
+    for n, m in enumerate(mods, 1):
+        L += [f"## {n}. {m['title']}", f"*{m['question']}*", ""]
+        for l in m["lessons"]:
+            tot += 1
+            if l.get("planned"):
+                L.append(f"- ⏳ ondata {l['wave']} · **{l['title']}** — {l['line']}")
+            else:
+                done += 1
+                c = BYID[l["id"]]
+                L.append(f"- ✅ **{c['name']}** — {re.sub(LINK_RE, lambda x: x.group(2) or x.group(1), c['hook'])}")
+        L.append("")
+    L.insert(4, f"**{done} schede scritte su {tot}.**\n")
+    return "\n".join(L)
+
+
+BYID = {}
+
 if __name__ == "__main__":
-    import indice
+    import indice, percorso, lessico
     load_content()
     errors, unused = check(indice)
+    ids = [c["id"] for c in lib.CARDS]
+    BYID.update({c["id"]: c for c in lib.CARDS})
+    mods, planned, e2, missing = build_roadmap(percorso, ids)
+    errors += e2
+    pids = {p["id"] for p in indice.principles}
+    gl = {k: {"name": v[0], "text": v[1]} for k, v in lessico.glossary.items()}
+    clash = (set(gl) & (set(ids) | pids | set(planned)))
+    if clash:
+        errors.append(f"voci del lessico con lo stesso id di schede o argomenti: {clash}")
+    targets = set(ids) | set(planned) | set(gl)
+    for phrase, tid in lessico.LINKS:
+        if tid not in targets:
+            errors.append(f"[lessico] collegamento verso destinazione inesistente: {phrase} → {tid}")
+    for c in lib.CARDS:   # collegamenti scritti a mano nel testo
+        for f in [c["short"], *c["steps"], *[v["text"] for v in c["variants"]], c.get("note") or ""]:
+            for tid, _ in LINK_RE.findall(f):
+                if tid not in targets:
+                    errors.append(f"[{c['id']}] collegamento a voce inesistente: {tid}")
     if errors:
         print("ERRORI:", *errors, sep="\n  ")
         sys.exit(1)
+    autolink(lib.CARDS, targets, lessico.LINKS)
     os.makedirs(OUT, exist_ok=True)
     packs = []
     for pid, name in PACKS:
@@ -99,12 +214,18 @@ if __name__ == "__main__":
         json.dump({"pack": pid, "cards": cards}, open(os.path.join(OUT, f"{pid}.json"), "w"), ensure_ascii=False, separators=(",", ":"))
         packs.append({"id": pid, "name": name, "file": f"{pid}.json", "count": len(cards)})
         print(f"{pid}: {len(cards)} schede, {os.path.getsize(os.path.join(OUT, pid + '.json'))} byte")
-    index = {"version": 2, "areas": indice.areas,
+    index = {"version": 3, "areas": indice.areas,
              "subs": [{"id": k, "area": v[0], "name": v[1]} for k, v in indice.subs.items()],
-             "principles": indice.principles, "packs": packs}
+             "principles": indice.principles, "packs": packs,
+             "modules": mods, "planned": planned, "glossary": gl}
     json.dump(index, open(os.path.join(OUT, "index.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+    open(os.path.join(os.path.dirname(__file__), '..', 'docs', 'mappa-argomenti.md'), 'w').write(roadmap_md(mods))
+    links = sum(len(c["terms"]) for c in lib.CARDS)
+    print(f"Percorso: {len(mods)} moduli, {len(ids)} schede scritte, {len(planned)} argomenti da scrivere. Collegamenti nel testo: {links}.")
+    if missing:
+        print("Nota: schede non inserite nel percorso:", ", ".join(missing))
     if NO_DIAGRAM:
         print("Nota: schede ancora senza schema:", ", ".join(NO_DIAGRAM))
     if unused:
-        print("Nota: principi senza schede (non compaiono in mappa):", ", ".join(sorted(unused)))
+        print("Nota: idee cardine senza schede (non compaiono in mappa):", ", ".join(sorted(unused)))
     print("Tutto a posto.")

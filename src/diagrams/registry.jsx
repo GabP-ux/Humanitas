@@ -3,6 +3,7 @@
 import * as Ps from './psicologia'
 import * as Sk from './skinner'
 import * as Al from './altre'
+import * as O2 from './ondata2'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -27,6 +28,17 @@ export const VIS = {
   'tabula-rasa': vis(Al.TabulaRasa),
   'stanza-cinese': vis(Al.StanzaCinese),
   'mente-corpo': vis(Al.MenteCorpo),
+  // ondata 2
+  'metodo-scientifico': vis(O2.MetodoScientifico),
+  'impotenza-appresa': vis(O2.ImpotenzaAppresa),
+  piaget: vis(O2.Piaget),
+  vygotskij: vis(O2.Vygotskij),
+  chomsky: vis(O2.Chomsky),
+  etnografia: vis(O2.Etnografia),
+  socrate: vis(O2.Socrate),
+  cartesio: vis(O2.Cartesio),
+  'test-turing': vis(O2.TestTuring),
+  'linguaggio-privato': vis(O2.LinguaggioPrivato),
 }
 
 export function Visual ({ k, mode }) {

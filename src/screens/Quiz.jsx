@@ -43,6 +43,7 @@ const MODES = {
   area: { name: 'Per area', desc: 'Scegli un argomento e ripassa solo quello.', icon: 'M4 5h7v7H4zM13 5h7v7h-7zM4 14h7v6H4zM13 14h7v6h-7z' },
   schema: { name: 'Indovina dallo schema', desc: 'Guardi lo schema animato e riconosci il concetto.', icon: 'M3 12h4l2-5 4 10 2-5h6' },
   principi: { name: 'Quale idea c\'è sotto?', desc: 'Collega ogni concetto all\'idea cardine da cui nasce.', icon: 'M12 3a6 6 0 0 1 4 10.5V17H8v-3.5A6 6 0 0 1 12 3zM9 21h6' },
+  modulo: { name: 'Verifica del modulo', desc: '', icon: '', hidden: true },
   errori: { name: 'I tuoi errori', desc: 'Solo le domande che l\'ultima volta hai sbagliato.', icon: 'M6 6l12 12M18 6 6 18' }
 }
 
@@ -57,7 +58,7 @@ function available (mode) {
   return 0
 }
 
-function start (mode, opt = {}) {
+export function start (mode, opt = {}) {
   const q = state.value.quiz; const now = Date.now()
   let items = []
   if (mode === 'ripasso') {
@@ -70,6 +71,7 @@ function start (mode, opt = {}) {
     items = shuffle(cardQs(seenCards().filter(c => c.area === opt.area))).slice(0, 10).map(withOrder)
   } else if (mode === 'schema') items = schemaItems()
   else if (mode === 'principi') items = principleItems()
+  else if (mode === 'modulo') items = shuffle(cardQs(seenCards().filter(c => opt.ids.includes(c.id)))).slice(0, 10).map(withOrder)
   else if (mode === 'errori') items = shuffle(cardQs(seenCards()).filter(p => q[p.key]?.wrong)).slice(0, 10).map(withOrder)
   if (!items.length) return
   save({ mode, opt, items, i: 0, picked: null, score: 0, missed: [], done: false, ...(mode === 'lampo' ? { remaining: LAMPO_MS } : {}) })
@@ -95,7 +97,7 @@ function Home () {
   return (
     <main class="scroll hide-sb" style="padding:4px 16px 20px;display:flex;flex-direction:column;gap:10px">
       <div class="mono muted" style="font-size:13px;letter-spacing:.5px">SCEGLI UNA MODALITÀ · SOLO SULLE {seen.length} SCHEDE CHE HAI VISTO</div>
-      {Object.entries(MODES).map(([id, m]) => {
+      {Object.entries(MODES).filter(([, m]) => !m.hidden).map(([id, m]) => {
         const n = available(id); const off = id === 'ripasso' ? cardQs(seen).length === 0 : n === 0
         const extra = id === 'ripasso' ? (n ? `${Math.min(n, 8)} domande` : 'tutto ripassato') : id === 'lampo' ? (best() ? `record ${best()}` : 'nessun record') : id === 'area' ? `${areas.length} aree` : id === 'errori' ? (n ? `${n} da rifare` : 'nessun errore') : id === 'schema' && !n ? 'servono 4 schede viste' : `${n} domande`
         return (
@@ -159,7 +161,7 @@ function Play ({ s }) {
   return (
     <main class="scroll hide-sb" style="padding:4px 16px 20px;display:flex;flex-direction:column;gap:14px">
       <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
-        <span class="mono muted" style="font-size:13px">{m.name.toUpperCase()}{s.mode === 'area' ? ' · ' + areaById.value[s.opt.area]?.name : ''}</span>
+        <span class="mono muted" style="font-size:13px">{m.name}{s.mode === 'area' ? ' · ' + areaById.value[s.opt.area]?.name : s.mode === 'modulo' ? ' · ' + s.opt.title : ''}</span>
         <span style="display:flex;align-items:center;gap:10px">
           <span class="mono muted" style="font-size:13.5px">{s.mode === 'lampo' ? `${s.score} giuste` : `${s.i + 1} di ${s.items.length}`}</span>
           <button class="btn small" onClick={() => sure ? save(null) : setSure(true)}>{sure ? 'Sicuro? Esci' : 'Esci'}</button>
@@ -205,7 +207,7 @@ function Result ({ s }) {
       <div class="card" style="padding:20px;text-align:center;display:flex;flex-direction:column;gap:6px">
         <span class="mono muted" style="font-size:13px">{MODES[s.mode].name.toUpperCase()}</span>
         <div style="font-family:var(--display);font-size:40px">{s.score} / {total}</div>
-        <div style="font-size:13px;color:var(--text-2)">{rec ? 'Nuovo record!' : s.mode === 'ripasso' || s.mode === 'errori' || s.mode === 'area' ? 'Le sbagliate torneranno domani, le giuste tra qualche giorno.' : s.score === total ? 'Tutte giuste!' : 'Ripassa le schede qui sotto e riprova.'}</div>
+        <div style="font-size:13px;color:var(--text-2)">{rec ? 'Nuovo record!' : s.mode === 'ripasso' || s.mode === 'errori' || s.mode === 'area' || s.mode === 'modulo' ? 'Le sbagliate torneranno domani, le giuste tra qualche giorno.' : s.score === total ? 'Tutte giuste!' : 'Ripassa le schede qui sotto e riprova.'}</div>
       </div>
       {missed.length > 0 && <div style="display:flex;flex-direction:column;gap:8px">
         <div class="mono muted" style="font-size:13px">DA RIVEDERE</div>

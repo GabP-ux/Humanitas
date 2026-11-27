@@ -74,11 +74,17 @@ export const deleteFolder = (id) => update(s => {
 // in una scatola che torna dopo più giorni; una sbagliata la riporta all'inizio.
 const DAYS = [0, 1, 3, 7, 16, 35]
 const DAY = 86400000
+// Stato di una lezione del percorso: 0 da leggere · 1 letta · 2 letta e verificata (tutte le domande giuste almeno una volta)
+export const lessonState = (card) => {
+  if (!card || !state.value.seen[card.id]) return 0
+  return card.quiz.every((_, i) => state.value.quiz[card.id + ':' + i]?.ok) ? 2 : 1
+}
+
 export const answerQuiz = (key, correct) => update(s => {
   const cur = s.quiz[key] || { box: 0, due: 0 }
   const box = correct ? Math.min(cur.box + 1, DAYS.length - 1) : 1
   const wait = correct ? DAYS[box] : 1
-  s.quiz[key] = { box, due: Date.now() + wait * DAY, wrong: !correct }   // wrong: l'ultima risposta era sbagliata
+  s.quiz[key] = { box, due: Date.now() + wait * DAY, wrong: !correct, ok: !!(cur.ok || correct) }   // wrong: l'ultima era sbagliata · ok: almeno una volta giusta
 })
 
 // Backup: esporta e importa lo stato in un file

@@ -15,6 +15,8 @@ import { Detail } from './screens/Detail'
 import { MapScreen } from './screens/MapScreen'
 import { Quiz } from './screens/Quiz'
 import { Saved } from './screens/Saved'
+import { Percorso } from './screens/Percorso'
+import { TermSheet } from './components/rich'
 
 function App () {
   if (loadError.value) return <div class="shell"><div class="empty">{loadError.value}<div style="margin-top:16px"><button class="btn primary" onClick={() => location.reload()}>Riprova</button></div></div></div>
@@ -26,8 +28,9 @@ function App () {
   else if (name === 'mappa') screen = <MapScreen focus={params[0]} />
   else if (name === 'quiz') screen = <Quiz />
   else if (name === 'salvati') screen = <Saved />
+  else if (name === 'percorso') screen = <Percorso mod={params[0]} />
   else screen = <Feed />
-  return <div class="shell">{screen}<Nav current={tab} /></div>
+  return <div class="shell">{screen}<Nav current={tab} /><TermSheet /></div>
 }
 
 render(<App />, document.getElementById('app'))

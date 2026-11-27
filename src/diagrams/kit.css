@@ -1,0 +1,33 @@
+/* Colori degli schemi: hanno sempre lo stesso significato (vedi docs/skill-nosce-schemi.md) */
+:root,[data-theme=pergamena]{--d-stim:#2F4A8A;--d-resp:#9A2E1C;--d-plus:#2F6B3E;--d-minus:#8A5E0E;--d-priv:#6A4C9A}
+[data-theme=notte]{--d-stim:#9DB3F0;--d-resp:#F09A84;--d-plus:#8FCB98;--d-minus:#E0B45C;--d-priv:#C3A8F0}
+
+.vis{display:flex;flex-direction:column;gap:10px}
+.k-flow{stroke-dasharray:5 6;animation:kFlow 1.1s linear infinite}
+@keyframes kFlow{to{stroke-dashoffset:-22}}
+.k-ease{transition:opacity .6s ease,transform .9s cubic-bezier(.3,.7,.3,1),fill .6s,stroke .6s}
+.k-swing{transform-box:view-box;animation:kSwing .5s ease-in-out infinite alternate}
+@keyframes kSwing{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+.k-pulse{animation:kPulse .9s ease-out infinite}
+@keyframes kPulse{0%{opacity:.2}50%{opacity:1}100%{opacity:.2}}
+.k-drip{animation:kDrip 1.2s ease-in infinite}
+.k-drip2{animation-delay:.5s}
+@keyframes kDrip{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(14px);opacity:0}}
+.k-blink{animation:kBlink 1.2s ease-in-out infinite}
+@keyframes kBlink{0%,100%{opacity:.25}50%{opacity:1}}
+.k-draw{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);animation:kDraw var(--dur,3s) linear forwards}
+@keyframes kDraw{to{stroke-dashoffset:0}}
+.k-fade-in{animation:kFadeIn .7s ease both}
+@keyframes kFadeIn{from{opacity:0}to{opacity:1}}
+/* senza animazioni il tratto disegnato resta completo */
+[data-motion=off] .k-draw{stroke-dashoffset:0}
+@media (prefers-reduced-motion: reduce){.k-draw{stroke-dashoffset:0}}
+.k-drop{animation:kDrop 1.4s ease-in infinite}
+@keyframes kDrop{0%{transform:translateY(0);opacity:0}10%{opacity:1}80%{transform:translateY(108px);opacity:1}100%{transform:translateY(108px);opacity:0}}
+.k-rot{transform-box:view-box;animation:kRot 14s linear infinite}
+.k-rot-rev{transform-box:view-box;animation:kRot 14s linear infinite reverse}
+@keyframes kRot{to{transform:rotate(360deg)}}
+.k-flicker{animation:kFlicker 1.1s ease-in-out infinite alternate}
+@keyframes kFlicker{from{opacity:.75;transform:scaleY(.94)}to{opacity:1;transform:scaleY(1.04)}}
+.k-slide{animation:kSlide 2.4s ease-in-out infinite alternate}
+@keyframes kSlide{from{transform:translateX(0)}to{transform:translateX(var(--dx,40px))}}

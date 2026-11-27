@@ -1,0 +1,68 @@
+import { useState } from 'preact/hooks'
+import { route } from '../router'
+
+const S = { fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true' }
+export const Icon = {
+  feed: () => <svg width="22" height="22" viewBox="0 0 24 24" {...S}><rect x="5" y="3" width="14" height="18" rx="3" /><path d="M9 8h6M9 12h6M9 16h3" /></svg>,
+  map: (p = {}) => <svg width={p.s || 22} height={p.s || 22} viewBox="0 0 24 24" {...S}><circle cx="6" cy="6" r="2.5" /><circle cx="18" cy="7" r="2.5" /><circle cx="12" cy="18" r="2.5" /><path d="M8.3 7.1l7.3.6M7.2 8.2l3.6 7.6M16.9 9.2l-3.8 6.8" /></svg>,
+  quiz: () => <svg width="22" height="22" viewBox="0 0 24 24" {...S}><circle cx="12" cy="12" r="9" /><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14" /><path d="M12 17.5h.01" /></svg>,
+  bookmark: (p = {}) => <svg width={p.s || 22} height={p.s || 22} viewBox="0 0 24 24" {...S} fill={p.filled ? 'currentColor' : 'none'}><path d="M6 3h12v18l-6-4-6 4z" /></svg>,
+  back: () => <svg width="20" height="20" viewBox="0 0 24 24" {...S} stroke-width="2"><path d="M15 6l-6 6 6 6" /></svg>,
+  arrow: () => <svg width="18" height="18" viewBox="0 0 24 24" {...S} stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>,
+  folder: () => <svg width="20" height="20" viewBox="0 0 24 24" {...S} stroke="var(--accent)"><path d="M4 4.5h6a2 2 0 0 1 2 2V20a1.6 1.6 0 0 0-1.6-1.6H4zM20 4.5h-6a2 2 0 0 0-2 2V20a1.6 1.6 0 0 1 1.6-1.6H20z" /></svg>,
+  plus: () => <svg width="16" height="16" viewBox="0 0 24 24" {...S} stroke-width="2"><path d="M12 5v14M5 12h14" /></svg>,
+  more: () => <svg width="22" height="22" viewBox="0 0 24 24" {...S}><circle cx="5" cy="12" r="1.3" /><circle cx="12" cy="12" r="1.3" /><circle cx="19" cy="12" r="1.3" /></svg>,
+  logo: () => <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" aria-hidden="true"><path d="M2.5 12s3.6-6 9.5-6 9.5 6 9.5 6-3.6 6-9.5 6-9.5-6-9.5-6z" /><circle cx="12" cy="12" r="3" /><circle cx="12" cy="12" r="1" fill="var(--accent)" /></svg>,
+  type: () => <svg width="22" height="22" viewBox="0 0 24 24" {...S}><path d="M3 19 8 5l5 14M4.8 14h6.4M14 19l3.5-9 3.5 9M15.1 16h4.8" /></svg>,
+}
+
+export function Nav ({ current }) {
+  const items = [['feed', 'Feed', Icon.feed], ['mappa', 'Mappa', Icon.map], ['quiz', 'Quiz', Icon.quiz], ['salvati', 'Salvati', Icon.bookmark]]
+  return (
+    <nav class="nav" aria-label="Navigazione principale">
+      {items.map(([k, label, I]) => (
+        <a key={k} href={'#/' + k} aria-current={current === k ? 'page' : undefined}>
+          <span class="pill">{k === 'salvati' ? <I filled={current === k} /> : <I />}</span>{label}
+        </a>
+      ))}
+    </nav>
+  )
+}
+
+// Immagine da Wikimedia: caricamento pigro e riserva se non si carica
+export function WImg ({ src, alt, class: cls, style }) {
+  const [err, setErr] = useState(false)
+  if (err) return <div class={cls} style={(style || '') + ';display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13.5px;text-align:center;padding:8px'} role="img" aria-label={alt}>{alt ? 'Immagine non disponibile' : ''}</div>
+  return <img src={src} alt={alt} class={cls} style={style} loading="lazy" decoding="async" onError={() => setErr(true)} />
+}
+
+export function Crumb ({ color, text }) {
+  return <div class="crumb"><span class="dot" style={{ background: color, boxShadow: `0 0 6px ${color}` }} />{text}</div>
+}
+
+export function Back ({ to = 'feed', label = 'Indietro' }) {
+  return (
+    <button class="btn small" style="border:0;padding:0 8px" onClick={() => history.length > 1 ? history.back() : route(to)}>
+      <Icon.back />{label}
+    </button>
+  )
+}
+
+// Impostazioni di lettura: tema, dimensione del testo, animazioni
+import { prefs, setPref } from '../settings'
+export function ReadingPrefs () {
+  const p = prefs.value
+  const Row = ({ k, label, opts }) => (
+    <div class="pref-row"><span>{label}</span>
+      <div class="seg" role="group" aria-label={label}>{opts.map(([v, l]) => <button key={String(v)} aria-pressed={p[k] === v} onClick={() => setPref(k, v)}>{l}</button>)}</div>
+    </div>)
+  return (
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="font-family:var(--display);font-size:22px">Come preferisci leggere</div>
+      <Row k="theme" label="Carta" opts={[['pergamena', 'Pergamena'], ['notte', 'Lume di candela']]} />
+      <Row k="size" label="Dimensione del testo" opts={[['m', 'Normale'], ['l', 'Grande'], ['xl', 'Molto grande']]} />
+      <Row k="motion" label="Animazioni degli schemi" opts={[[true, 'Attive'], [false, 'Ferme']]} />
+      <p class="muted" style="margin:0;font-size:14px;line-height:1.5">Con le animazioni ferme, ogni schema resta leggibile e puoi avanzare a mano, passo per passo.</p>
+    </div>
+  )
+}

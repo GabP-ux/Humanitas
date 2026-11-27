@@ -1,5 +1,5 @@
 // Percorso di apprendimento: moduli in ordine, lezioni in ordine, verifica di fine modulo.
-import { byId, modules, planned } from '../data'
+import { byId, modules, principleById } from '../data'
 import { state, lessonState } from '../store'
 import { route } from '../router'
 import { Back } from '../components/ui'
@@ -69,6 +69,11 @@ function Module ({ id }) {
         <p style="margin:0;font-size:16px;font-style:italic;color:var(--text-2)">{m.question}</p>
         <p class="lead" style="margin-top:4px">{m.intro}</p>
       </section>
+      {m.threads?.length > 0 && <div style="display:flex;flex-direction:column;gap:8px">
+        <h2 class="section-title" style="margin:6px 0 0">Fili conduttori</h2>
+        <div class="chips">{m.threads.map(t => principleById.value[t] && <a key={t} class="chip" style="text-decoration:none" href={'#/mappa/' + t}>{principleById.value[t].name}</a>)}</div>
+        <p class="muted" style="margin:0;font-size:14px;line-height:1.45">I temi che questo modulo condivide con altre discipline: sulla mappa vedi tutte le schede collegate.</p>
+      </div>}
       <h2 class="section-title" style="margin:6px 0 0">Lezioni</h2>
       <div class="list">
         {m.lessons.map((l, k) => {

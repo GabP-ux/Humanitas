@@ -1,4 +1,4 @@
-# Lessico di Nosce: persone e concetti citati nelle schede che non hanno (o non avranno) una scheda propria.
+# Lessico di Humanitas: persone e concetti citati nelle schede che non hanno (o non avranno) una scheda propria.
 # Toccandoli nel testo si apre una breve definizione.
 #
 # LINKS: le parole che build_data.py collega da solo nel testo delle schede (prima occorrenza per scheda).
@@ -86,6 +86,13 @@ LINKS = [
     ("Festinger", "dissonanza-cognitiva"), ("Milgram", "milgram"), ("Asch", "asch"), ("Bowlby", "attaccamento"), ("Hebb", "hebb"),
     ("Hume", "hume-induzione"), ("Kant", "kant-imperativo"), ("Wundt", "nascita-psicologia"), ("Ekman", "emozioni-base"),
     ("Sartre", "esistenzialismo"), ("Rawls", "velo-ignoranza"), ("Tylor", "cultura"), ("Saussure", "saussure"),
+    ("Dunbar", "cervello-sociale"), ("Mead", "genere-cultura"), ("Loftus", "falsi-ricordi"), ("teoria della mente", "teoria-mente"),
+    ("WEIRD", "psicologia-culturale"), ("Frazer", "magia-scienza-religione"), ("Evans-Pritchard", "magia-scienza-religione"),
+    ("Neanderthal", "evoluzione-umana"), ("Homo sapiens", "evoluzione-umana"), ("neurotrasmettitori", "neuroni-cervello"),
+    ("lobo frontale", "neuroni-cervello"), ("QI", "intelligenza"), ("totem", "sacro-profano"), ("sacro", "sacro-profano"),
+    ("illusione di Müller-Lyer", "sensazione-percezione"), ("parentela", "parentela"), ("esogamia", "parentela"),
+    ("Tajfel", "identita-sociale"), ("Tomasello", "cooperazione"), ("Mary Douglas", "puro-impuro"), ("Haidt", "fondamenti-morali"),
+    ("Polanyi", "economie"), ("Appadurai", "globalizzazione"), ("Rogers", "psicoterapia-umanistica"), ("DSM", "salute-mentale-culture"),
     # persone e concetti del lessico
     ("Watson", "watson"), ("Pavlov", "pavlov"), ("Thorndike", "thorndike"), ("Skinner", "skinner"), ("Tolman", "tolman"),
     ("Hull", "hull"), ("Bandura", "bandura"), ("Miller", "miller"), ("Mauss", "mauss"), ("Malinowski", "malinowski"),

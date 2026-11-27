@@ -1,4 +1,4 @@
-# Schemi di Nosce: regole
+# Schemi di Humanitas: regole
 
 Ogni scheda ha uno schema che mostra **come funziona** il concetto: la sequenza di cause ed effetti, le fasi di un esperimento, il confronto tra posizioni. È un componente Preact che disegna un SVG in stile incisione: si anima da solo nel feed e nel quiz (`mode="auto"`), si esplora fase per fase nella scheda (`mode="play"`).
 

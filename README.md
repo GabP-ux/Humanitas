@@ -1,6 +1,6 @@
-# Nosce
+# Humanitas
 
-*Nosce te ipsum*, «conosci te stesso». App personale per imparare psicologia, antropologia e filosofia con schede brevi e schemi animati: un percorso di apprendimento a moduli, feed di schede, mappa delle connessioni tra idee, quiz sulle schede già lette e salvati organizzati in quaderni. È la sorella di [Invenio](https://github.com/GabP-ux/Invenio), con cui condivide la struttura.
+*Humanitas*: ciò che rende umani. App personale per imparare psicologia, antropologia e filosofia con schede brevi e schemi animati: un percorso di apprendimento a moduli, feed di schede, mappa delle connessioni tra idee, quiz sulle schede già lette e salvati organizzati in quaderni. È la sorella di [Invenio](https://github.com/GabP-ux/Invenio), con cui condivide la struttura.
 
 È un'**app web installabile** (PWA): si apre dal browser, si aggiunge alla schermata Home e funziona anche offline.
 
@@ -13,7 +13,7 @@
 | Cartella | Contenuto |
 |---|---|
 | `src/screens/` | Feed, Scheda, Mappa (connessioni, costellazione 3D, aree), Quiz, Salvati |
-| `src/diagrams/` | Gli schemi animati, con il kit in stile incisione (regole in `docs/skill-nosce-schemi.md`) |
+| `src/diagrams/` | Gli schemi animati, con il kit in stile incisione (regole in `docs/skill-humanitas-schemi.md`) |
 | `tools/content/` | **I contenuti**: `indice.py` (discipline, scuole, idee cardine) e un file per disciplina |
 | `tools/build_data.py` | Controlla le schede e genera `public/data/` |
 
@@ -24,7 +24,7 @@
 
 ## Aggiungere schede
 1. Scegli il prossimo argomento dalla mappa (ondata più bassa) e scrivi la scheda in `tools/content/<disciplina>.py`, con lo stesso id, partendo dalla voce di Wikipedia indicata in `source`.
-2. Disegna lo schema in `src/diagrams/` seguendo `docs/skill-nosce-schemi.md` e registralo in `registry.jsx`.
+2. Disegna lo schema in `src/diagrams/` seguendo `docs/skill-humanitas-schemi.md` e registralo in `registry.jsx`.
 3. `python3 tools/build_data.py` (controlli e dati), poi `npm run build`.
 4. Carica su GitHub: la pubblicazione automatica rifà i controlli e aggiorna l'app.
 

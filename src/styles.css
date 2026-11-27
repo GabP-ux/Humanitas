@@ -1,4 +1,4 @@
-/* Nosce · stile "manoscritto": inchiostro su pergamena, titoli a stampa antica, capilettera rubricati.
+/* Humanitas · stile "manoscritto": inchiostro su pergamena, titoli a stampa antica, capilettera rubricati.
    Leggibilità prima di tutto: corpo del testo in Literata (pensata per lo schermo), contrasti ≥ 7:1 per il testo. */
 :root,[data-theme=pergamena]{
   --bg:#EFE4CC; --paper:#F7EFDD; --surface:rgba(250,244,230,.96); --surface-solid:#F8F0DF; --surface-2:#EADBBD;

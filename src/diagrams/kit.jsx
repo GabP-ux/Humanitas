@@ -1,4 +1,4 @@
-// Kit per disegnare gli schemi di Nosce (regole in docs/skill-nosce-schemi.md).
+// Kit per disegnare gli schemi di Humanitas (regole in docs/skill-humanitas-schemi.md).
 // Stile "incisione": tratto d'inchiostro, campiture color carta, pochi colori di rubrica con un significato fisso.
 // I colori sono variabili CSS: lo stesso schema si adatta da solo a "pergamena" e "lume di candela".
 import { useEffect, useState } from 'preact/hooks'

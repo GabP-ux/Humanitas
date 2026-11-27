@@ -1,4 +1,5 @@
-# Indice di Nosce: discipline (aree), scuole e filoni (sottocategorie) e idee cardine (i "principi" della mappa).
+# Indice di Humanitas: discipline (aree), scuole e filoni (sottocategorie) e FILI CONDUTTORI (i "principi" della mappa):
+# temi che attraversano più discipline e collegano le schede tra loro.
 # Le idee cardine collegano schede di discipline diverse: sono i centri dei gruppi sulla mappa.
 areas = [
     {"id": "psicologia", "name": "Psicologia", "color": "#B0412E", "pack": "psicologia"},
@@ -20,14 +21,26 @@ subs = {
     "psicoanalisi": ("psicologia", "Psicoanalisi"),
     "antropologia-linguistica": ("antropologia", "Antropologia del linguaggio"),
     "etica": ("filosofia", "Etica"),
+    "neuroscienze": ("psicologia", "Cervello e percezione"),
+    "mente-cognitiva": ("psicologia", "Memoria, pensiero, intelligenza"),
+    "emozioni": ("psicologia", "Emozioni"),
+    "culturale": ("psicologia", "Psicologia culturale"),
+    "antropologia-biologica": ("antropologia", "Antropologia biologica ed evoluzione"),
+    "genere": ("antropologia", "Genere e corpo"),
     "antropologia-sociale": ("antropologia", "Antropologia economica e sociale"),
-    "antropologia-rito": ("antropologia", "Antropologia del rito"),
+    "antropologia-rito": ("antropologia", "Rito, religione e magia"),
     "teoria-metodo": ("antropologia", "Teoria e metodo"),
     "filosofia-antica": ("filosofia", "Filosofia antica"),
     "conoscenza": ("filosofia", "Teoria della conoscenza"),
     "filosofia-mente": ("filosofia", "Filosofia della mente"),
 }
 principles = [
+    {"id": "natura-cultura", "name": "Natura e cultura",
+     "text": "Che cosa ci viene dalla biologia e che cosa dalla società in cui cresciamo? Quasi sempre entrambe, intrecciate: è la domanda che lega evoluzione, sviluppo, linguaggio e differenze tra culture."},
+    {"id": "corpo-cervello", "name": "Corpo e cervello",
+     "text": "Pensieri, emozioni e percezioni hanno una base nel corpo e nel sistema nervoso. Capire questa base cambia il modo di vedere la mente, senza esaurirla."},
+    {"id": "simboli", "name": "Simboli e significati",
+     "text": "Gli esseri umani vivono di segni condivisi: parole, riti, oggetti sacri, gesti. Lo stesso oggetto può voler dire cose diverse a seconda della cultura."},
     {"id": "influenza-sociale", "name": "Influenza sociale",
      "text": "Gli altri cambiano ciò che pensiamo e facciamo, spesso più di quanto crediamo: il gruppo, l'autorità, il bisogno di essere coerenti davanti a noi stessi e agli altri."},
     {"id": "bene", "name": "Il giusto e il bene",

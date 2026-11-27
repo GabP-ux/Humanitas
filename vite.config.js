@@ -10,8 +10,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        name: 'Nosce',
-        short_name: 'Nosce',
+        name: 'Humanitas',
+        short_name: 'Humanitas',
         description: 'Psicologia, antropologia e filosofia spiegate con schemi',
         lang: 'it',
         start_url: './',
@@ -34,14 +34,14 @@ export default defineConfig({
             // Pacchetti di schede: si aggiornano in background
             urlPattern: ({ url }) => url.pathname.includes('/data/') && url.pathname.endsWith('.json'),
             handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'nosce-data' }
+            options: { cacheName: 'humanitas-data' }
           },
           {
             // Immagini da Wikimedia: in cache solo quelle viste, con un tetto
             urlPattern: ({ url }) => url.hostname === 'upload.wikimedia.org',
             handler: 'CacheFirst',
             options: {
-              cacheName: 'nosce-immagini',
+              cacheName: 'humanitas-immagini',
               expiration: { maxEntries: 400, maxAgeSeconds: 60 * 60 * 24 * 90, purgeOnQuotaError: true },
               cacheableResponse: { statuses: [0, 200] }
             }
@@ -49,7 +49,7 @@ export default defineConfig({
           {
             urlPattern: ({ url }) => url.hostname === 'fonts.gstatic.com' || url.hostname === 'fonts.googleapis.com',
             handler: 'CacheFirst',
-            options: { cacheName: 'nosce-font', expiration: { maxEntries: 20, maxAgeSeconds: 60 * 60 * 24 * 365 } }
+            options: { cacheName: 'humanitas-font', expiration: { maxEntries: 20, maxAgeSeconds: 60 * 60 * 24 * 365 } }
           }
         ]
       }

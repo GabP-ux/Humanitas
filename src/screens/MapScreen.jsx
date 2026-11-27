@@ -126,7 +126,7 @@ function Graph ({ selected, onSelect }) {
   const selCluster = principleById.value[selected] ? selected : byId.value[selected]?.principles[0]
   return (
     <div class="map-wrap" ref={wrap} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} onWheel={onWheel}>
-      <svg role="group" aria-label="Mappa delle connessioni tra concetti e idee cardine">
+      <svg role="group" aria-label="Mappa delle connessioni tra concetti e fili conduttori">
         <defs>{cl.map(c => <radialGradient key={c.id} id={'halo-' + c.id}><stop offset="0" stop-color={c.color} stop-opacity=".2" /><stop offset=".7" stop-color={c.color} stop-opacity=".07" /><stop offset="1" stop-color={c.color} stop-opacity="0" /></radialGradient>)}</defs>
         <g ref={gRef}>
           <g aria-hidden="true">
@@ -154,7 +154,7 @@ function Graph ({ selected, onSelect }) {
             const color = n.kind === 'principle' ? 'var(--text)' : (areaById.value[n.area]?.color || 'var(--gold)')
             return (
               <g key={n.id} class={'node ' + n.kind + (sel ? ' sel' : '')} transform={`translate(${p.x - n.w / 2} ${p.y - n.h / 2})`}
-                role="button" tabIndex={0} aria-label={n.label + (n.kind === 'card' ? (seen ? ', studiata' : ', da studiare') : ', idea cardine')} aria-pressed={sel}
+                role="button" tabIndex={0} aria-label={n.label + (n.kind === 'card' ? (seen ? ', studiata' : ', da studiare') : ', filo conduttore')} aria-pressed={sel}
                 onClick={() => { if (!moved.current) onSelect(n.id) }} onKeyDown={(e) => { if (e.key === 'Enter') onSelect(n.id) }}>
                 {sel && <rect class="sel-ring" x="-6" y="-6" width={n.w + 12} height={n.h + 12} rx={n.h / 2 + 6} fill="none" stroke="var(--accent)" stroke-width="3" />}
                 <g class={n.kind === 'principle' ? 'lab' : null}>
@@ -203,7 +203,7 @@ function Sheet ({ id }) {
       <section class="sheet" aria-live="polite">
         <div class="grab" />
         <div style="font-family:var(--display);font-size:22px;font-weight:400">{p.name}</div>
-        <div class="mono muted" style="font-size:13px">IDEA CARDINE · {linked.length} COLLEGAMENTI</div>
+        <div class="mono muted" style="font-size:13px">FILO CONDUTTORE · {linked.length} COLLEGAMENTI</div>
         <p style="margin:0;font-size:14.5px;line-height:1.45;color:var(--text-2)">{p.text}</p>
         <div class="chips">{linked.map(x => <a key={x.id} class="chip" style="text-decoration:none" href={'#/mappa/' + x.id}>{x.name}</a>)}</div>
       </section>

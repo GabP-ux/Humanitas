@@ -1,4 +1,4 @@
-# Filiera dei dati di Nosce: raccoglie le schede di tutti i pacchetti, le controlla e scrive i file
+# Filiera dei dati di Humanitas: raccoglie le schede di tutti i pacchetti, le controlla e scrive i file
 # che l'app legge (public/data/index.json e un file per pacchetto).
 #   python3 tools/build_data.py
 #
@@ -109,7 +109,7 @@ def build_roadmap(percorso, ids):
                     lessons.append({"id": lid, "title": title, "line": line, "wave": wave, "planned": True})
                     planned[lid] = {"title": title, "line": line, "wave": wave, "module": m["id"]}
                     placed.append(lid)
-        mods.append({**{k: m[k] for k in ("id", "title", "question", "intro")}, "lessons": lessons})
+        mods.append({**{k: m[k] for k in ("id", "title", "question", "intro")}, "threads": m.get("threads", []), "lessons": lessons})
     dup = {x for x in placed if placed.count(x) > 1}
     if dup:
         errors.append(f"lezioni ripetute nel percorso: {dup}")
@@ -161,7 +161,7 @@ def autolink(cards, targets, links):
 
 
 def roadmap_md(mods):
-    L = ["# Mappa degli argomenti di Nosce", "",
+    L = ["# Mappa degli argomenti di Humanitas", "",
          "Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).", ""]
     tot = done = 0
     for n, m in enumerate(mods, 1):
@@ -203,6 +203,10 @@ if __name__ == "__main__":
             for tid, _ in LINK_RE.findall(f):
                 if tid not in targets:
                     errors.append(f"[{c['id']}] collegamento a voce inesistente: {tid}")
+    for m in mods:
+        for t in m['threads']:
+            if t not in pids:
+                errors.append(f"[percorso {m['id']}] filo conduttore inesistente: {t}")
     if errors:
         print("ERRORI:", *errors, sep="\n  ")
         sys.exit(1)
@@ -227,5 +231,5 @@ if __name__ == "__main__":
     if NO_DIAGRAM:
         print("Nota: schede ancora senza schema:", ", ".join(NO_DIAGRAM))
     if unused:
-        print("Nota: idee cardine senza schede (non compaiono in mappa):", ", ".join(sorted(unused)))
+        print("Nota: fili conduttori senza schede (non compaiono in mappa):", ", ".join(sorted(unused)))
     print("Tutto a posto.")

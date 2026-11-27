@@ -74,7 +74,7 @@ export function Detail ({ id }) {
           )}
 
           <section>
-            <h2 class="section-title">Idea cardine</h2>
+            <h2 class="section-title">Fili conduttori</h2>
             {c.principles.map(pid => {
               const p = principleById.value[pid]
               return p && (

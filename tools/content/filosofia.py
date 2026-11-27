@@ -22,7 +22,7 @@ card(id="caverna", name="Il mito della caverna", aka="Platone, «Repubblica», l
             "expl": "Come il sole rende visibili le cose, l'idea del Bene rende comprensibile la realtà."}])
 
 card(id="tabula-rasa", name="Tabula rasa", aka="John Locke, «Saggio sull'intelletto umano», 1690", area="filosofia", sub="conoscenza",
-     principles=["esperienza", "associazione"], related=["comportamentismo", "condizionamento-classico", "caverna"],
+     principles=["esperienza", "associazione", "natura-cultura"], related=["comportamentismo", "condizionamento-classico", "caverna"],
      hook="Nasciamo come un foglio bianco? L'empirismo di Locke",
      short="Per Locke alla nascita la mente non contiene idee innate: è come un foglio bianco. Tutte le idee vengono dall'esperienza, attraverso due vie: le sensazioni, che vengono dal mondo esterno, e la riflessione, cioè l'osservazione delle operazioni della nostra mente. Le idee semplici poi si combinano in idee complesse.",
      steps=["Alla nascita la mente è vuota di idee, ma capace di riceverle ed elaborarle.",
@@ -64,7 +64,7 @@ card(id="stanza-cinese", name="La stanza cinese", aka="John Searle, 1980", area=
             "expl": "Secondo questa obiezione la comprensione appartiene all'insieme di persona, regole e memoria."}])
 
 card(id="mente-corpo", name="Il problema mente-corpo", aka="da Cartesio a oggi", area="filosofia", sub="filosofia-mente",
-     principles=["mente-informazione", "osservabile"], related=["eventi-privati", "stanza-cinese", "comportamentismo", "cognitivismo"],
+     principles=["mente-informazione", "osservabile", "corpo-cervello"], related=["eventi-privati", "stanza-cinese", "comportamentismo", "cognitivismo"],
      hook="Come fa un pensiero a muovere un braccio?",
      short="Pensieri e sensazioni sembrano diversi da tutto il resto: non hanno peso né posizione, e li sentiamo solo noi. Eppure sono legati al corpo: un'idea fa alzare una mano, un colpo fa sentire dolore. Che rapporto c'è tra mente e corpo? Le risposte principali sono quattro.",
      steps=["Dualismo (Cartesio): la mente è una sostanza pensante, il corpo una sostanza estesa; interagiscono, secondo lui, nella ghiandola pineale.",
@@ -148,7 +148,7 @@ card(id="test-turing", name="Il test di Turing", aka="Alan Turing, «Computing M
             "expl": "Nel CAPTCHA è un programma a fare da esaminatore, per tenere fuori i programmi automatici."}])
 
 card(id="linguaggio-privato", name="Wittgenstein e il linguaggio privato", aka="Ludwig Wittgenstein, «Ricerche filosofiche», 1953", area="filosofia", sub="filosofia-linguaggio",
-     principles=["linguaggio", "osservabile"], related=["eventi-privati", "vygotskij", "comportamento-verbale", "mente-corpo"],
+     principles=["linguaggio", "osservabile", "simboli"], related=["eventi-privati", "vygotskij", "comportamento-verbale", "mente-corpo"],
      hook="Può esistere una lingua che capisce solo chi la parla?",
      short="Il filosofo austriaco Ludwig Wittgenstein si chiese se sia possibile un linguaggio le cui parole si riferiscono a sensazioni che solo chi parla può conoscere. La sua risposta è no: il significato di una parola sta nel suo uso dentro attività condivise, con regole pubbliche. Anche le parole per il dolore le impariamo dentro un gioco linguistico comune.",
      steps=["Il diario: immagina di scrivere «S» sul calendario ogni volta che provi una certa sensazione, senza poterla mostrare a nessuno.",

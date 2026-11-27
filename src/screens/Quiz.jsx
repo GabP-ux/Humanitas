@@ -8,13 +8,13 @@ import { Visual } from '../diagrams/registry'
 
 const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[b[i], b[j]] = [b[j], b[i]] } return b }
 const LAMPO_MS = 60000
-const SKEY = 'nosce-quiz-session'
+const SKEY = 'humanitas-quiz-session'
 
 const load = () => { try { return JSON.parse(sessionStorage.getItem(SKEY)) } catch (e) { return null } }
 export const session = signal(load())
 const save = (s) => { session.value = s; try { s ? sessionStorage.setItem(SKEY, JSON.stringify(s)) : sessionStorage.removeItem(SKEY) } catch (e) {} }
 const patch = (p) => save({ ...session.value, ...p })
-const best = () => { try { return +localStorage.getItem('nosce-lampo-best') || 0 } catch (e) { return 0 } }
+const best = () => { try { return +localStorage.getItem('humanitas-lampo-best') || 0 } catch (e) { return 0 } }
 
 // ---------- costruzione delle domande (solo schede già viste) ----------
 // il quiz usa solo le schede che hai segnato come studiate
@@ -43,7 +43,7 @@ const MODES = {
   lampo: { name: 'Lampo · 60 secondi', desc: 'Più risposte giuste che puoi in un minuto.', icon: 'M13 2 4 14h7l-1 8 9-12h-7z' },
   area: { name: 'Per area', desc: 'Scegli un argomento e ripassa solo quello.', icon: 'M4 5h7v7H4zM13 5h7v7h-7zM4 14h7v6H4zM13 14h7v6h-7z' },
   schema: { name: 'Indovina dallo schema', desc: 'Guardi lo schema animato e riconosci il concetto.', icon: 'M3 12h4l2-5 4 10 2-5h6' },
-  principi: { name: 'Quale idea c\'è sotto?', desc: 'Collega ogni concetto all\'idea cardine da cui nasce.', icon: 'M12 3a6 6 0 0 1 4 10.5V17H8v-3.5A6 6 0 0 1 12 3zM9 21h6' },
+  principi: { name: 'Quale filo conduttore?', desc: 'Collega ogni concetto al tema che lo unisce ad altre discipline.', icon: 'M12 3a6 6 0 0 1 4 10.5V17H8v-3.5A6 6 0 0 1 12 3zM9 21h6' },
   modulo: { name: 'Verifica del modulo', desc: '', icon: '', hidden: true },
   errori: { name: 'I tuoi errori', desc: 'Solo le domande che l\'ultima volta hai sbagliato.', icon: 'M6 6l12 12M18 6 6 18' }
 }
@@ -84,7 +84,7 @@ function view (it) {
   if (it.t === 'card') { const x = c.quiz[it.qi]; return { c, q: x.q, opts: it.order.map(k => ({ k, label: x.options[k] })), correct: x.correct, expl: x.expl } }
   if (it.t === 'schema') return { c, q: 'Quale concetto mostra questo schema?', visual: c.diagram, opts: it.opts.map(id => ({ k: id, label: byId.value[id]?.name })), correct: c.id, expl: c.hook }
   const p = principleById.value[c.principles[0]]
-  return { c, q: `Da quale idea cardine nasce: ${c.name}?`, opts: it.opts.map(id => ({ k: id, label: principleById.value[id]?.name })), correct: c.principles[0], expl: p?.text }
+  return { c, q: `Quale filo conduttore attraversa: ${c.name}?`, opts: it.opts.map(id => ({ k: id, label: principleById.value[id]?.name })), correct: c.principles[0], expl: p?.text }
 }
 
 const ago = (ts) => { const d = Math.floor((Date.now() - ts) / 86400000); return d <= 0 ? 'studiata oggi' : d === 1 ? 'studiata ieri' : `studiata ${d} giorni fa` }
@@ -140,7 +140,7 @@ function Timer ({ s }) {
 function finish () {
   const s = session.value; if (!s) return
   const record = s.mode === 'lampo' && s.score > best()
-  if (record) { try { localStorage.setItem('nosce-lampo-best', s.score) } catch (e) {} }
+  if (record) { try { localStorage.setItem('humanitas-lampo-best', s.score) } catch (e) {} }
   patch({ done: true, record })
 }
 

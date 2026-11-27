@@ -5,6 +5,7 @@ import * as Sk from './skinner'
 import * as Al from './altre'
 import * as O2 from './ondata2'
 import * as O3 from './ondata3'
+import * as O4 from './ondata4'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -58,6 +59,20 @@ export const VIS = {
   'etica-virtu': vis(O3.EticaVirtu),
   utilitarismo: vis(O3.Utilitarismo),
   'kant-imperativo': vis(O3.KantImperativo),
+  // ondata 4
+  'evoluzione-umana': vis(O4.EvoluzioneUmana),
+  'cervello-sociale': vis(O4.CervelloSociale),
+  'parentela': vis(O4.Parentela),
+  'genere-cultura': vis(O4.GenereCultura),
+  'sacro-profano': vis(O4.SacroProfano),
+  'magia': vis(O4.Magia),
+  'neuroni-cervello': vis(O4.NeuroniCervello),
+  'sensazione-percezione': vis(O4.SensazionePercezione),
+  'falsi-ricordi': vis(O4.FalsiRicordi),
+  'intelligenza': vis(O4.Intelligenza),
+  'teoria-mente': vis(O4.TeoriaMente),
+  'teorie-emozioni': vis(O4.TeorieEmozioni),
+  'psicologia-culturale': vis(O4.PsicologiaCulturale),
 }
 
 export function Visual ({ k, mode }) {

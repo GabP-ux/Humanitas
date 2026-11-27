@@ -20,7 +20,7 @@ import { TermSheet } from './components/rich'
 
 function App () {
   if (loadError.value) return <div class="shell"><div class="empty">{loadError.value}<div style="margin-top:16px"><button class="btn primary" onClick={() => location.reload()}>Riprova</button></div></div></div>
-  if (!index.value || !ready.value) return <div class="shell"><div class="empty">nosce…</div></div>
+  if (!index.value || !ready.value) return <div class="shell"><div class="empty">humanitas…</div></div>
   const { name, params } = current.value
   const tab = name === 't' ? 'feed' : name
   let screen

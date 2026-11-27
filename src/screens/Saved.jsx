@@ -115,7 +115,7 @@ function BackupSheet ({ open, onClose }) {
   const [msg, setMsg] = useState('')
   const [usage, setUsage] = useState('')
   useEffect(() => {
-    if (open && navigator.storage?.estimate) navigator.storage.estimate().then(e => setUsage(`Spazio usato da Nosce: ${(e.usage / 1048576).toFixed(1)} MB`)).catch(() => {})
+    if (open && navigator.storage?.estimate) navigator.storage.estimate().then(e => setUsage(`Spazio usato da Humanitas: ${(e.usage / 1048576).toFixed(1)} MB`)).catch(() => {})
   }, [open])
   return (
     <Sheet open={open} onClose={onClose} label="Backup">

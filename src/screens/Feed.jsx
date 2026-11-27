@@ -71,7 +71,7 @@ export function Feed () {
     <div class="screen">
       <header style="padding:14px 20px 8px;display:flex;flex-direction:column;gap:10px">
         <div style="display:flex;align-items:center;justify-content:space-between">
-          <span style="display:flex;align-items:center;gap:8px;font-family:var(--display);font-size:28px;font-weight:400"><Icon.logo />Nosce</span>
+          <span style="display:flex;align-items:center;gap:8px;font-family:var(--display);font-size:28px;font-weight:400"><Icon.logo />Humanitas</span>
           <span style="display:flex;align-items:center;gap:4px"><span class="mono muted" style="font-size:14px">oggi · {seenToday}/{today.length}</span>
             <button class="icon-btn" aria-label="Impostazioni di lettura" onClick={() => setPrefs(true)}><Icon.type /></button></span>
         </div>

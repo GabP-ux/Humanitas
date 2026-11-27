@@ -1,8 +1,9 @@
-// Stato personale di Nosce: resta solo sul telefono (IndexedDB).
+// Stato personale di Humanitas: resta solo sul telefono (IndexedDB).
 import { get, set } from 'idb-keyval'
 import { signal, effect } from '@preact/signals'
 
-const KEY = 'nosce-stato-v1'
+const KEY = 'humanitas-stato-v1'
+const OLD_KEY = 'nosce-stato-v1'   // nome precedente dell'app: i dati vengono ripresi
 
 const empty = () => ({
   seen: {},          // id scheda -> timestamp della prima visione (ordine del feed)
@@ -18,7 +19,7 @@ export const ready = signal(false)
 
 export async function loadState () {
   try {
-    const s = await get(KEY)
+    const s = (await get(KEY)) || (await get(OLD_KEY))
     if (s) state.value = { ...empty(), ...s }
   } catch (e) { /* storage non disponibile: si lavora in memoria */ }
   ready.value = true
@@ -94,15 +95,15 @@ export const answerQuiz = (key, correct) => update(s => {
 
 // Backup: esporta e importa lo stato in un file
 export function exportBackup () {
-  const blob = new Blob([JSON.stringify({ app: 'nosce', v: 1, at: new Date().toISOString(), state: state.value }, null, 1)], { type: 'application/json' })
+  const blob = new Blob([JSON.stringify({ app: 'humanitas', v: 1, at: new Date().toISOString(), state: state.value }, null, 1)], { type: 'application/json' })
   const a = document.createElement('a')
   a.href = URL.createObjectURL(blob)
-  a.download = 'nosce-backup-' + new Date().toISOString().slice(0, 10) + '.json'
+  a.download = 'humanitas-backup-' + new Date().toISOString().slice(0, 10) + '.json'
   a.click()
   setTimeout(() => URL.revokeObjectURL(a.href), 2000)
 }
 export async function importBackup (file) {
   const data = JSON.parse(await file.text())
-  if (data.app !== 'nosce' || !data.state) throw new Error('File non valido')
+  if (!['humanitas', 'nosce'].includes(data.app) || !data.state) throw new Error('File non valido')
   state.value = { ...empty(), ...data.state }
 }

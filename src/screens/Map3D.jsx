@@ -191,7 +191,7 @@ export function Map3D ({ selected, onSelect }) {
   return (
     <div class="map-wrap map3d">
       <canvas ref={cv} onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} onWheel={onWheel}
-        role="img" aria-label="Costellazione 3D dei concetti: ogni gruppo di stelle è un'idea cardine. Tocca una stella per selezionarla." />
+        role="img" aria-label="Costellazione 3D dei concetti: ogni gruppo di stelle è un filo conduttore. Tocca una stella per selezionarla." />
       <div class="map-hint"><span>RUOTA CON UN DITO · PIZZICA PER AVVICINARTI</span></div>
       <div class="zoom">
         <button aria-label="Avvicina" onClick={() => zoomBtn(1.35)}>+</button>

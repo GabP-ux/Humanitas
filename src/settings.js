@@ -2,8 +2,8 @@
 // Restano su questo dispositivo (localStorage) e si applicano come attributi su <html>.
 import { signal, effect } from '@preact/signals'
 
-const KEY = 'nosce-lettura'
-const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {} } catch (e) { return {} } }
+const KEY = 'humanitas-lettura'
+const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || localStorage.getItem('nosce-lettura')) || {} } catch (e) { return {} } }
 const sysDark = typeof matchMedia !== 'undefined' && matchMedia('(prefers-color-scheme: dark)').matches
 const sysReduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
 

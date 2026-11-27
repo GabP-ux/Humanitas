@@ -6,6 +6,7 @@ import * as Al from './altre'
 import * as O2 from './ondata2'
 import * as O3 from './ondata3'
 import * as O4 from './ondata4'
+import * as O5 from './ondata5'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -73,6 +74,16 @@ export const VIS = {
   'teoria-mente': vis(O4.TeoriaMente),
   'teorie-emozioni': vis(O4.TeorieEmozioni),
   'psicologia-culturale': vis(O4.PsicologiaCulturale),
+  'cacciatori-raccoglitori': vis(O5.CacciatoriRaccoglitori),
+  'rivoluzione-neolitica': vis(O5.RivoluzioneNeolitica),
+  'cooperazione': vis(O5.Cooperazione),
+  'geni-ambiente': vis(O5.GeniAmbiente),
+  'identita-sociale': vis(O5.IdentitaSociale),
+  'pregiudizio': vis(O5.Pregiudizio),
+  'emozioni-base': vis(O5.EmozioniBase),
+  'puro-impuro': vis(O5.PuroImpuro),
+  'salute-mentale': vis(O5.SaluteMentale),
+  'crisi-replicazione': vis(O5.CrisiReplicazione),
 }
 
 export function Visual ({ k, mode }) {

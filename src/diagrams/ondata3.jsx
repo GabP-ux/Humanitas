@@ -277,20 +277,20 @@ export function Euristiche ({ mode }) {
 export function Motivazione ({ mode }) {
   const phases = [
     { k: 'Tre gruppi', note: 'Bambini a cui piace disegnare. Gruppo 1: disegnano per un attestato promesso. Gruppo 2: ricevono l\'attestato a sorpresa. Gruppo 3: nessun premio.' },
-    { k: 'Dopo', note: 'Settimane dopo, nel gioco libero, chi aveva disegnato per il premio promesso usa i pennarelli circa la metà degli altri.' }
+    { k: 'Dopo', note: 'Settimane dopo, nel gioco libero, chi aveva disegnato per il premio promesso usa i pennarelli molto meno; gli altri due gruppi disegnano più o meno come prima.' }
   ]
-  const g = [['premio promesso', 8.6, K.minus], ['premio a sorpresa', 18.1, K.plus], ['nessun premio', 16.7, K.S]]
+  const g = [['premio promesso', 8, K.minus, 'molto meno'], ['premio a sorpresa', 17, K.plus, 'come prima'], ['nessun premio', 17, K.S, 'come prima']]
   return <Stages mode={mode} phases={phases} h={176} ms={3200} label="L'esperimento di Lepper, Greene e Nisbett sull'effetto di sovragiustificazione"
-    caption="Percentuale del tempo libero passata a disegnare nelle settimane successive (Lepper, Greene e Nisbett, 1973)."
+    caption="Tempo libero passato a disegnare nelle settimane successive (Lepper, Greene e Nisbett, 1973). Barre qualitative."
     draw={(i) => <g>
-      {g.map(([l, v, c], j) => {
+      {g.map(([l, v, c, q], j) => {
         const x = 20 + j * 108
         return <g key={l}>
           <Fig1 x={x + 22} y={44} s={0.9} />
           <path d={`M${x + 34} 44 l14 -10`} stroke={c} stroke-width="3" stroke-linecap="round" />
           {j < 2 && <g><rect x={x + 54} y={20} width={22} height={16} fill={K.paper} stroke={c} /><path d={`M${x + 58} 28 h14`} stroke={c} /></g>}
           <Lbl x={x + 44} y={74} s={10.5} c={c} b>{l}</Lbl>
-          {i === 1 && <Bar x={x + 26} base={160} h={v * 3.6} w={36} c={c} val={String(v).replace('.', ',') + '%'} />}
+          {i === 1 && <Bar x={x + 26} base={160} h={v * 3.6} w={36} c={c} val={q} />}
         </g>
       })}
       {i === 1 && <path d="M20 160 H326" stroke={K.ink} />}

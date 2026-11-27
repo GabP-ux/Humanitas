@@ -210,6 +210,11 @@ if __name__ == "__main__":
     if errors:
         print("ERRORI:", *errors, sep="\n  ")
         sys.exit(1)
+    import anni
+    for c in lib.CARDS:
+        c['year'] = anni.YEARS.get(c['id'])
+        if c['year'] is None:
+            print(f"Nota: scheda senza anno (non compare nelle Correnti 3D): {c['id']}")
     autolink(lib.CARDS, targets, lessico.LINKS)
     os.makedirs(OUT, exist_ok=True)
     packs = []

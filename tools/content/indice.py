@@ -22,6 +22,7 @@ subs = {
     "antropologia-linguistica": ("antropologia", "Antropologia del linguaggio"),
     "etica": ("filosofia", "Etica"),
     "neuroscienze": ("psicologia", "Cervello e percezione"),
+    "clinica": ("psicologia", "Salute mentale e cura"),
     "mente-cognitiva": ("psicologia", "Memoria, pensiero, intelligenza"),
     "emozioni": ("psicologia", "Emozioni"),
     "culturale": ("psicologia", "Psicologia culturale"),

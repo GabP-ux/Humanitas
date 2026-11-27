@@ -4,6 +4,7 @@ import { state } from '../store'
 import { routeReplace } from '../router'
 import { graphData, simulate, declutter, clusters, clusterColor } from './mapLayout'
 import { Map3D } from './Map3D'
+import { MapLines3D } from './MapLines3D'
 
 const KMIN = 0.2, KMAX = 2.6
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v))
@@ -255,12 +256,14 @@ export function MapScreen ({ focus }) {
       <div style="padding:0 16px 10px">
         <div class="seg" role="group" aria-label="Vista della mappa">
           <button aria-pressed={tab === 'graph'} onClick={() => setTab('graph')}>Connessioni</button>
-          <button aria-pressed={tab === '3d'} onClick={() => setTab('3d')}>Costellazione 3D</button>
+          <button aria-pressed={tab === '3d'} onClick={() => setTab('3d')}>Costellazione</button>
+          <button aria-pressed={tab === 'lines'} onClick={() => setTab('lines')}>Correnti 3D</button>
           <button aria-pressed={tab === 'areas'} onClick={() => setTab('areas')}>Aree</button>
         </div>
       </div>
       {tab === 'graph' && <><Graph selected={selected} onSelect={(id) => routeReplace('mappa/' + id)} /><Sheet id={selected} /></>}
       {tab === '3d' && <><Map3D selected={selected} onSelect={(id) => routeReplace('mappa/' + id)} /><Sheet id={selected} /></>}
+      {tab === 'lines' && <><MapLines3D selected={selected} onSelect={(id) => routeReplace('mappa/' + id)} /><Sheet id={selected} /></>}
       {tab === 'areas' && <Areas />}
     </div>
   )

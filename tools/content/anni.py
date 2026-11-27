@@ -1,0 +1,23 @@
+# Anno di riferimento di ogni scheda: quando l'idea, lo studio o l'autore principale compaiono.
+# Serve alla vista «Correnti 3D», dove il tempo scorre lungo i filamenti delle discipline.
+# Gli anni prima di Cristo sono negativi. Date indicative: segnano il momento più rappresentativo.
+YEARS = {
+    "evoluzione-umana": -300000, "socrate": -399, "caverna": -375, "etica-virtu": -340, "stoicismo": -300,
+    "cartesio": 1637, "mente-corpo": 1641, "tabula-rasa": 1690, "hume-induzione": 1748, "kant-imperativo": 1785,
+    "utilitarismo": 1789, "cultura": 1871, "metodo-scientifico": 1879, "teorie-emozioni": 1884, "neuroni-cervello": 1891,
+    "legge-effetto": 1898, "freud-inconscio": 1900, "condizionamento-classico": 1903, "intelligenza": 1905,
+    "riti-passaggio": 1909, "relativismo-culturale": 1911, "sacro-profano": 1912, "comportamentismo": 1913,
+    "etnografia": 1922, "dono": 1925, "magia-scienza-religione": 1925, "vygotskij": 1934, "zona-sviluppo": 1935,
+    "genere-cultura": 1935, "piaget": 1936, "skinner-box": 1938, "sapir-whorf": 1940, "modellamento": 1943,
+    "eventi-privati": 1945, "parentela": 1949, "test-turing": 1950, "asch": 1951, "linguaggio-privato": 1953,
+    "rinforzo-punizione": 1953, "cognitivismo": 1956, "programmi-rinforzo": 1957, "comportamento-verbale": 1957,
+    "chomsky": 1957, "dissonanza-cognitiva": 1957, "attaccamento": 1958, "apprendimento-osservativo": 1961,
+    "milgram": 1963, "sensazione-percezione": 1966, "impotenza-appresa": 1967, "motivazione-intrinseca": 1973,
+    "memoria-lavoro": 1974, "euristiche-bias": 1974, "falsi-ricordi": 1974, "stanza-cinese": 1980,
+    "clicker-training": 1984, "teoria-mente": 1985, "cervello-sociale": 1992, "psicologia-culturale": 2010,
+    "apprendimento-rinforzo": 2017, "tre-sguardi": 2020,
+    # ondata 5
+    "cacciatori-raccoglitori": -40000, "rivoluzione-neolitica": -10000, "cooperazione": 2009, "geni-ambiente": 1874,
+    "identita-sociale": 1971, "pregiudizio": 1954, "emozioni-base": 1971, "puro-impuro": 1966,
+    "salute-mentale-culture": 1980, "crisi-replicazione": 2015,
+}

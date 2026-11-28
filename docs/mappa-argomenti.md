@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**114 schede scritte su 114.**
+**123 schede scritte su 123.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -35,6 +35,15 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La Gestalt** — Il tutto è diverso dalla somma delle parti
 - ✅ **L'attenzione** — Puoi non vedere un gorilla che ti passa davanti
 - ✅ **I neuroni che si attivano insieme** — L'esperienza cambia fisicamente il cervello
+- ✅ **I messaggeri chimici** — «La dopamina è il piacere»? Non proprio
+- ✅ **Il caso di Phineas Gage** — Una sbarra di ferro gli attraversò il cranio. Sopravvisse, ma «non era più Gage»
+- ✅ **H.M. e i tipi di memoria** — Imparava a disegnare allo specchio, ma ogni volta diceva di non averlo mai fatto
+- ✅ **Il cervello diviso** — Quando i due emisferi non si parlano, la mano sinistra sa cose che la bocca non sa dire
+- ✅ **Le aree del linguaggio** — Un paziente che sapeva dire solo «tan»
+- ✅ **I neuroni specchio** — Un neurone che si attiva sia quando afferri una nocciolina sia quando vedi qualcuno farlo
+- ✅ **L'effetto placebo** — Una pillola senza principio attivo può far stare meglio? A volte, e solo per certe cose
+- ✅ **Il dolore** — Si può sentire male a una mano che non c'è più
+- ✅ **Miti sul cervello** — «Usiamo solo il 10% del cervello»: falso, eppure ci crede moltissima gente
 - ✅ **Sonno e sogni** — Passiamo circa un terzo della vita dormendo: che cosa fa il cervello intanto?
 - ✅ **Che effetto fa essere un pipistrello?** — Possiamo sapere tutto di un cervello e non sapere che effetto fa averlo
 - ✅ **Il problema mente-corpo** — Come fa un pensiero a muovere un braccio?

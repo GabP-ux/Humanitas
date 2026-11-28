@@ -34,4 +34,7 @@ YEARS = {
     "forme-politiche": 1962, "sciamanesimo": 1951, "morte-lutto": 1907, "globalizzazione": 1996, "antropologia-digitale": 2008,
     "sonno-sogni": 1953, "erikson": 1950, "prigione-stanford": 1971, "psicoterapia-umanistica": 1951, "reti-neurali": 1958,
     "velo-ignoranza": 1971, "esistenzialismo": 1946, "logica-aristotele": -350, "kant-conoscenza": 1781,
+    # ondata 10
+    "neurotrasmettitori": 1997, "phineas-gage": 1848, "memoria-hm": 1957, "cervello-diviso": 1962, "aree-linguaggio": 1861,
+    "neuroni-specchio": 1996, "placebo": 1955, "dolore": 1965, "miti-cervello": 2012,
 }

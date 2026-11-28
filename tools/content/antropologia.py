@@ -677,3 +677,24 @@ card(id="capro-espiatorio", name="Il capro espiatorio", aka="René Girard, «La 
             "expl": "Desideriamo secondo un modello, e questo crea rivalità."},
            {"q": "Che funzione ha il capro espiatorio nella teoria di Girard?", "options": ["Unire il gruppo e riportare la pace dopo una crisi", "Punire il vero colpevole di un delitto", "Rappresentare gli antenati del gruppo", "Dare inizio a una guerra con i vicini"], "correct": 0,
             "expl": "La violenza di tutti contro uno ristabilisce l'ordine."}])
+
+# ---------------- Ondata 14 ----------------
+card(id="stigma", name="Lo stigma", aka="Erving Goffman, «Stigma» (1963)", area="antropologia", sub="antropologia-psicologica",
+     principles=["influenza-sociale", "simboli", "contesto-culturale"], related=["pregiudizio", "salute-mentale-culture", "identita-sociale", "neurodiversita"],
+     hook="Un'etichetta può pesare più della malattia",
+     short="Il sociologo canadese Erving Goffman, che aveva osservato a lungo la vita in un grande ospedale psichiatrico, scrisse nel 1963 un libro sullo stigma: un attributo che, agli occhi degli altri, riduce una persona «da intera e normale a segnata e screditata». Lo stigma colpisce molte condizioni, ma è particolarmente forte per i disturbi mentali, e spesso impedisce di chiedere aiuto.",
+     steps=["L'etichetta: una caratteristica (una diagnosi, una cicatrice, un passato in carcere) diventa ciò che definisce la persona agli occhi degli altri.",
+            "Screditati e screditabili: chi ha uno stigma visibile deve gestire le reazioni altrui; chi ce l'ha nascosto deve decidere se, quando e a chi rivelarlo.",
+            "Lo stigma interiorizzato: la persona finisce per credere agli stereotipi su di sé, e si vergogna o rinuncia a cercare cure.",
+            "Che cosa lo riduce: il contatto diretto con persone che raccontano la propria esperienza, linguaggio rispettoso («una persona con schizofrenia», non «uno schizofrenico»), servizi accessibili."],
+     formula="attributo → etichetta → persona ridotta all'etichetta → esclusione e vergogna",
+     variants=[{"name": "Il ponte con la psicologia", "text": "L'ipotesi del contatto di Allport vale anche qui: conoscere persone con un disturbo riduce lo stigma più delle campagne informative."},
+               {"name": "Istituzioni totali", "text": "In «Asylums» (1961) Goffman descrisse come manicomi, carceri e caserme spogliano le persone della loro identità: un libro che contribuì alle riforme psichiatriche."},
+               {"name": "In Italia", "text": "La legge 180 del 1978, nota come legge Basaglia, chiuse gradualmente i manicomi e spostò la cura verso servizi nel territorio."}],
+     uses=["Campagne contro lo stigma", "Servizi di salute mentale", "Linguaggio nei media"],
+     diagram="stigma",
+     source={"title": "Wikipedia – Stigma (sociologia)", "url": "https://it.wikipedia.org/wiki/Stigma_(sociologia)"},
+     quiz=[{"q": "Che cos'è lo stigma interiorizzato?", "options": ["Credere agli stereotipi su di sé e vergognarsene", "Nascondere una malattia per proteggere gli altri", "Uno stigma che si vede sul corpo", "Il pregiudizio dei medici verso i pazienti"], "correct": 0,
+            "expl": "Spesso porta a rinunciare a cercare cure."},
+           {"q": "Che cosa ha fatto la legge 180 del 1978 in Italia?", "options": ["Ha chiuso gradualmente i manicomi", "Ha introdotto il DSM negli ospedali", "Ha vietato gli psicofarmaci", "Ha reso obbligatoria la psicoterapia"], "correct": 0,
+            "expl": "È nota come legge Basaglia."}])

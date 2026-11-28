@@ -46,4 +46,7 @@ YEARS = {
     # ondata 13
     "norme-sociali": 2008, "persuasione": 1984, "minoranza-attiva": 1969, "pensiero-gruppo": 1972, "leadership": 1939,
     "attrazione": 1950, "altruismo": 1964, "aggressivita": 1939, "capro-espiatorio": 1972,
+    # ondata 14
+    "ansia": 1980, "depressione": 1980, "trauma": 1980, "psicosi": 2015, "neurodiversita": 1998, "stigma": 1963,
+    "efficacia-terapie": 1936, "psicofarmaci": 2018, "mindfulness": 1979,
 }

@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**150 schede scritte su 150.**
+**159 schede scritte su 159.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -188,19 +188,32 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Le basi della morale** — Prima sentiamo che qualcosa è sbagliato, poi cerchiamo le ragioni
 - ✅ **Il velo d'ignoranza** — Scegli le regole della società senza sapere chi sarai
 
-## 14. Il sé, la libertà e la cura
-*Chi siamo, quanto siamo liberi, e come si cura il disagio psichico?*
+## 14. Il sé e la libertà
+*Chi siamo, che cosa ci rende diversi, e quanto siamo liberi?*
 
 - ✅ **Freud e l'inconscio** — Gran parte della mente lavora dove non la vediamo
 - ✅ **Lo stoicismo** — Distinguere ciò che dipende da noi da ciò che non dipende da noi
-- ✅ **La terapia cognitivo-comportamentale** — Non è solo ciò che succede, ma ciò che ci diciamo su ciò che succede
-- ✅ **La psicologia umanistica** — Ascoltare senza giudicare può già essere una cura
-- ✅ **Salute mentale e culture** — Il disagio psichico è uguale ovunque? E chi decide che cosa è un disturbo?
 - ✅ **I cinque grandi tratti** — Cinque misure per descrivere come una persona tende a essere
 - ✅ **Libero arbitrio e determinismo** — Se ogni azione ha una causa, sei ancora libero?
 - ✅ **L'esistenzialismo** — «L'esistenza precede l'essenza»: prima ci siamo, poi decidiamo chi essere
 
-## 15. Il mondo connesso
+## 15. Disagio psichico e cura
+*Che cos'è un disturbo mentale, come si cura, e quanto conta la cultura?*
+
+- ✅ **Salute mentale e culture** — Il disagio psichico è uguale ovunque? E chi decide che cosa è un disturbo?
+- ✅ **L'ansia e i suoi disturbi** — Un allarme utile che, a volte, suona quando non c'è nessun incendio
+- ✅ **La depressione** — Non è solo tristezza, e non è una questione di volontà
+- ✅ **Trauma e resilienza** — Dopo un evento terribile, la maggior parte delle persone si riprende. Non tutte
+- ✅ **Psicosi e voci** — Sentire voci che gli altri non sentono: come cambia l'esperienza da un paese all'altro
+- ✅ **Neurodiversità** — Un cervello diverso non è necessariamente un cervello guasto
+- ✅ **Lo stigma** — Un'etichetta può pesare più della malattia
+- ✅ **La terapia cognitivo-comportamentale** — Non è solo ciò che succede, ma ciò che ci diciamo su ciò che succede
+- ✅ **La psicologia umanistica** — Ascoltare senza giudicare può già essere una cura
+- ✅ **Le psicoterapie funzionano?** — «Tutti hanno vinto e tutti devono avere un premio»
+- ✅ **Gli psicofarmaci** — Funzionano? Sì, spesso. Quanto? Meno di quanto dicono alcuni, più di quanto dicono altri
+- ✅ **La mindfulness** — Prestare attenzione al momento presente, senza giudicare
+
+## 16. Il mondo connesso
 *Che cosa succede alle culture e alle menti in un mondo globale e digitale?*
 
 - ✅ **Antropologia e colonialismo** — Chi studia chi, e per conto di chi?
@@ -208,7 +221,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Antropologia del digitale** — Fare etnografia dentro un mondo virtuale, o dentro WhatsApp
 - ✅ **Le reti neurali artificiali** — Neuroni finti che imparano regolando le loro connessioni
 
-## 16. Come sappiamo che è vero
+## 17. Come sappiamo che è vero
 *Che cosa rende una conoscenza affidabile, e quando la scienza cambia idea?*
 
 - ✅ **Hume e il problema dell'induzione** — Perché sei sicuro che domani il sole sorgerà?

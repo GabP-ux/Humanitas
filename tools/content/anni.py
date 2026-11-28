@@ -37,4 +37,7 @@ YEARS = {
     # ondata 10
     "neurotrasmettitori": 1997, "phineas-gage": 1848, "memoria-hm": 1957, "cervello-diviso": 1962, "aree-linguaggio": 1861,
     "neuroni-specchio": 1996, "placebo": 1955, "dolore": 1965, "miti-cervello": 2012,
+    # ondata 11
+    "ripetizione-distanziata": 1885, "effetto-test": 2006, "bias-conferma": 1960, "prospect-theory": 1979, "nudge": 2008,
+    "categorie-prototipi": 1975, "problem-solving": 1945, "creativita": 1950, "metacognizione": 1979,
 }

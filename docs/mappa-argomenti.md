@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**123 schede scritte su 123.**
+**132 schede scritte su 132.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -64,6 +64,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Apprendimento per osservazione** — Si impara anche guardando gli altri, senza ricevere premi
 - ✅ **Addestramento con il clicker** — Un «clic» che dice al cane: proprio quello che hai fatto adesso
 - ✅ **Apprendimento per rinforzo e IA** — Le IA che imparano dai premi: l'eredità del comportamentismo
+- ✅ **Ripassare a intervalli** — Un'ora di studio divisa in quattro giorni vale più di un'ora tutta insieme
+- ✅ **Mettersi alla prova** — Per ricordare, è meglio provare a ricordare che rileggere
 
 ## 5. Memoria, pensiero, intelligenza
 *Come ricordiamo, ragioniamo e risolviamo problemi, e quanto ci si può fidare della nostra mente?*
@@ -74,6 +76,13 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **L'intelligenza e il QI** — Che cosa misura davvero un test d'intelligenza?
 - ✅ **Euristiche e bias** — Scorciatoie mentali che funzionano quasi sempre, e sbagliano in modo prevedibile
 - ✅ **Pensiero veloce e lento** — Una mazza e una palla costano 1,10 €. Quanto costa la palla?
+- ✅ **Il bias di conferma** — Cerchiamo le prove che ci danno ragione, non quelle che potrebbero smentirci
+- ✅ **Perdere pesa più che vincere** — Perdere 50 euro fa più male di quanto ne faccia piacere vincerli
+- ✅ **Le spinte gentili** — Mettere la frutta all'altezza degli occhi cambia quello che si mangia?
+- ✅ **Categorie e prototipi** — Il pettirosso è più «uccello» del pinguino
+- ✅ **Risolvere problemi** — Una candela, una scatola di puntine, dei fiammiferi: come attaccare la candela al muro?
+- ✅ **La creatività** — Quanti usi diversi ti vengono in mente per un mattone?
+- ✅ **Sapere di sapere** — Chi sa poco spesso non sa di sapere poco
 - ✅ **Il test di Turing** — Se non riesci a distinguerla da una persona, la macchina pensa?
 - ✅ **La stanza cinese** — Rispondere bene in cinese senza capirne una parola
 

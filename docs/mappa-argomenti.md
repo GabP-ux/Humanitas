@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**132 schede scritte su 132.**
+**141 schede scritte su 141.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -116,6 +116,15 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Motivazione intrinseca ed estrinseca** — Quando un premio può far passare la voglia di fare una cosa
 - ✅ **La piramide dei bisogni** — Un modello famosissimo, che Maslow non disegnò mai come piramide
 - ✅ **Lo stress** — Una reazione utile per un leone, meno per una scadenza che dura mesi
+- ✅ **Emozioni di altre culture** — Sull'atollo di Ifaluk esiste un'emozione che è insieme amore, compassione e tristezza
+- ✅ **Vergogna e colpa** — «Sono sbagliato» oppure «ho fatto una cosa sbagliata»?
+- ✅ **Gestire le emozioni** — Trattenere le lacrime o vedere la situazione in un altro modo: non è la stessa cosa
+- ✅ **L'empatia** — Una bambina con un nome commuove più di milioni di persone in una statistica
+- ✅ **Spinoza e gli affetti** — Non deridere, non piangere, non detestare: capire
+- ✅ **La felicità** — Chi vince alla lotteria è molto più felice un anno dopo? Meno di quanto si pensi
+- ✅ **La psicologia positiva** — Studiare non solo ciò che va male, ma ciò che fa stare bene
+- ✅ **L'amore** — Intimità, passione, impegno: quanti tipi di amore ci sono?
+- ✅ **Il test del marshmallow** — Un marshmallow subito o due se aspetti: che cosa dice del tuo futuro?
 
 ## 9. Noi e gli altri
 *Quanto il comportamento dipende dalla situazione, dal gruppo e da chi consideriamo «dei nostri»?*

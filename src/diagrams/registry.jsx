@@ -13,6 +13,7 @@ import * as O8 from './ondata8'
 import * as O9 from './ondata9'
 import * as O10 from './ondata10'
 import * as O11 from './ondata11'
+import * as O12 from './ondata12'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -152,6 +153,15 @@ export const VIS = {
   'problem-solving': vis(O11.ProblemSolving),
   'creativita': vis(O11.Creativita),
   'metacognizione': vis(O11.Metacognizione),
+  'emozioni-culture': vis(O12.EmozioniCulture),
+  'vergogna-colpa': vis(O12.VergognaColpa),
+  'regolazione-emotiva': vis(O12.RegolazioneEmotiva),
+  'empatia': vis(O12.Empatia),
+  'spinoza-affetti': vis(O12.SpinozaAffetti),
+  'felicita': vis(O12.Felicita),
+  'psicologia-positiva': vis(O12.PsicologiaPositiva),
+  'amore': vis(O12.Amore),
+  'marshmallow': vis(O12.Marshmallow),
 }
 
 export function Visual ({ k, mode }) {

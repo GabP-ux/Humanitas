@@ -32,10 +32,12 @@ subs = {
     "antropologia-sociale": ("antropologia", "Antropologia economica e sociale"),
     "antropologia-rito": ("antropologia", "Rito, religione e magia"),
     "teoria-metodo": ("antropologia", "Teoria e metodo"),
+    "antropologia-psicologica": ("antropologia", "Antropologia psicologica"),
     "filosofia-antica": ("filosofia", "Filosofia antica"),
     "conoscenza": ("filosofia", "Teoria della conoscenza"),
     "filosofia-mente": ("filosofia", "Filosofia della mente"),
     "filosofia-contemporanea": ("filosofia", "Filosofia contemporanea"),
+    "filosofia-moderna": ("filosofia", "Filosofia moderna"),
 }
 principles = [
     {"id": "natura-cultura", "name": "Natura e cultura",

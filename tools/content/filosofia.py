@@ -494,3 +494,24 @@ card(id="kant-conoscenza", name="La rivoluzione copernicana di Kant", aka="«Cri
             "expl": "La mente organizza l'esperienza con forme proprie."},
            {"q": "Che cosa sono spazio e tempo per Kant?", "options": ["Forme con cui percepiamo ogni cosa", "Proprietà delle cose come sono in sé", "Concetti imparati con l'esperienza", "Illusioni prodotte dai sensi"], "correct": 0,
             "expl": "Sono le forme della sensibilità, non cose tra le altre."}])
+
+# ---------------- Ondata 12 ----------------
+card(id="spinoza-affetti", name="Spinoza e gli affetti", aka="Baruch Spinoza, «Etica», 1677", area="filosofia", sub="filosofia-moderna",
+     principles=["corpo-cervello", "bene", "esperienza"], related=["stoicismo", "regolazione-emotiva", "libero-arbitrio", "cartesio"],
+     hook="Non deridere, non piangere, non detestare: capire",
+     short="Il filosofo olandese Baruch Spinoza, nella sua «Etica» pubblicata dopo la morte nel 1677, studiò le emozioni (gli «affetti») come un naturalista studia linee e superfici. Per lui mente e corpo sono due aspetti della stessa realtà, ogni cosa ha una causa, e capire le cause delle nostre passioni è la via per esserne meno schiavi.",
+     steps=["Lo sforzo: ogni essere tende a perseverare nel proprio essere (il «conatus»). Il desiderio è questo sforzo, consapevole di sé.",
+            "Gioia e tristezza: la gioia è il passaggio a una maggiore potenza di agire, la tristezza a una minore. Amore, odio, speranza, paura derivano da queste, unite all'idea di una causa.",
+            "Passioni e azioni: finché un affetto nasce da cause che non comprendiamo, lo subiamo. Quando ne capiamo le cause, diventa meno travolgente: «un affetto che è una passione cessa di essere tale non appena ne formiamo un'idea chiara».",
+            "La libertà: non è sfuggire alle cause, ma comprenderle e agire secondo la propria natura e ragione."],
+     formula="capire le cause di una passione → subirla di meno",
+     variants=[{"name": "Il ponte con la psicologia", "text": "Il neuroscienziato Antonio Damasio dedicò a Spinoza un libro («Alla ricerca di Spinoza», 2003): l'idea di emozioni radicate nel corpo anticipa le teorie moderne."},
+               {"name": "Il ponte con la terapia", "text": "Dare un nome alle emozioni e capirne le cause è parte di molte psicoterapie; alcuni studi mostrano che etichettare un'emozione ne riduce un po' l'intensità."},
+               {"name": "Contro Cartesio", "text": "Per Cartesio mente e corpo erano due sostanze diverse; per Spinoza sono la stessa cosa vista in due modi."}],
+     uses=["Riflettere sulle proprie emozioni", "Storia della filosofia e della psicologia", "Etica"],
+     diagram="spinoza-affetti",
+     source={"title": "Wikipedia – Baruch Spinoza", "url": "https://it.wikipedia.org/wiki/Baruch_Spinoza"},
+     quiz=[{"q": "Che cos'è la gioia per Spinoza?", "options": ["Il passaggio a una maggiore potenza di agire", "Un piacere del corpo separato dalla mente", "Un premio divino per chi agisce bene", "L'assenza di qualsiasi desiderio"], "correct": 0,
+            "expl": "La tristezza è il passaggio opposto, a una potenza minore."},
+           {"q": "Come ci si libera dalle passioni secondo Spinoza?", "options": ["Comprendendone le cause", "Reprimendole con la forza di volontà", "Evitando ogni contatto con gli altri", "Seguendole sempre senza pensare"], "correct": 0,
+            "expl": "Un affetto compreso chiaramente smette di essere una passione subita."}])

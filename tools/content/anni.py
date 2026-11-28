@@ -40,4 +40,7 @@ YEARS = {
     # ondata 11
     "ripetizione-distanziata": 1885, "effetto-test": 2006, "bias-conferma": 1960, "prospect-theory": 1979, "nudge": 2008,
     "categorie-prototipi": 1975, "problem-solving": 1945, "creativita": 1950, "metacognizione": 1979,
+    # ondata 12
+    "emozioni-culture": 1988, "vergogna-colpa": 1946, "regolazione-emotiva": 1998, "empatia": 2007, "spinoza-affetti": 1677,
+    "felicita": 1978, "psicologia-positiva": 1998, "amore": 1986, "marshmallow": 1972,
 }

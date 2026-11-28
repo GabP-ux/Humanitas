@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**141 schede scritte su 141.**
+**150 schede scritte su 150.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -137,6 +137,15 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **L'errore fondamentale di attribuzione** — «È maleducato» o «ha avuto una giornata pessima»?
 - ✅ **Stereotipi e pregiudizio** — Da dove vengono i pregiudizi, e che cosa li riduce davvero
 - ✅ **L'esperimento della prigione di Stanford** — Uno degli esperimenti più famosi, e uno dei più discussi
+- ✅ **Le norme sociali** — «La maggior parte degli ospiti di questa stanza riutilizza gli asciugamani»
+- ✅ **La persuasione** — Perché un piccolo regalo rende difficile dire di no?
+- ✅ **Quando la minoranza convince** — Due persone che dicono sempre «verde» a una diapositiva blu
+- ✅ **Il pensiero di gruppo** — Come può un gruppo di persone brillanti prendere una decisione disastrosa?
+- ✅ **Leadership** — Lo stesso gruppo di ragazzi lavora diversamente con tre stili di guida
+- ✅ **Che cosa ci attira** — Il tuo migliore amico abita probabilmente vicino a te: non è un caso
+- ✅ **Perché aiutiamo** — «Darei la vita per due fratelli o otto cugini»
+- ✅ **L'aggressività** — Siamo più violenti dei nostri antenati? Per molti aspetti, molto meno
+- ✅ **Il capro espiatorio** — Desideriamo ciò che desiderano gli altri, e questo genera rivalità
 
 ## 10. Che cos'è una cultura
 *Che cosa impariamo vivendo in una società, e quanto cambia il modo stesso di pensare?*

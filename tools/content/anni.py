@@ -43,4 +43,7 @@ YEARS = {
     # ondata 12
     "emozioni-culture": 1988, "vergogna-colpa": 1946, "regolazione-emotiva": 1998, "empatia": 2007, "spinoza-affetti": 1677,
     "felicita": 1978, "psicologia-positiva": 1998, "amore": 1986, "marshmallow": 1972,
+    # ondata 13
+    "norme-sociali": 2008, "persuasione": 1984, "minoranza-attiva": 1969, "pensiero-gruppo": 1972, "leadership": 1939,
+    "attrazione": 1950, "altruismo": 1964, "aggressivita": 1939, "capro-espiatorio": 1972,
 }

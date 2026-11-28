@@ -656,3 +656,24 @@ card(id="vergogna-colpa", name="Vergogna e colpa", aka="Ruth Benedict (1946) · 
             "expl": "La colpa riguarda un'azione; la vergogna il sé intero."},
            {"q": "Perché la tesi di Benedict è stata criticata?", "options": ["Contrapponeva le culture in modo troppo netto", "Non parlava affatto del Giappone", "Si basava su esperimenti di laboratorio", "Negava che esistesse la colpa"], "correct": 0,
             "expl": "Ogni società conosce entrambe le emozioni, e Benedict non poté fare ricerca sul campo."}])
+
+# ---------------- Ondata 13 ----------------
+card(id="capro-espiatorio", name="Il capro espiatorio", aka="René Girard, «La violenza e il sacro» (1972)", area="antropologia", sub="antropologia-rito",
+     principles=["influenza-sociale", "simboli", "inconsapevole"], related=["sacro-profano", "identita-sociale", "pregiudizio", "aggressivita"],
+     hook="Desideriamo ciò che desiderano gli altri, e questo genera rivalità",
+     short="Il pensatore francese René Girard, critico letterario e studioso di religioni, propose una teoria ambiziosa. Il desiderio umano è imitativo: vogliamo le cose perché le vogliono gli altri. Questo genera rivalità che possono diffondersi in un gruppo. Molte società, secondo lui, hanno ritrovato la pace concentrando la violenza su una vittima: il capro espiatorio.",
+     steps=["Il desiderio mimetico: un bambino ignora un giocattolo finché un altro bambino non lo prende in mano. Desideriamo secondo un modello.",
+            "La rivalità: chi desidera le stesse cose diventa rivale; le rivalità si imitano e si moltiplicano, fino a una crisi di tutti contro tutti.",
+            "La vittima: il gruppo si unisce contro una persona o un gruppo, spesso diverso o marginale, e lo accusa della crisi. La violenza unanime riporta la pace.",
+            "Il sacro: la vittima viene poi temuta e venerata come responsabile del disordine e dell'ordine ritrovato. Riti di sacrificio e miti, per Girard, ricordano e ripetono questo meccanismo."],
+     formula="desiderio imitato → rivalità → crisi → tutti contro uno → pace (e sacro)",
+     variants=[{"name": "L'origine del nome", "text": "Nel Levitico un capro veniva caricato simbolicamente dei peccati della comunità e mandato nel deserto."},
+               {"name": "Il ponte con la psicologia", "text": "La ricerca su pregiudizio e identità sociale mostra che in tempi di crisi cresce la tendenza a incolpare gruppi esterni."},
+               {"name": "Le critiche", "text": "Molti antropologi trovano la teoria troppo generale: pretende di spiegare quasi tutte le religioni con un solo meccanismo, difficile da verificare."}],
+     uses=["Capire persecuzioni e bullismo", "Studio delle religioni e dei miti", "Letteratura"],
+     diagram="capro-espiatorio",
+     source={"title": "Wikipedia – René Girard", "url": "https://it.wikipedia.org/wiki/Ren%C3%A9_Girard"},
+     quiz=[{"q": "Che cos'è il desiderio mimetico per Girard?", "options": ["Desiderare qualcosa perché lo desiderano gli altri", "Desiderare ciò che è raro e costoso", "Il desiderio di imitare gli animali", "Il desiderio di essere diversi da tutti"], "correct": 0,
+            "expl": "Desideriamo secondo un modello, e questo crea rivalità."},
+           {"q": "Che funzione ha il capro espiatorio nella teoria di Girard?", "options": ["Unire il gruppo e riportare la pace dopo una crisi", "Punire il vero colpevole di un delitto", "Rappresentare gli antenati del gruppo", "Dare inizio a una guerra con i vicini"], "correct": 0,
+            "expl": "La violenza di tutti contro uno ristabilisce l'ordine."}])

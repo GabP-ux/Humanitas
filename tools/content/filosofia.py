@@ -16,9 +16,9 @@ card(id="caverna", name="Il mito della caverna", aka="Platone, «Repubblica», l
      uses=["Dibattito su media e bolle informative", "Filosofia dell'educazione", "Cinema e letteratura"],
      diagram="caverna",
      source={"title": "Wikipedia – Mito della caverna", "url": "https://it.wikipedia.org/wiki/Mito_della_caverna"},
-     quiz=[{"q": "Che cosa vedono i prigionieri sulla parete?", "options": ["Le ombre degli oggetti portati davanti al fuoco", "Il sole riflesso", "Dipinti fatti da loro", "Altri prigionieri"], "correct": 0,
+     quiz=[{"q": "Che cosa vedono i prigionieri sulla parete?", "options": ["Le ombre degli oggetti davanti al fuoco", "Il riflesso del sole che entra", "Le figure dipinte dagli altri", "Il fuoco che brucia alle spalle"], "correct": 0,
             "expl": "Il fuoco alle loro spalle proietta sulla parete le ombre degli oggetti che passano lungo il muretto."},
-           {"q": "Che cosa rappresenta il sole nel mito?", "options": ["L'idea del Bene, che rende conoscibile tutto", "Il fuoco della caverna", "La morte di Socrate", "L'opinione comune"], "correct": 0,
+           {"q": "Che cosa rappresenta il sole nel mito?", "options": ["L'idea del Bene, che rende conoscibile tutto", "Il fuoco che proietta le ombre sulla parete", "La libertà del prigioniero che riesce a uscire", "Le opinioni comuni di chi resta nella caverna"], "correct": 0,
             "expl": "Come il sole rende visibili le cose, l'idea del Bene rende comprensibile la realtà."}])
 
 card(id="tabula-rasa", name="Tabula rasa", aka="John Locke, «Saggio sull'intelletto umano», 1690", area="filosofia", sub="conoscenza",
@@ -37,9 +37,9 @@ card(id="tabula-rasa", name="Tabula rasa", aka="John Locke, «Saggio sull'intell
      uses=["Dibattito natura/cultura", "Pedagogia", "Origini del comportamentismo"],
      diagram="tabula-rasa",
      source={"title": "Wikipedia – Tabula rasa", "url": "https://it.wikipedia.org/wiki/Tabula_rasa"},
-     quiz=[{"q": "Per Locke, da dove vengono le idee?", "options": ["Dall'esperienza: sensazione e riflessione", "Sono innate", "Dalla rivelazione", "Dal linguaggio"], "correct": 0,
+     quiz=[{"q": "Per Locke, da dove vengono le idee?", "options": ["Dall'esperienza: sensazione e riflessione", "Sono innate: nascono con noi", "Dalla ragione, senza i sensi", "Dal linguaggio imparato dagli adulti"], "correct": 0,
             "expl": "Le idee arrivano dai sensi (sensazione) o dall'osservazione della nostra mente (riflessione)."},
-           {"q": "Che cosa aggiunse Leibniz alla massima «niente è nell'intelletto che prima non sia stato nei sensi»?", "options": ["«Tranne l'intelletto stesso»", "«E nei sogni»", "«Tranne Dio»", "«Solo nei bambini»"], "correct": 0,
+           {"q": "Che cosa aggiunse Leibniz alla massima «niente è nell'intelletto che prima non sia stato nei sensi»?", "options": ["«Tranne l'intelletto stesso»", "«Tranne le idee innate di Dio»", "«Se non nei sogni»", "«Tranne nei bambini»"], "correct": 0,
             "expl": "Per Leibniz la mente ha strutture proprie che non vengono dall'esperienza."}])
 
 card(id="stanza-cinese", name="La stanza cinese", aka="John Searle, 1980", area="filosofia", sub="filosofia-mente",
@@ -58,9 +58,9 @@ card(id="stanza-cinese", name="La stanza cinese", aka="John Searle, 1980", area=
      uses=["Dibattito sull'intelligenza artificiale", "Filosofia del linguaggio", "Scienze cognitive"],
      diagram="stanza-cinese",
      source={"title": "Wikipedia – Stanza cinese", "url": "https://it.wikipedia.org/wiki/Stanza_cinese"},
-     quiz=[{"q": "Che cosa vuole dimostrare Searle con la stanza cinese?", "options": ["Che manipolare simboli secondo regole non basta per capirli", "Che il cinese è difficile", "Che i computer non sanno calcolare", "Che il test di Turing è facile"], "correct": 0,
+     quiz=[{"q": "Che cosa vuole dimostrare Searle con la stanza cinese?", "options": ["Che manipolare simboli secondo regole non basta per capirli", "Che i computer non potranno mai tradurre testi in cinese", "Che il test di Turing è troppo facile da superare", "Che le regole del manuale non possono essere complete"], "correct": 0,
             "expl": "La sintassi (le regole sulle forme dei simboli) non produce da sola la semantica (il significato)."},
-           {"q": "Che cosa sostiene la «risposta dei sistemi»?", "options": ["Che a capire è il sistema intero, non la persona", "Che la stanza è troppo piccola", "Che Searle conosce il cinese", "Che il manuale è sbagliato"], "correct": 0,
+           {"q": "Che cosa sostiene la «risposta dei sistemi»?", "options": ["Che a capire è il sistema intero, non la persona", "Che la persona nella stanza impara piano piano il cinese", "Che il manuale stesso capisce il cinese al posto suo", "Che nessuno capisce nulla, né la persona né la stanza"], "correct": 0,
             "expl": "Secondo questa obiezione la comprensione appartiene all'insieme di persona, regole e memoria."}])
 
 card(id="mente-corpo", name="Il problema mente-corpo", aka="da Cartesio a oggi", area="filosofia", sub="filosofia-mente",
@@ -78,7 +78,7 @@ card(id="mente-corpo", name="Il problema mente-corpo", aka="da Cartesio a oggi",
      uses=["Neuroscienze", "Intelligenza artificiale", "Medicina e anestesia", "Etica degli animali"],
      diagram="mente-corpo",
      source={"title": "Wikipedia – Problema mente-corpo", "url": "https://it.wikipedia.org/wiki/Problema_mente-corpo"},
-     quiz=[{"q": "Secondo il funzionalismo, che cosa definisce uno stato mentale?", "options": ["Il ruolo che svolge tra cause ed effetti", "La materia di cui è fatto", "Una sostanza non fisica", "La ghiandola pineale"], "correct": 0,
+     quiz=[{"q": "Secondo il funzionalismo, che cosa definisce uno stato mentale?", "options": ["Il ruolo che svolge tra cause ed effetti", "La materia di cui è fatto il cervello", "Una sostanza non fisica, separata dal corpo", "Il comportamento visibile e nient'altro"], "correct": 0,
             "expl": "Per il funzionalismo conta che cosa fa uno stato mentale, non di che cosa è fatto."},
            {"q": "Chi parlò del «fantasma nella macchina» per criticare il dualismo?", "options": ["Gilbert Ryle", "Cartesio", "Platone", "John Locke"], "correct": 0,
             "expl": "Nel 1949 Ryle definì così l'idea cartesiana di una mente separata che abita il corpo."}])
@@ -100,9 +100,9 @@ card(id="socrate", name="Socrate e il «so di non sapere»", aka="Atene, 470/469
      uses=["Metodo socratico nella didattica", "Terapia cognitiva (domande che mettono in dubbio i pensieri)", "Pensiero critico", "Coaching"],
      diagram="socrate",
      source={"title": "Wikipedia – Socrate", "url": "https://it.wikipedia.org/wiki/Socrate"},
-     quiz=[{"q": "Che cos'è l'elenchos socratico?", "options": ["La confutazione di una definizione con domande e controesempi", "Una legge di Atene", "Un tipo di sacrificio", "Un libro scritto da Socrate"], "correct": 0,
+     quiz=[{"q": "Che cos'è l'elenchos socratico?", "options": ["La confutazione di una definizione con controesempi", "La raccolta delle leggi della città di Atene", "Il discorso di difesa di Socrate al processo", "Un dialogo scritto da Socrate sulla giustizia"], "correct": 0,
             "expl": "Socrate mostrava, domanda dopo domanda, che la definizione proposta portava a contraddizioni o non copriva tutti i casi."},
-           {"q": "Perché per Socrate «sapere di non sapere» è un vantaggio?", "options": ["Perché solo chi riconosce di non sapere si mette davvero a cercare", "Perché così si evitano le domande", "Perché l'ignoranza è una virtù", "Perché gli dèi lo proibivano"], "correct": 0,
+           {"q": "Perché per Socrate «sapere di non sapere» è un vantaggio?", "options": ["Perché solo chi sa di non sapere si mette a cercare", "Perché così si evita di dover rispondere alle domande", "Perché l'ignoranza protegge dagli errori morali", "Perché gli dèi premiano chi non pretende di sapere"], "correct": 0,
             "expl": "Chi crede di sapere già non cerca più; riconoscere i limiti è il punto di partenza della ricerca."}])
 
 card(id="cartesio", name="Cartesio: penso, dunque sono", aka="René Descartes, 1637 · 1641", area="filosofia", sub="conoscenza",
@@ -121,7 +121,7 @@ card(id="cartesio", name="Cartesio: penso, dunque sono", aka="René Descartes, 1
      uses=["Filosofia della conoscenza", "Scenari come Matrix e le simulazioni", "Pensiero critico"],
      diagram="cartesio",
      source={"title": "Wikipedia – Cogito ergo sum", "url": "https://it.wikipedia.org/wiki/Cogito_ergo_sum"},
-     quiz=[{"q": "Perché il cogito resiste anche al genio maligno?", "options": ["Perché per essere ingannato devo comunque pensare, quindi esistere", "Perché il genio maligno non esiste", "Perché i sensi lo confermano", "Perché lo dice la matematica"], "correct": 0,
+     quiz=[{"q": "Perché il cogito resiste anche al genio maligno?", "options": ["Perché per essere ingannato devo pensare, quindi esistere", "Perché un dio buono non permetterebbe un inganno così", "Perché i sensi ci mostrano chiaramente che esistiamo", "Perché la matematica è vera anche se si sogna"], "correct": 0,
             "expl": "Qualunque inganno presuppone qualcuno che viene ingannato e che pensa: l'esistenza di chi pensa è certa."},
            {"q": "Che tipo di dubbio è quello di Cartesio?", "options": ["Metodico: dubita per trovare una base certa", "Scettico: conclude che nulla si può sapere", "Religioso", "Casuale"], "correct": 0,
             "expl": "Il dubbio è uno strumento: serve a scartare tutto ciò che non è assolutamente certo, per ricostruire il sapere su basi solide."}])
@@ -142,9 +142,9 @@ card(id="test-turing", name="Il test di Turing", aka="Alan Turing, «Computing M
      uses=["Dibattito sull'intelligenza artificiale", "CAPTCHA (un test di Turing al contrario)", "Valutazione dei chatbot"],
      diagram="test-turing",
      source={"title": "Wikipedia – Test di Turing", "url": "https://it.wikipedia.org/wiki/Test_di_Turing"},
-     quiz=[{"q": "Perché nel test si comunica solo per iscritto?", "options": ["Perché conti solo il pensiero espresso, non voce o aspetto", "Perché nel 1950 non c'erano microfoni", "Per rendere il gioco più lento", "Perché la macchina non sa leggere"], "correct": 0,
+     quiz=[{"q": "Perché nel test si comunica solo per iscritto?", "options": ["Perché conti solo il pensiero espresso, non voce o aspetto", "Perché nel 1950 la voce sintetica era ancora impossibile", "Per rallentare il gioco e dare tempo alla macchina", "Perché l'esaminatore non veda la stanza della macchina"], "correct": 0,
             "expl": "Turing voleva separare l'intelligenza dalle caratteristiche fisiche: si giudica solo dalle risposte."},
-           {"q": "Che cos'è un CAPTCHA rispetto al test di Turing?", "options": ["Un test al contrario: è la macchina a dover riconoscere l'umano", "Una versione più difficile per le persone", "Un programma che supera il test", "Un tipo di stanza cinese"], "correct": 0,
+           {"q": "Che cos'è un CAPTCHA rispetto al test di Turing?", "options": ["Un test al contrario: è la macchina a dover riconoscere l'umano", "Un test più difficile, che anche molte persone falliscono", "Un programma che riesce a superare il test di Turing", "Una versione della stanza cinese fatta con le immagini"], "correct": 0,
             "expl": "Nel CAPTCHA è un programma a fare da esaminatore, per tenere fuori i programmi automatici."}])
 
 card(id="linguaggio-privato", name="Wittgenstein e il linguaggio privato", aka="Ludwig Wittgenstein, «Ricerche filosofiche», 1953", area="filosofia", sub="filosofia-linguaggio",
@@ -163,9 +163,9 @@ card(id="linguaggio-privato", name="Wittgenstein e il linguaggio privato", aka="
      uses=["Filosofia della mente", "Linguistica", "Psicologia del dolore", "Discussioni sull'IA e il significato"],
      diagram="linguaggio-privato",
      source={"title": "Wikipedia – Argomento del linguaggio privato", "url": "https://it.wikipedia.org/wiki/Argomento_del_linguaggio_privato"},
-     quiz=[{"q": "Qual è il problema del diario con il segno «S»?", "options": ["Non c'è modo di distinguere un uso corretto da uno che solo sembra corretto", "Il calendario è troppo piccolo", "La sensazione è troppo forte", "Gli altri possono leggerlo"], "correct": 0,
+     quiz=[{"q": "Qual è il problema del diario con il segno «S»?", "options": ["Non si può distinguere un uso corretto da uno che sembra tale", "La sensazione è troppo vaga per essere descritta a parole", "Gli altri potrebbero leggere il diario e capire il segno", "Il segno «S» si confonde con le altre lettere del diario"], "correct": 0,
             "expl": "Senza un controllo pubblico, «giusto» significa solo «mi sembra giusto»: e allora non c'è una vera regola."},
-           {"q": "Che cosa mostra l'immagine dello scarabeo nella scatola?", "options": ["Che il contenuto privato non conta per il significato della parola", "Che tutti hanno lo stesso scarabeo", "Che gli scarabei sono privati", "Che bisogna aprire le scatole"], "correct": 0,
+           {"q": "Che cosa mostra l'immagine dello scarabeo nella scatola?", "options": ["Che il contenuto privato non conta per il significato della parola", "Che ognuno ha un contenuto diverso, e il significato cambia", "Che bisogna aprire le scatole per capire le parole", "Che i contenuti privati si possono descrivere con precisione"], "correct": 0,
             "expl": "La parola funziona nel gioco comune anche se il contenuto di ogni scatola è diverso o manca: il significato non dipende da esso."}])
 
 # ---------------- Ondata 3 ----------------
@@ -185,9 +185,9 @@ card(id="hume-induzione", name="Hume e il problema dell'induzione", aka="David H
      uses=["Filosofia della scienza", "Statistica e previsioni", "Investimenti («i rendimenti passati non garantiscono…»)", "Apprendimento automatico"],
      diagram="hume",
      source={"title": "Wikipedia – Problema dell'induzione", "url": "https://it.wikipedia.org/wiki/Problema_dell%27induzione"},
-     quiz=[{"q": "Per Hume, da dove viene l'idea di connessione necessaria tra causa ed effetto?", "options": ["Dall'abitudine di vedere eventi che si susseguono", "Da una dimostrazione logica", "Dai sensi, che la vedono", "Da Dio"], "correct": 0,
+     quiz=[{"q": "Per Hume, da dove viene l'idea di connessione necessaria tra causa ed effetto?", "options": ["Dall'abitudine di vedere eventi che si susseguono", "Da una dimostrazione logica", "Dai sensi, che la percepiscono", "Da un'idea innata presente nella mente"], "correct": 0,
             "expl": "Vediamo solo successioni ripetute; l'aspettativa che nasce dalla ripetizione ci fa parlare di necessità."},
-           {"q": "Che cosa insegna l'esempio del pollo?", "options": ["Che una regolarità passata non garantisce il futuro", "Che i polli sono ingenui", "Che bisogna mangiare tutti i giorni", "Che il contadino è buono"], "correct": 0,
+           {"q": "Che cosa insegna l'esempio del pollo?", "options": ["Che una regolarità passata non garantisce il futuro", "Che gli animali ragionano per abitudine come noi", "Che chi ci nutre lo fa sempre per il nostro bene", "Che le previsioni sono certe se basate su tanti casi"], "correct": 0,
             "expl": "Cento giorni di cibo non dimostrano che arriverà anche il centunesimo: è il problema dell'induzione."}])
 
 card(id="stoicismo", name="Lo stoicismo", aka="Zenone, Seneca, Epitteto, Marco Aurelio", area="filosofia", sub="filosofia-antica",
@@ -205,9 +205,9 @@ card(id="stoicismo", name="Lo stoicismo", aka="Zenone, Seneca, Epitteto, Marco A
      uses=["Terapia cognitivo-comportamentale", "Gestione dello stress", "Sport e leadership", "Libri di crescita personale"],
      diagram="stoicismo",
      source={"title": "Wikipedia – Stoicismo", "url": "https://it.wikipedia.org/wiki/Stoicismo"},
-     quiz=[{"q": "Per Epitteto, che cosa dipende da noi?", "options": ["I nostri giudizi e le nostre scelte", "La salute del corpo", "L'opinione degli altri", "La ricchezza"], "correct": 0,
+     quiz=[{"q": "Per Epitteto, che cosa dipende da noi?", "options": ["I nostri giudizi e le nostre scelte", "La salute e il corpo", "L'opinione degli altri", "I beni e la ricchezza che possediamo"], "correct": 0,
             "expl": "Corpo, beni e reputazione non sono del tutto in nostro potere; giudizi, intenzioni e scelte sì."},
-           {"q": "Quale idea stoica ritroviamo nelle terapie cognitive?", "options": ["Le emozioni dipendono da come interpretiamo gli eventi", "Bisogna reprimere tutte le emozioni", "Il destino è già scritto", "I sogni rivelano l'inconscio"], "correct": 0,
+           {"q": "Quale idea stoica ritroviamo nelle terapie cognitive?", "options": ["Le emozioni dipendono da come interpretiamo gli eventi", "Le emozioni vanno represse fino a non provarle più", "Il futuro è già scritto e non possiamo cambiarlo", "Le emozioni nascono da desideri rimossi nell'infanzia"], "correct": 0,
             "expl": "Ellis e Beck citavano Epitteto: lavorando sui giudizi si cambiano anche le emozioni."}])
 
 card(id="etica-virtu", name="L'etica delle virtù", aka="Aristotele, «Etica Nicomachea»", area="filosofia", sub="etica",
@@ -227,7 +227,7 @@ card(id="etica-virtu", name="L'etica delle virtù", aka="Aristotele, «Etica Nic
      source={"title": "Wikipedia – Etica delle virtù", "url": "https://it.wikipedia.org/wiki/Etica_delle_virt%C3%B9"},
      quiz=[{"q": "Per Aristotele il coraggio sta tra…", "options": ["viltà e temerarietà", "paura e gioia", "forza e debolezza", "guerra e pace"], "correct": 0,
             "expl": "È il giusto mezzo tra il difetto (viltà) e l'eccesso (temerarietà)."},
-           {"q": "Come si diventa virtuosi secondo Aristotele?", "options": ["Compiendo azioni virtuose finché diventano un'abitudine", "Leggendo le regole morali", "Nascendo con il giusto carattere", "Seguendo i propri desideri"], "correct": 0,
+           {"q": "Come si diventa virtuosi secondo Aristotele?", "options": ["Compiendo azioni virtuose finché diventano un'abitudine", "Studiando le regole morali finché le si conosce bene", "Nascendo con un carattere già incline al bene", "Seguendo ogni volta il proprio sentimento del momento"], "correct": 0,
             "expl": "Si diventa giusti facendo cose giuste: la virtù si forma con la pratica."}])
 
 card(id="utilitarismo", name="L'utilitarismo", aka="Jeremy Bentham e John Stuart Mill", area="filosofia", sub="etica",
@@ -246,9 +246,9 @@ card(id="utilitarismo", name="L'utilitarismo", aka="Jeremy Bentham e John Stuart
      uses=["Politiche pubbliche e analisi costi-benefici", "Altruismo efficace", "Etica degli animali (Peter Singer)", "Dilemmi delle auto a guida autonoma"],
      diagram="utilitarismo",
      source={"title": "Wikipedia – Utilitarismo", "url": "https://it.wikipedia.org/wiki/Utilitarismo"},
-     quiz=[{"q": "Come giudica un'azione l'utilitarismo?", "options": ["Dalle sue conseguenze sul benessere di tutti", "Dall'intenzione di chi agisce", "Dal carattere della persona", "Dalla legge in vigore"], "correct": 0,
+     quiz=[{"q": "Come giudica un'azione l'utilitarismo?", "options": ["Dalle sue conseguenze sul benessere di tutti", "Dall'intenzione di chi compie l'azione", "Dal rispetto di un dovere universale", "Dal carattere virtuoso di chi agisce"], "correct": 0,
             "expl": "È una teoria «consequenzialista»: conta il saldo di benessere e sofferenza prodotto."},
-           {"q": "Qual è una critica classica all'utilitarismo?", "options": ["Potrebbe giustificare il sacrificio di un innocente per il bene di molti", "Non considera le conseguenze", "Vale solo per gli animali", "È troppo legato alla religione"], "correct": 0,
+           {"q": "Qual è una critica classica all'utilitarismo?", "options": ["Potrebbe giustificare il sacrificio di un innocente", "Ignora del tutto le conseguenze delle azioni sulle persone", "Considera solo il benessere di chi compie l'azione", "Si basa su comandamenti religiosi difficili da giustificare"], "correct": 0,
             "expl": "Contare solo il saldo complessivo può entrare in conflitto con diritti e giustizia verso il singolo."}])
 
 card(id="kant-imperativo", name="L'imperativo categorico", aka="Immanuel Kant, 1785", area="filosofia", sub="etica",
@@ -266,9 +266,9 @@ card(id="kant-imperativo", name="L'imperativo categorico", aka="Immanuel Kant, 1
      uses=["Diritti umani", "Bioetica e consenso informato", "Etica del lavoro e dei dati personali"],
      diagram="kant-imperativo",
      source={"title": "Wikipedia – Imperativo categorico", "url": "https://it.wikipedia.org/wiki/Imperativo_categorico"},
-     quiz=[{"q": "Perché per Kant la promessa falsa non supera il test?", "options": ["Perché, se la facessero tutti, le promesse perderebbero senso", "Perché ha brutte conseguenze", "Perché è illegale", "Perché è scortese"], "correct": 0,
+     quiz=[{"q": "Perché per Kant la promessa falsa non supera il test?", "options": ["Perché, se la facessero tutti, le promesse perderebbero senso", "Perché di solito porta conseguenze negative a chi la fa", "Perché è vietata dalle leggi della maggior parte dei paesi", "Perché chi la riceve ne soffre più di chi la fa"], "correct": 0,
             "expl": "Universalizzata, la regola distrugge la fiducia nelle promesse e quindi rende impossibile se stessa."},
-           {"q": "Che differenza c'è tra imperativo ipotetico e categorico?", "options": ["L'ipotetico dipende da uno scopo, il categorico vale senza condizioni", "Il categorico è più gentile", "L'ipotetico vale per tutti", "Non c'è differenza"], "correct": 0,
+           {"q": "Che differenza c'è tra imperativo ipotetico e categorico?", "options": ["L'ipotetico dipende da uno scopo, il categorico vale senza condizioni", "Il categorico dipende da uno scopo, l'ipotetico vale sempre", "L'ipotetico riguarda le leggi, il categorico la morale", "Il categorico vale per pochi, l'ipotetico per tutti"], "correct": 0,
             "expl": "«Se vuoi X, fai Y» è ipotetico; il comando morale vale per chiunque, qualunque cosa desideri."}])
 
 # ---------------- Ondata 6 ----------------
@@ -287,9 +287,9 @@ card(id="saussure", name="Significante e significato", aka="Ferdinand de Saussur
      uses=["Linguistica", "Semiotica e comunicazione", "Branding e design dei segni"],
      diagram="saussure",
      source={"title": "Wikipedia – Ferdinand de Saussure", "url": "https://it.wikipedia.org/wiki/Ferdinand_de_Saussure"},
-     quiz=[{"q": "Che cosa significa che il segno è «arbitrario»?", "options": ["Che non c'è un legame naturale tra suono e concetto", "Che ognuno usa le parole come vuole", "Che le parole cambiano ogni giorno", "Che i segni non hanno significato"], "correct": 0,
+     quiz=[{"q": "Che cosa significa che il segno è «arbitrario»?", "options": ["Che non c'è un legame naturale tra suono e concetto", "Che ognuno può dare alle parole il significato che vuole", "Che il significato di una parola cambia ogni giorno", "Che le parole imitano i suoni delle cose che indicano"], "correct": 0,
             "expl": "Lo stesso concetto ha suoni diversi in lingue diverse: il legame è una convenzione."},
-           {"q": "Come si formò il «Corso di linguistica generale»?", "options": ["Dagli appunti degli studenti, dopo la morte di Saussure", "Lo scrisse Saussure da giovane", "È una raccolta di lettere", "È un dizionario"], "correct": 0,
+           {"q": "Come si formò il «Corso di linguistica generale»?", "options": ["Dagli appunti degli studenti, dopo la morte di Saussure", "Lo scrisse Saussure da giovane, prima di insegnare", "Fu ricostruito dalle sue lettere ai colleghi", "Fu dettato da Saussure ai suoi assistenti"], "correct": 0,
             "expl": "Lo curarono gli allievi Bally e Sechehaye nel 1916."}])
 
 # ---------------- Ondata 7 ----------------
@@ -308,9 +308,9 @@ card(id="coscienza", name="Che effetto fa essere un pipistrello?", aka="Thomas N
      uses=["Neuroscienze della coscienza", "Anestesia e stati vegetativi", "Dibattito su animali e intelligenza artificiale"],
      diagram="coscienza",
      source={"title": "Wikipedia – Che cosa si prova a essere un pipistrello?", "url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F"},
-     quiz=[{"q": "Che cosa sono i qualia?", "options": ["Le qualità dell'esperienza vissuta, come il rosso visto", "Parti del neurone", "Unità di misura", "Tipi di memoria"], "correct": 0,
+     quiz=[{"q": "Che cosa sono i qualia?", "options": ["Le qualità dell'esperienza vissuta, come il rosso visto", "Le cellule del cervello legate alla vista e al tatto", "Le unità con cui si misura l'attività cerebrale", "I ricordi delle esperienze vissute nel passato"], "correct": 0,
             "expl": "Sono il «che effetto fa» di un'esperienza."},
-           {"q": "Che cosa vuole mostrare l'esempio di Mary?", "options": ["Che conoscere tutti i fatti fisici forse non basta a conoscere l'esperienza", "Che il colore non esiste", "Che le scienziate vivono in stanze", "Che il rosso è il colore migliore"], "correct": 0,
+           {"q": "Che cosa vuole mostrare l'esempio di Mary?", "options": ["Che conoscere i fatti fisici forse non basta a conoscere l'esperienza", "Che chi vive senza colori non può capire la fisica", "Che il cervello percepisce il colore solo da adulto", "Che la scienza ha già spiegato tutta l'esperienza"], "correct": 0,
             "expl": "Se Mary impara qualcosa vedendo il rosso, qualcosa mancava nelle sue conoscenze fisiche."}])
 
 card(id="contratto-sociale", name="Il contratto sociale", aka="Hobbes 1651 · Locke 1689 · Rousseau 1762", area="filosofia", sub="etica",
@@ -328,7 +328,7 @@ card(id="contratto-sociale", name="Il contratto sociale", aka="Hobbes 1651 · Lo
      uses=["Teoria politica e costituzioni", "Diritti umani", "Discussioni su legittimità e disobbedienza"],
      diagram="contratto-sociale",
      source={"title": "Wikipedia – Contrattualismo", "url": "https://it.wikipedia.org/wiki/Contrattualismo"},
-     quiz=[{"q": "Come descrive Hobbes lo stato di natura?", "options": ["Una guerra di tutti contro tutti", "Un paradiso pacifico", "Una società di mercanti", "Un villaggio agricolo"], "correct": 0,
+     quiz=[{"q": "Come descrive Hobbes lo stato di natura?", "options": ["Una guerra di tutti contro tutti", "Una pace innocente e naturale", "Uno scambio libero tra mercanti", "Un ordine guidato dagli anziani"], "correct": 0,
             "expl": "Per questo, secondo lui, serve un sovrano forte."},
            {"q": "Per Locke, che cosa si può fare se il governo viola i diritti naturali?", "options": ["Ribellarsi", "Nulla", "Emigrare per forza", "Votare un nuovo re"], "correct": 0,
             "expl": "Il governo è legittimo solo finché protegge vita, libertà e proprietà."}])
@@ -348,9 +348,9 @@ card(id="dilemma-carrello", name="Il dilemma del carrello", aka="Philippa Foot, 
      uses=["Etica delle auto a guida autonoma", "Medicina d'urgenza e triage", "Discutere le teorie morali"],
      diagram="dilemma-carrello",
      source={"title": "Wikipedia – Problema del carrello ferroviario", "url": "https://it.wikipedia.org/wiki/Problema_del_carrello_ferroviario"},
-     quiz=[{"q": "Perché il dilemma del ponte è un problema per l'utilitarismo semplice?", "options": ["Il conto è lo stesso, ma quasi tutti rifiutano di spingere", "Perché nessuno salva i cinque", "Perché i ponti sono pericolosi", "Perché non ci sono conseguenze"], "correct": 0,
+     quiz=[{"q": "Perché il dilemma del ponte è un problema per l'utilitarismo semplice?", "options": ["Il conto è lo stesso, ma quasi tutti rifiutano di spingere", "Nel caso del ponte si salvano meno persone che con la leva", "Spingere qualcuno ha conseguenze peggiori che deviare", "Nel caso della leva la persona sul binario può spostarsi"], "correct": 0,
             "expl": "Se contassero solo le conseguenze, spingere sarebbe come tirare la leva."},
-           {"q": "Che cosa raccolse il progetto «Moral Machine»?", "options": ["Milioni di decisioni su dilemmi di auto senza conducente in tutto il mondo", "Le opinioni di 10 filosofi", "Dati sui treni", "Leggi sul traffico"], "correct": 0,
+           {"q": "Che cosa raccolse il progetto «Moral Machine»?", "options": ["Milioni di decisioni su dilemmi di auto senza conducente", "Le opinioni di un gruppo di filosofi sul dilemma del ponte", "I dati sugli incidenti ferroviari causati da errori umani", "Le leggi sul traffico delle auto senza conducente nel mondo"], "correct": 0,
             "expl": "Circa 40 milioni di decisioni da 233 paesi e territori."}])
 
 # ---------------- Ondata 8 ----------------
@@ -369,9 +369,9 @@ card(id="libero-arbitrio", name="Libero arbitrio e determinismo", aka="dal compa
      uses=["Diritto e responsabilità penale", "Etica", "Neuroscienze della decisione"],
      diagram="libero-arbitrio",
      source={"title": "Wikipedia – Libero arbitrio", "url": "https://it.wikipedia.org/wiki/Libero_arbitrio"},
-     quiz=[{"q": "Che cosa sostiene il compatibilismo?", "options": ["Che si è liberi se si agisce secondo le proprie ragioni senza costrizioni, anche in un mondo di cause", "Che la libertà non esiste", "Che nulla ha una causa", "Che solo gli animali sono liberi"], "correct": 0,
+     quiz=[{"q": "Che cosa sostiene il compatibilismo?", "options": ["Che si è liberi se si agisce per le proprie ragioni, senza costrizioni", "Che siamo liberi solo quando un'azione non ha alcuna causa precedente", "Che la libertà è un'illusione perché ogni scelta è già determinata", "Che siamo liberi solo nelle scelte morali, non in quelle quotidiane"], "correct": 0,
             "expl": "Per Hume e molti altri, libertà e determinismo non si escludono."},
-           {"q": "Che cosa trovò Libet?", "options": ["Un'attività cerebrale che precedeva la consapevolezza di aver deciso", "Che le decisioni sono sempre coscienti", "Che il cervello non si attiva prima dei movimenti", "Che il libero arbitrio è dimostrato"], "correct": 0,
+           {"q": "Che cosa trovò Libet?", "options": ["Un'attività cerebrale che precedeva la consapevolezza di aver deciso", "Che la decisione cosciente arrivava prima di ogni attività", "Che il movimento iniziava prima dell'attività cerebrale", "Che le persone sbagliavano sempre l'ora del movimento"], "correct": 0,
             "expl": "Il risultato è molto discusso: oggi se ne danno interpretazioni diverse."}])
 
 card(id="popper", name="La falsificabilità", aka="Karl Popper, «Logica della scoperta scientifica», 1934", area="filosofia", sub="conoscenza",
@@ -391,7 +391,7 @@ card(id="popper", name="La falsificabilità", aka="Karl Popper, «Logica della s
      source={"title": "Wikipedia – Falsificabilità", "url": "https://it.wikipedia.org/wiki/Falsificabilit%C3%A0"},
      quiz=[{"q": "Quando una teoria è scientifica secondo Popper?", "options": ["Quando può essere smentita dai fatti", "Quando è confermata molte volte", "Quando la pensano tutti", "Quando spiega ogni cosa"], "correct": 0,
             "expl": "La possibilità di essere smentita è il criterio."},
-           {"q": "Perché l'eclisse del 1919 era importante?", "options": ["Poteva smentire la previsione di Einstein, e non lo fece", "Dimostrò definitivamente la relatività", "Smentì Einstein", "Non c'entrava con la fisica"], "correct": 0,
+           {"q": "Perché l'eclisse del 1919 era importante?", "options": ["Poteva smentire la previsione di Einstein, e non lo fece", "Dimostrò in modo definitivo che la relatività è vera", "Smentì la previsione di Einstein sulla luce delle stelle", "Confermò la teoria di Newton sulla gravità della luce"], "correct": 0,
             "expl": "Una previsione rischiosa che superò la prova."}])
 
 card(id="kuhn", name="Le rivoluzioni scientifiche", aka="Thomas Kuhn, 1962", area="filosofia", sub="conoscenza",
@@ -409,9 +409,9 @@ card(id="kuhn", name="Le rivoluzioni scientifiche", aka="Thomas Kuhn, 1962", are
      uses=["Storia della scienza", "Innovazione e cambiamento nelle organizzazioni", "Capire i dibattiti scientifici"],
      diagram="kuhn",
      source={"title": "Wikipedia – La struttura delle rivoluzioni scientifiche", "url": "https://it.wikipedia.org/wiki/La_struttura_delle_rivoluzioni_scientifiche"},
-     quiz=[{"q": "Che cos'è la «scienza normale» per Kuhn?", "options": ["Il lavoro dentro un paradigma condiviso, risolvendo rompicapo", "La scienza fatta male", "La divulgazione", "Una rivoluzione"], "correct": 0,
+     quiz=[{"q": "Che cos'è la «scienza normale» per Kuhn?", "options": ["Il lavoro di routine dentro un paradigma condiviso", "La scienza fatta senza un metodo rigoroso", "Il momento in cui un paradigma viene abbandonato", "La divulgazione dei risultati al grande pubblico"], "correct": 0,
             "expl": "Le basi non vengono messe in discussione finché non arriva una crisi."},
-           {"q": "Che cosa scatena una rivoluzione scientifica?", "options": ["L'accumulo di anomalie che il paradigma non spiega", "Un singolo esperimento riuscito", "Una legge dello Stato", "Il caso"], "correct": 0,
+           {"q": "Che cosa scatena una rivoluzione scientifica?", "options": ["L'accumulo di anomalie che il paradigma non spiega", "Un singolo esperimento che smentisce la teoria", "Una nuova tecnologia che rende tutto più preciso", "La decisione di un gruppo di scienziati famosi"], "correct": 0,
             "expl": "Quando le anomalie sono troppe, si apre la crisi."}])
 
 # ---------------- Ondata 9 ----------------
@@ -430,9 +430,9 @@ card(id="velo-ignoranza", name="Il velo d'ignoranza", aka="John Rawls, «Una teo
      uses=["Politiche fiscali e welfare", "Bioetica e allocazione delle risorse", "Discussioni sull'equità"],
      diagram="velo-ignoranza",
      source={"title": "Wikipedia – Velo d'ignoranza", "url": "https://it.wikipedia.org/wiki/Velo_d%27ignoranza"},
-     quiz=[{"q": "Che cosa non sai dietro il velo d'ignoranza?", "options": ["Quale posto occuperai nella società", "Come funziona l'economia", "Che esistono le leggi", "Che cosa sia la giustizia"], "correct": 0,
+     quiz=[{"q": "Che cosa non sai dietro il velo d'ignoranza?", "options": ["Quale posto occuperai nella società", "Come funziona l'economia", "Quali leggi esistono già", "Che cosa sia giusto in generale"], "correct": 0,
             "expl": "Conosci la società in generale, ma non la tua posizione."},
-           {"q": "Che cosa dice il principio di differenza?", "options": ["Le disuguaglianze sono accettabili solo se aiutano i più svantaggiati", "Tutti devono avere esattamente lo stesso", "Chi ha di più merita sempre di più", "Le differenze non contano"], "correct": 0,
+           {"q": "Che cosa dice il principio di differenza?", "options": ["Le disuguaglianze sono accettabili solo se aiutano i più svantaggiati", "Tutti devono ricevere esattamente la stessa quantità di beni", "Chi lavora di più deve sempre ricevere di più degli altri", "Le disuguaglianze sono giuste se nascono da scambi liberi"], "correct": 0,
             "expl": "Insieme alle pari opportunità, è il secondo principio di Rawls."}])
 
 card(id="esistenzialismo", name="L'esistenzialismo", aka="Sartre, Beauvoir, Camus · 1943–1949", area="filosofia", sub="filosofia-contemporanea",
@@ -450,7 +450,7 @@ card(id="esistenzialismo", name="L'esistenzialismo", aka="Sartre, Beauvoir, Camu
      uses=["Riflessione su scelte e responsabilità", "Psicoterapie orientate al senso", "Letteratura e teatro"],
      diagram="esistenzialismo",
      source={"title": "Wikipedia – Esistenzialismo", "url": "https://it.wikipedia.org/wiki/Esistenzialismo"},
-     quiz=[{"q": "Che cosa significa «l'esistenza precede l'essenza»?", "options": ["Prima esistiamo, poi diventiamo ciò che scegliamo", "La natura umana è fissata alla nascita", "Gli oggetti non esistono", "L'essenza non conta"], "correct": 0,
+     quiz=[{"q": "Che cosa significa «l'esistenza precede l'essenza»?", "options": ["Prima esistiamo, poi diventiamo ciò che scegliamo", "La natura umana è fissata alla nascita", "Gli oggetti non esistono", "Prima abbiamo una natura, poi scegliamo"], "correct": 0,
             "expl": "A differenza di un oggetto progettato, l'essere umano si definisce agendo."},
            {"q": "Che cos'è la malafede per Sartre?", "options": ["Fingere di non essere liberi", "Mentire agli altri per interesse", "Non credere in Dio", "Essere pessimisti"], "correct": 0,
             "expl": "Come il cameriere che si riduce al suo ruolo."}])
@@ -470,9 +470,9 @@ card(id="logica-aristotele", name="La logica di Aristotele", aka="il sillogismo 
      uses=["Argomentare e riconoscere errori di ragionamento", "Informatica e programmazione", "Diritto"],
      diagram="logica-aristotele",
      source={"title": "Wikipedia – Sillogismo", "url": "https://it.wikipedia.org/wiki/Sillogismo"},
-     quiz=[{"q": "Un ragionamento valido può avere una conclusione falsa?", "options": ["Sì, se almeno una premessa è falsa", "No, mai", "Sì, sempre", "Solo nei sillogismi lunghi"], "correct": 0,
+     quiz=[{"q": "Un ragionamento valido può avere una conclusione falsa?", "options": ["Sì, se almeno una premessa è falsa", "No, se la forma è valida la conclusione è vera", "Sì, la validità non c'entra con le premesse", "Solo se il sillogismo ha più di due premesse"], "correct": 0,
             "expl": "La validità riguarda la forma: garantisce la verità della conclusione solo se le premesse sono vere."},
-           {"q": "Che cosa mostra il compito di Wason?", "options": ["Che il ragionamento astratto è difficile, quello su situazioni familiari più facile", "Che tutti ragionano in modo perfetto", "Che la logica non serve", "Che i bambini ragionano meglio"], "correct": 0,
+           {"q": "Che cosa mostra il compito di Wason?", "options": ["Che ragionare in astratto è difficile, su casi familiari più facile", "Che la maggior parte delle persone ragiona in modo perfetto", "Che il ragionamento astratto è più facile di quello concreto", "Che la logica si impara solo studiando la matematica"], "correct": 0,
             "expl": "Il contenuto influenza molto il modo in cui ragioniamo."}])
 
 card(id="kant-conoscenza", name="La rivoluzione copernicana di Kant", aka="«Critica della ragion pura», 1781", area="filosofia", sub="conoscenza",
@@ -490,7 +490,7 @@ card(id="kant-conoscenza", name="La rivoluzione copernicana di Kant", aka="«Cri
      uses=["Teoria della conoscenza", "Scienze cognitive", "Riflettere sui limiti di ciò che possiamo sapere"],
      diagram="kant-conoscenza",
      source={"title": "Wikipedia – Critica della ragion pura", "url": "https://it.wikipedia.org/wiki/Critica_della_ragion_pura"},
-     quiz=[{"q": "In che cosa consiste la «rivoluzione copernicana» di Kant?", "options": ["Gli oggetti conosciuti si adattano alla struttura della mente", "La Terra gira intorno al Sole", "La mente è un foglio bianco", "Tutto è illusione"], "correct": 0,
+     quiz=[{"q": "In che cosa consiste la «rivoluzione copernicana» di Kant?", "options": ["Gli oggetti conosciuti si adattano alla mente", "La mente riceve passivamente le cose come sono", "La conoscenza viene solo dai sensi, senza forme", "La Terra non è al centro dell'universo"], "correct": 0,
             "expl": "La mente organizza l'esperienza con forme proprie."},
-           {"q": "Che cosa sono spazio e tempo per Kant?", "options": ["Forme con cui percepiamo ogni cosa", "Oggetti che vediamo", "Invenzioni della fisica", "Illusioni"], "correct": 0,
+           {"q": "Che cosa sono spazio e tempo per Kant?", "options": ["Forme con cui percepiamo ogni cosa", "Proprietà delle cose come sono in sé", "Concetti imparati con l'esperienza", "Illusioni prodotte dai sensi"], "correct": 0,
             "expl": "Sono le forme della sensibilità, non cose tra le altre."}])

@@ -20,7 +20,7 @@ card(id="comportamentismo", name="Comportamentismo", aka="behaviorism · dal 191
      source={"title": "Wikipedia – Comportamentismo", "url": "https://it.wikipedia.org/wiki/Comportamentismo"},
      quiz=[{"q": "Che cosa rifiutava Watson come metodo della psicologia?", "options": ["L'introspezione", "L'esperimento", "La misura dei tempi di reazione", "Lo studio degli animali"], "correct": 0,
             "expl": "Per Watson le descrizioni interiori non sono verificabili da altri: la psicologia deve basarsi su comportamenti osservabili."},
-           {"q": "Che cosa aggiunge lo schema S-O-R rispetto a S-R?", "options": ["L'organismo, con i suoi stati interni", "L'osservatore esterno", "Un secondo stimolo", "La ricompensa"], "correct": 0,
+           {"q": "Che cosa aggiunge lo schema S-O-R rispetto a S-R?", "options": ["L'organismo, con i suoi stati interni", "Il rinforzo, con i suoi effetti nel tempo", "L'ambiente, con le sue regole sociali", "La risposta, con la sua intensità"], "correct": 0,
             "expl": "La O sta per organismo: fame, aspettative e abitudini cambiano la risposta allo stesso stimolo (neocomportamentismo)."}])
 
 card(id="condizionamento-classico", name="Condizionamento classico", aka="pavloviano · Ivan Pavlov", area="psicologia", sub="comportamentismo-classico",
@@ -60,7 +60,7 @@ card(id="legge-effetto", name="Legge dell'effetto", aka="Edward Thorndike · fin
      uses=["Apprendimento per prove ed errori", "Videogiochi e ricompense", "Algoritmi di apprendimento per rinforzo"],
      diagram="legge-effetto",
      source={"title": "Wikipedia – Law of effect", "url": "https://en.wikipedia.org/wiki/Law_of_effect"},
-     quiz=[{"q": "Che cosa misurava Thorndike per vedere l'apprendimento dei gatti?", "options": ["Il tempo necessario per uscire dalla gabbia", "La quantità di saliva", "Quante volte miagolavano", "Il peso del cibo mangiato"], "correct": 0,
+     quiz=[{"q": "Che cosa misurava Thorndike per vedere l'apprendimento dei gatti?", "options": ["Il tempo necessario per uscire dalla gabbia", "Quante volte il gatto toccava la leva", "La quantità di cibo che il gatto mangiava", "Quanto tempo il gatto restava immobile"], "correct": 0,
             "expl": "Il tempo di fuga calava prova dopo prova: così si vede l'apprendimento per prove ed errori."},
            {"q": "Secondo la legge dell'effetto, un'azione seguita da un effetto soddisfacente…", "options": ["diventa più probabile", "viene evitata", "si estingue subito", "diventa un riflesso innato"], "correct": 0,
             "expl": "Le conseguenze piacevoli «imprimono» l'azione: la prossima volta, nella stessa situazione, sarà più probabile."}])
@@ -81,9 +81,9 @@ card(id="skinner-box", name="Skinner box", aka="camera di condizionamento operan
      uses=["Ricerca su apprendimento e farmaci", "Addestramento animale", "Meccaniche di gioco e social"],
      diagram="skinner-box",
      source={"title": "Wikipedia – Operant conditioning chamber", "url": "https://en.wikipedia.org/wiki/Operant_conditioning_chamber"},
-     quiz=[{"q": "Perché il comportamento studiato nella Skinner box si chiama «operante»?", "options": ["Perché agisce sull'ambiente e produce conseguenze", "Perché è un riflesso automatico", "Perché lo provoca uno stimolo precedente", "Perché lo controlla l'operatore"], "correct": 0,
+     quiz=[{"q": "Perché il comportamento studiato nella Skinner box si chiama «operante»?", "options": ["Perché agisce sull'ambiente e produce conseguenze", "Perché è un riflesso automatico", "Perché lo provoca sempre uno stimolo che viene prima", "Perché lo controlla l'operatore"], "correct": 0,
             "expl": "A differenza del riflesso pavloviano, il comportamento operante «opera» sull'ambiente: premere la leva fa arrivare il cibo."},
-           {"q": "A che cosa serve la luce nella Skinner box?", "options": ["A segnalare quando la pressione sarà rinforzata", "A scaldare l'animale", "A punirlo", "A contare le pressioni"], "correct": 0,
+           {"q": "A che cosa serve la luce nella Skinner box?", "options": ["A segnalare quando la pressione sarà rinforzata", "A rendere il cibo più visibile al ratto quando arriva", "A segnalare la fine dell'esperimento", "A punire le pressioni troppo frequenti"], "correct": 0,
             "expl": "È uno stimolo discriminativo: indica l'occasione in cui il comportamento porta al rinforzo."}])
 
 card(id="rinforzo-punizione", name="Rinforzo e punizione", aka="positivo e negativo", area="psicologia", sub="analisi-comportamento",
@@ -124,7 +124,7 @@ card(id="programmi-rinforzo", name="Programmi di rinforzo", aka="schedules of re
      source={"title": "Wikipedia – Reinforcement (Schedules)", "url": "https://en.wikipedia.org/wiki/Reinforcement#Schedules"},
      quiz=[{"q": "Quale programma produce più risposte e più resistenza all'estinzione?", "options": ["Rapporto variabile", "Intervallo fisso", "Rinforzo continuo", "Nessun rinforzo"], "correct": 0,
             "expl": "Quando il premio può arrivare dopo un numero imprevedibile di tentativi, conviene non smettere mai: è lo schema delle slot machine."},
-           {"q": "Studiare pochissimo all'inizio e tantissimo a ridosso dell'esame ricorda…", "options": ["l'andamento a festone dell'intervallo fisso", "il rapporto variabile", "l'estinzione", "il rinforzo continuo"], "correct": 0,
+           {"q": "Studiare pochissimo all'inizio e tantissimo a ridosso dell'esame ricorda…", "options": ["l'andamento a festone dell'intervallo fisso", "le pause dopo il premio del rapporto fisso", "il ritmo costante del rapporto variabile", "il calo lento dell'estinzione dopo i premi"], "correct": 0,
             "expl": "Con una scadenza fissa le risposte rallentano dopo il «premio» e accelerano man mano che la scadenza si avvicina."}])
 
 card(id="modellamento", name="Modellamento", aka="shaping · approssimazioni successive", area="psicologia", sub="analisi-comportamento",
@@ -142,9 +142,9 @@ card(id="modellamento", name="Modellamento", aka="shaping · approssimazioni suc
      uses=["Addestramento di cani e animali dello zoo", "Riabilitazione e logopedia", "Allenamento sportivo"],
      diagram="modellamento",
      source={"title": "Wikipedia – Shaping (psychology)", "url": "https://en.wikipedia.org/wiki/Shaping_(psychology)"},
-     quiz=[{"q": "Perché serve il modellamento?", "options": ["Perché non si può rinforzare un comportamento che non compare mai", "Perché la punizione non funziona", "Per estinguere un comportamento", "Per creare un riflesso innato"], "correct": 0,
+     quiz=[{"q": "Perché serve il modellamento?", "options": ["Perché non si può rinforzare un comportamento che non compare mai", "Perché premiare subito il gesto completo lo rende troppo facile", "Perché senza punizioni i comportamenti nuovi non compaiono", "Perché un comportamento appreso va prima di tutto estinto"], "correct": 0,
             "expl": "Si rinforzano approssimazioni sempre più vicine, finché il comportamento completo compare e può essere rinforzato."},
-           {"q": "Che cosa si fa quando un'approssimazione è diventata frequente?", "options": ["Si alza il criterio e si premia solo la versione più vicina all'obiettivo", "Si smette di premiare tutto", "Si punisce", "Si torna all'inizio"], "correct": 0,
+           {"q": "Che cosa si fa quando un'approssimazione è diventata frequente?", "options": ["Si alza il criterio: si premia solo la versione più vicina", "Si continua a premiare ogni approssimazione, anche le prime", "Si premia di più, per rendere stabile quel comportamento", "Si alternano premi e punizioni per rendere il gesto preciso"], "correct": 0,
             "expl": "Il criterio si sposta a piccoli passi verso l'obiettivo."}])
 
 card(id="comportamento-verbale", name="Comportamento verbale", aka="B. F. Skinner, «Verbal Behavior», 1957", area="psicologia", sub="analisi-comportamento",
@@ -164,7 +164,7 @@ card(id="comportamento-verbale", name="Comportamento verbale", aka="B. F. Skinne
      source={"title": "Wikipedia – Verbal Behavior", "url": "https://en.wikipedia.org/wiki/Verbal_Behavior"},
      quiz=[{"q": "Un bambino assetato dice «acqua!» e gli danno da bere. Che operante verbale è?", "options": ["Mand", "Tact", "Ecoico", "Intraverbale"], "correct": 0,
             "expl": "Il mand nasce da un bisogno ed è rinforzato proprio da ciò che chiede."},
-           {"q": "Quale fu l'obiezione principale di Chomsky?", "options": ["Le persone creano e capiscono frasi mai sentite prima", "Gli animali non parlano", "Il rinforzo non esiste", "Skinner non aveva fatto esperimenti"], "correct": 0,
+           {"q": "Quale fu l'obiezione principale di Chomsky?", "options": ["Le persone creano e capiscono frasi mai sentite prima", "Il linguaggio si impara troppo in fretta per essere imitato", "Gli esperimenti con i ratti non valgono per gli esseri umani", "Le parole non hanno conseguenze osservabili da misurare"], "correct": 0,
             "expl": "La creatività del linguaggio, secondo Chomsky, richiede una competenza interna che il solo rinforzo non spiega."}])
 
 card(id="eventi-privati", name="Eventi privati e pensiero", aka="la risposta verbale privata", area="psicologia", sub="analisi-comportamento",
@@ -183,9 +183,9 @@ card(id="eventi-privati", name="Eventi privati e pensiero", aka="la risposta ver
      uses=["Terapie che lavorano sul «dialogo interno»", "Psicologia dello sviluppo", "Filosofia della mente"],
      diagram="eventi-privati",
      source={"title": "Wikipedia – Radical behaviorism", "url": "https://en.wikipedia.org/wiki/Radical_behaviorism"},
-     quiz=[{"q": "Per Skinner, che cos'è un pensiero?", "options": ["Un comportamento che avviene sotto la pelle", "Una sostanza non fisica", "Un'illusione che non esiste", "Una scarica casuale di neuroni"], "correct": 0,
+     quiz=[{"q": "Per Skinner, che cos'è un pensiero?", "options": ["Un comportamento che avviene sotto la pelle", "Una sostanza mentale separata dal corpo", "Un'illusione che la scienza deve ignorare", "Una scarica di neuroni senza alcuna causa"], "correct": 0,
             "expl": "Il comportamentismo radicale tratta pensieri e sensazioni come eventi privati: comportamenti, ma osservabili solo da chi li vive."},
-           {"q": "Come impariamo a dire «mi fa male»?", "options": ["Dagli altri, che collegano la parola a segni visibili", "È una parola innata", "Leggendo il dizionario", "Per imitazione degli animali"], "correct": 0,
+           {"q": "Come impariamo a dire «mi fa male»?", "options": ["Dagli altri, che la legano a segni visibili", "Da un'etichetta innata per ogni sensazione", "Osservando in silenzio il proprio corpo", "Dalla somiglianza tra il dolore e la parola"], "correct": 0,
             "expl": "La comunità verbale vede la caduta o la ferita e dice «ti sei fatto male»: così impariamo a nominare un evento che sentiamo solo noi."}])
 
 card(id="apprendimento-osservativo", name="Apprendimento per osservazione", aka="Albert Bandura · la bambola Bobo", area="psicologia", sub="oltre-comportamentismo",
@@ -204,9 +204,9 @@ card(id="apprendimento-osservativo", name="Apprendimento per osservazione", aka=
      uses=["Dibattito su violenza in TV e videogiochi", "Modelli di ruolo", "Formazione in azienda", "Campagne di salute"],
      diagram="bobo",
      source={"title": "Wikipedia – Bobo doll experiment", "url": "https://en.wikipedia.org/wiki/Bobo_doll_experiment"},
-     quiz=[{"q": "Che cosa mostrò l'incentivo offerto ai bambini nell'esperimento del 1965?", "options": ["Che anche chi non imitava aveva imparato il comportamento", "Che i premi rendono aggressivi", "Che i bambini non ricordano", "Che il modello punito viene imitato di più"], "correct": 0,
+     quiz=[{"q": "Che cosa mostrò l'incentivo offerto ai bambini nell'esperimento del 1965?", "options": ["Che anche chi non imitava aveva imparato", "Che i premi rendevano i bambini più aggressivi", "Che chi non imitava non aveva visto il filmato", "Che il modello punito veniva imitato di più"], "correct": 0,
             "expl": "Con un premio per imitare, quasi tutti riproducevano i gesti: apprendimento e prestazione sono distinti."},
-           {"q": "Che cos'è il rinforzo vicario?", "options": ["Imparare dalle conseguenze che si vedono ricevere agli altri", "Un premio dato in ritardo", "Un rinforzo negativo", "Un premio dato da un sostituto"], "correct": 0,
+           {"q": "Che cos'è il rinforzo vicario?", "options": ["Imparare dalle conseguenze che si vedono ricevere agli altri", "Ricevere un premio dopo molto tempo dall'azione", "Smettere un comportamento per evitare uno stimolo", "Ricevere un premio da qualcuno diverso dal modello"], "correct": 0,
             "expl": "Vedere un modello premiato rende più probabile imitarlo, anche senza essere premiati noi."}])
 
 card(id="cognitivismo", name="Psicologia cognitiva", aka="cognitivismo · dagli anni '50", area="psicologia", sub="oltre-comportamentismo",
@@ -247,9 +247,9 @@ card(id="clicker-training", name="Addestramento con il clicker", aka="rinforzato
      uses=["Cani, cavalli, gatti", "Cure veterinarie negli zoo (gli animali porgono una zampa)", "Allenamento sportivo (TAGteach)"],
      diagram="clicker",
      source={"title": "Wikipedia – Clicker training", "url": "https://en.wikipedia.org/wiki/Clicker_training"},
-     quiz=[{"q": "Perché all'inizio si fa «clic» e si dà subito il cibo, molte volte?", "options": ["Per far diventare il clic un rinforzatore condizionato", "Per abituare il cane al rumore", "Per punire il cane", "Per estinguere la fame"], "correct": 0,
+     quiz=[{"q": "Perché all'inizio si fa «clic» e si dà subito il cibo, molte volte?", "options": ["Per far diventare il clic un rinforzatore condizionato", "Per abituare il cane al rumore e non spaventarlo", "Per insegnare al cane a chiedere il cibo da solo", "Per far associare il clic alla fine dell'esercizio"], "correct": 0,
             "expl": "È un condizionamento classico: il clic, associato al cibo, diventa gradito e segnala il premio."},
-           {"q": "Qual è il vantaggio principale del clic rispetto al solo bocconcino?", "options": ["Segna con precisione l'istante del comportamento giusto", "Costa meno", "Fa più rumore", "Sostituisce per sempre il cibo"], "correct": 0,
+           {"q": "Qual è il vantaggio principale del clic rispetto al solo bocconcino?", "options": ["Segna con precisione l'istante del comportamento giusto", "Permette di dare meno cibo durante l'allenamento", "Si sente anche da lontano, meglio della voce", "Dopo poche ripetizioni sostituisce del tutto il cibo"], "correct": 0,
             "expl": "Il premio arriva sempre con un po' di ritardo; il clic indica esattamente quale azione viene rinforzata."}])
 
 card(id="apprendimento-rinforzo", name="Apprendimento per rinforzo e IA", aka="reinforcement learning · RLHF", area="psicologia", sub="eredita",
@@ -268,7 +268,7 @@ card(id="apprendimento-rinforzo", name="Apprendimento per rinforzo e IA", aka="r
      uses=["Assistenti conversazionali", "Giochi (scacchi, Go)", "Robotica", "Sistemi di raccomandazione"],
      diagram="rl-rlhf",
      source={"title": "Wikipedia – Reinforcement learning from human feedback", "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback"},
-     quiz=[{"q": "Nell'RLHF, a che cosa servono le preferenze espresse dalle persone?", "options": ["Ad allenare un modello di ricompensa che dà un voto alle risposte", "A scrivere le risposte al posto del modello", "A punire il modello con scosse", "A tradurre le risposte"], "correct": 0,
+     quiz=[{"q": "Nell'RLHF, a che cosa servono le preferenze espresse dalle persone?", "options": ["Ad allenare un modello di ricompensa che dà un voto alle risposte", "A scrivere direttamente le risposte migliori del modello", "A bloccare le risposte che contengono parole vietate", "A scegliere su quali testi addestrare il modello all'inizio"], "correct": 0,
             "expl": "Le scelte tra risposte alternative insegnano al modello di ricompensa che cosa le persone preferiscono; il suo voto guida poi l'aggiornamento."},
            {"q": "Quale idea della psicologia è più vicina all'apprendimento per rinforzo?", "options": ["La legge dell'effetto", "Il mito della caverna", "La tabula rasa", "Il dono"], "correct": 0,
             "expl": "Le azioni seguite da una ricompensa diventano più probabili: è la legge dell'effetto di Thorndike, tradotta in algoritmo."}])
@@ -290,9 +290,9 @@ card(id="metodo-scientifico", name="Il metodo sperimentale", aka="come la psicol
      uses=["Ricerca in psicologia e medicina", "Test A/B su siti e app", "Valutare un metodo didattico"],
      diagram="metodo-scientifico",
      source={"title": "Wikipedia – Metodo sperimentale", "url": "https://it.wikipedia.org/wiki/Metodo_sperimentale"},
-     quiz=[{"q": "Perché i partecipanti si dividono nei gruppi a caso?", "options": ["Perché le altre differenze tra persone si distribuiscano in modo equo", "Per risparmiare tempo", "Perché lo chiede la legge", "Per avere gruppi di grandezza diversa"], "correct": 0,
+     quiz=[{"q": "Perché i partecipanti si dividono nei gruppi a caso?", "options": ["Perché le altre differenze si distribuiscano in modo equo", "Perché i ricercatori non sappiano chi è in quale gruppo", "Perché ogni gruppo abbia lo stesso numero di persone", "Perché i partecipanti non sappiano lo scopo dello studio"], "correct": 0,
             "expl": "Con l'assegnazione casuale, età, capacità e motivazione finiscono più o meno uguali nei due gruppi: la differenza nei risultati si può attribuire a ciò che è stato cambiato."},
-           {"q": "Chi dorme di più prende voti migliori. Che cosa possiamo concludere?", "options": ["Solo che le due cose vanno insieme: per la causa serve un esperimento", "Che dormire fa prendere voti migliori", "Che i voti fanno dormire", "Niente di nessun tipo"], "correct": 0,
+           {"q": "Chi dorme di più prende voti migliori. Che cosa possiamo concludere?", "options": ["Solo che vanno insieme: per la causa serve un esperimento", "Che dormire di più fa migliorare i voti a scuola", "Che chi ha voti alti riesce a dormire di più", "Che sonno e voti dipendono entrambi dall'intelligenza"], "correct": 0,
             "expl": "Una correlazione può dipendere da un terzo fattore. Per parlare di causa bisogna manipolare il sonno e confrontare con un gruppo di controllo."}])
 
 card(id="impotenza-appresa", name="Impotenza appresa", aka="Martin Seligman e Steven Maier, 1967", area="psicologia", sub="oltre-comportamentismo",
@@ -311,9 +311,9 @@ card(id="impotenza-appresa", name="Impotenza appresa", aka="Martin Seligman e St
      uses=["Modelli della depressione", "Scuola: chi si convince di essere «negato»", "Lavoro e burnout", "Educazione degli animali"],
      diagram="impotenza-appresa",
      source={"title": "Wikipedia – Impotenza appresa", "url": "https://it.wikipedia.org/wiki/Impotenza_appresa"},
-     quiz=[{"q": "Quale gruppo di cani non provava a fuggire nella seconda fase?", "options": ["Quello che aveva ricevuto scosse impossibili da controllare", "Quello che poteva interrompere le scosse", "Quello che non aveva ricevuto scosse", "Tutti e tre allo stesso modo"], "correct": 0,
+     quiz=[{"q": "Quale gruppo di cani non provava a fuggire nella seconda fase?", "options": ["Quello che aveva ricevuto scosse impossibili da controllare", "Quello che poteva interrompere le scosse premendo un pannello", "Quello che nella prima fase non aveva ricevuto alcuna scossa", "Quello che aveva ricevuto scosse più deboli degli altri"], "correct": 0,
             "expl": "Le scosse erano le stesse del primo gruppo: la differenza era il controllo. Chi aveva imparato che le proprie azioni non servono restava passivo."},
-           {"q": "Che cosa cambia nella rilettura di Maier e Seligman del 2016?", "options": ["La passività è la reazione di base; si impara il controllo", "I cani in realtà fuggivano tutti", "La scossa non c'entra nulla", "Il fenomeno esiste solo negli esseri umani"], "correct": 0,
+           {"q": "Che cosa cambia nella rilettura di Maier e Seligman del 2016?", "options": ["La passività è la reazione di base; si impara il controllo", "La passività è appresa; il controllo è la reazione di base", "La passività dipende solo dall'intensità delle scosse", "La passività si osserva negli esseri umani, non nei cani"], "correct": 0,
             "expl": "Secondo i dati più recenti non si «impara l'impotenza»: si impara, quando c'è, che le proprie azioni hanno effetto."}])
 
 card(id="piaget", name="Gli stadi di Piaget", aka="Jean Piaget (1896–1980)", area="psicologia", sub="sviluppo",
@@ -334,7 +334,7 @@ card(id="piaget", name="Gli stadi di Piaget", aka="Jean Piaget (1896–1980)", a
      source={"title": "Wikipedia – Jean Piaget", "url": "https://it.wikipedia.org/wiki/Jean_Piaget"},
      quiz=[{"q": "Un bambino di 4 anni dice che nel bicchiere alto c'è più acqua. In che stadio è?", "options": ["Preoperatorio", "Sensomotorio", "Operatorio concreto", "Operatorio formale"], "correct": 0,
             "expl": "Nello stadio preoperatorio il pensiero si ferma all'aspetto (l'altezza del liquido) e non coglie ancora la conservazione della quantità."},
-           {"q": "Che cosa significa «accomodare» per Piaget?", "options": ["Cambiare i propri schemi per far posto a qualcosa di nuovo", "Ripetere ciò che dice l'adulto", "Mettersi comodi per studiare", "Dimenticare ciò che non serve"], "correct": 0,
+           {"q": "Che cosa significa «accomodare» per Piaget?", "options": ["Cambiare i propri schemi per far posto a qualcosa di nuovo", "Inserire qualcosa di nuovo negli schemi che si hanno già", "Ripetere un'azione finché diventa automatica e precisa", "Abbandonare uno schema quando non serve più a nulla"], "correct": 0,
             "expl": "Si assimila quando il nuovo entra negli schemi esistenti; si accomoda quando sono gli schemi a dover cambiare."}])
 
 card(id="vygotskij", name="Vygotskij e il linguaggio interiore", aka="Lev Vygotskij, «Pensiero e linguaggio», 1934", area="psicologia", sub="sviluppo",
@@ -353,9 +353,9 @@ card(id="vygotskij", name="Vygotskij e il linguaggio interiore", aka="Lev Vygots
      uses=["Didattica e tutoraggio", "Sport (parlarsi per concentrarsi)", "Logopedia", "Studi sul dialogo interiore"],
      diagram="vygotskij",
      source={"title": "Wikipedia – Lev Vygotskij", "url": "https://it.wikipedia.org/wiki/Lev_Semënovič_Vygotskij"},
-     quiz=[{"q": "Per Vygotskij, a che cosa serve il linguaggio privato del bambino?", "options": ["A guidare e organizzare le proprie azioni", "A niente: è un segno di immaturità", "A imitare la televisione", "A chiedere aiuto agli adulti"], "correct": 0,
+     quiz=[{"q": "Per Vygotskij, a che cosa serve il linguaggio privato del bambino?", "options": ["A guidare e organizzare le proprie azioni", "A niente: è un segno di immaturità", "A ripetere le parole sentite dagli adulti", "A chiedere aiuto agli adulti"], "correct": 0,
             "expl": "Parlando da solo il bambino si dà istruzioni come faceva l'adulto: è un passo verso il pensiero interiore."},
-           {"q": "Che cosa significa «interiorizzazione»?", "options": ["Una capacità nata nello scambio con gli altri diventa interna", "Tenere per sé i propri sentimenti", "Imparare a memoria", "Dimenticare le regole sociali"], "correct": 0,
+           {"q": "Che cosa significa «interiorizzazione»?", "options": ["Una capacità nata nello scambio con gli altri diventa interna", "Una regola imparata a scuola diventa un'abitudine", "Un'emozione forte viene tenuta per sé e non detta", "Un ricordo d'infanzia viene dimenticato e poi ritrovato"], "correct": 0,
             "expl": "Per Vygotskij le funzioni mentali superiori appaiono prima tra le persone e poi dentro la persona."}])
 
 card(id="chomsky", name="Chomsky e la grammatica universale", aka="Noam Chomsky, dal 1957", area="psicologia", sub="linguaggio-psi",
@@ -374,9 +374,9 @@ card(id="chomsky", name="Chomsky e la grammatica universale", aka="Noam Chomsky,
      uses=["Linguistica", "Acquisizione del linguaggio", "Dibattito sull'intelligenza artificiale"],
      diagram="chomsky",
      source={"title": "Wikipedia – Grammatica universale", "url": "https://it.wikipedia.org/wiki/Grammatica_universale"},
-     quiz=[{"q": "Che cos'è l'argomento della «povertà dello stimolo»?", "options": ["I bambini imparano regole che le frasi ascoltate da sole non bastano a insegnare", "I bambini poveri parlano meno", "Gli stimoli sonori sono troppo deboli", "Le lingue hanno poche parole"], "correct": 0,
+     quiz=[{"q": "Che cos'è l'argomento della «povertà dello stimolo»?", "options": ["I bambini imparano regole che le frasi sentite non bastano a insegnare", "I bambini sentono troppe poche parole per imparare a parlare", "I bambini imparano solo le frasi che ricevono un rinforzo", "Gli adulti semplificano la lingua quando parlano ai bambini"], "correct": 0,
             "expl": "Per Chomsky l'esperienza è troppo scarsa e imperfetta per spiegare la grammatica che il bambino padroneggia: serve una predisposizione innata."},
-           {"q": "Che cosa mostra «Idee verdi senza colore dormono furiosamente»?", "options": ["Che grammatica e significato sono cose distinte", "Che le idee hanno un colore", "Che le frasi lunghe sono sbagliate", "Che i bambini sbagliano i verbi"], "correct": 0,
+           {"q": "Che cosa mostra «Idee verdi senza colore dormono furiosamente»?", "options": ["Che grammatica e significato sono cose distinte", "Che il significato dipende dall'ordine delle parole", "Che una frase insolita è sempre grammaticalmente sbagliata", "Che le metafore sono tipiche della lingua poetica"], "correct": 0,
             "expl": "La frase è costruita correttamente ma non ha senso: la sintassi si può studiare separatamente dal significato."}])
 
 # ---------------- Ondata 3 ----------------
@@ -396,7 +396,7 @@ card(id="tre-sguardi", name="Tre sguardi sull'essere umano", aka="psicologia · 
      uses=["Orientarsi negli studi", "Capire articoli e saggi", "Ricerca sugli utenti nel design (che usa metodi di tutte e tre)"],
      diagram="tre-sguardi",
      source={"title": "Wikipedia – Scienze umane", "url": "https://it.wikipedia.org/wiki/Scienze_umane"},
-     quiz=[{"q": "Quale metodo è tipico dell'antropologia?", "options": ["Il lavoro sul campo, vivendo con le persone", "L'esperimento di laboratorio", "La dimostrazione matematica", "Il questionario online"], "correct": 0,
+     quiz=[{"q": "Quale metodo è tipico dell'antropologia?", "options": ["Il lavoro sul campo, vivendo con le persone", "L'esperimento con gruppo di controllo", "L'analisi logica dei concetti e degli argomenti", "Il questionario a un campione molto ampio"], "correct": 0,
             "expl": "L'antropologia nasce come studio delle culture dall'interno, con l'osservazione partecipante."},
            {"q": "«Esiste un dono davvero disinteressato?» è soprattutto una domanda…", "options": ["filosofica", "di psicologia clinica", "di archeologia", "di statistica"], "correct": 0,
             "expl": "È una domanda di fondo che si affronta con il ragionamento, anche se psicologia e antropologia possono offrire dati utili."}])
@@ -419,7 +419,7 @@ card(id="memoria-lavoro", name="La memoria di lavoro", aka="Baddeley e Hitch, 19
      source={"title": "Wikipedia – Memoria di lavoro", "url": "https://it.wikipedia.org/wiki/Memoria_di_lavoro"},
      quiz=[{"q": "Quale componente ripete in silenzio un numero di telefono?", "options": ["Il ciclo fonologico", "Il taccuino visuo-spaziale", "La memoria a lungo termine", "Il buffer episodico"], "correct": 0,
             "expl": "Il ciclo fonologico tiene suoni e parole con una ripetizione interiore."},
-           {"q": "Perché FBI-CIA-NASA è più facile da ricordare di dieci lettere sparse?", "options": ["Perché le lettere diventano tre blocchi con un significato", "Perché sono maiuscole", "Perché sono in inglese", "Perché sono di meno"], "correct": 0,
+           {"q": "Perché FBI-CIA-NASA è più facile da ricordare di dieci lettere sparse?", "options": ["Perché le lettere diventano tre blocchi con un significato", "Perché le lettere maiuscole si ricordano meglio", "Perché le sigle si ripetono più volte nella mente", "Perché tre lettere sono sotto il limite di sette"], "correct": 0,
             "expl": "Raggruppare (chunking) riduce il numero di elementi da tenere nella memoria di lavoro."}])
 
 card(id="zona-sviluppo", name="La zona di sviluppo prossimale", aka="Vygotskij · l'impalcatura di Bruner", area="psicologia", sub="sviluppo",
@@ -437,7 +437,7 @@ card(id="zona-sviluppo", name="La zona di sviluppo prossimale", aka="Vygotskij �
      uses=["Didattica e tutoraggio", "Apprendimento tra pari", "Design di tutorial e onboarding", "Allenamento"],
      diagram="zona-sviluppo",
      source={"title": "Wikipedia – Zona di sviluppo prossimale", "url": "https://it.wikipedia.org/wiki/Zona_di_sviluppo_prossimale"},
-     quiz=[{"q": "Che cos'è la zona di sviluppo prossimale?", "options": ["Ciò che si riesce a fare con un aiuto ma non ancora da soli", "Ciò che si sa già fare", "Ciò che è impossibile", "L'età in cui si impara a parlare"], "correct": 0,
+     quiz=[{"q": "Che cos'è la zona di sviluppo prossimale?", "options": ["Ciò che si riesce a fare con un aiuto ma non ancora da soli", "Ciò che un bambino sa già fare bene da solo", "Ciò che un bambino non potrà fare neanche con aiuto", "L'età in cui un bambino impara di più in fretta"], "correct": 0,
             "expl": "È lo spazio tra il livello autonomo e quello raggiungibile con una guida: dove l'insegnamento è più efficace."},
            {"q": "Che cosa succede all'«impalcatura» quando il bambino diventa capace?", "options": ["Si toglie piano piano", "Si raddoppia", "Resta per sempre", "Si sostituisce con un premio"], "correct": 0,
             "expl": "L'aiuto si riduce man mano che il bambino ce la fa da solo."}])
@@ -458,7 +458,7 @@ card(id="attaccamento", name="L'attaccamento", aka="John Bowlby · Mary Ainswort
      uses=["Educazione e asili nido", "Affido e adozione", "Psicoterapia", "Pediatria"],
      diagram="attaccamento",
      source={"title": "Wikipedia – Teoria dell'attaccamento", "url": "https://it.wikipedia.org/wiki/Teoria_dell%27attaccamento"},
-     quiz=[{"q": "Che cosa mostrarono le scimmie di Harlow?", "options": ["Che il conforto del contatto conta più del cibo", "Che il latte è tutto ciò che serve", "Che le scimmie preferiscono il metallo", "Che l'attaccamento non esiste"], "correct": 0,
+     quiz=[{"q": "Che cosa mostrarono le scimmie di Harlow?", "options": ["Che il conforto del contatto conta più del cibo", "Che il latte è tutto ciò che serve", "Che le scimmie preferiscono il metallo", "Che il cibo conta più del contatto fisico"], "correct": 0,
             "expl": "I piccoli restavano con la madre di stoffa, che non dava latte: il legame non si spiega solo con il nutrimento."},
            {"q": "Nella «situazione strana», quale momento è più importante?", "options": ["Il ritorno della madre", "L'arrivo dell'estranea", "Il gioco iniziale", "La fine dell'esperimento"], "correct": 0,
             "expl": "Come il bambino reagisce al ricongiungimento mostra la qualità del legame."}])
@@ -479,7 +479,7 @@ card(id="asch", name="Il conformismo", aka="Solomon Asch, anni '50", area="psico
      uses=["Riunioni e decisioni di gruppo", "Social network e recensioni", "Educazione al pensiero critico"],
      diagram="asch",
      source={"title": "Wikipedia – Esperimento di Asch", "url": "https://it.wikipedia.org/wiki/Esperimento_di_Asch"},
-     quiz=[{"q": "Che cosa riduce di più il conformismo nell'esperimento di Asch?", "options": ["Un solo alleato che dà la risposta giusta", "Un gruppo più grande", "Linee più lunghe", "Rispondere per primi ad alta voce"], "correct": 0,
+     quiz=[{"q": "Che cosa riduce di più il conformismo nell'esperimento di Asch?", "options": ["Un solo alleato che dà la risposta giusta", "Un gruppo più grande di complici", "Linee più lunghe", "Rispondere per primi ad alta voce"], "correct": 0,
             "expl": "Rompere l'unanimità del gruppo fa crollare la pressione a conformarsi."},
            {"q": "Che cos'è l'influenza «normativa»?", "options": ["Adeguarsi per non essere esclusi dal gruppo", "Adeguarsi perché il gruppo sa meglio", "Seguire una legge", "Rispettare un orario"], "correct": 0,
             "expl": "È il bisogno di essere accettati, distinto dal pensare che gli altri abbiano ragione (influenza informativa)."}])
@@ -502,7 +502,7 @@ card(id="milgram", name="L'obbedienza all'autorità", aka="Stanley Milgram, 1961
      source={"title": "Wikipedia – Esperimento di Milgram", "url": "https://it.wikipedia.org/wiki/Esperimento_di_Milgram"},
      quiz=[{"q": "Nella versione base, quanti partecipanti arrivarono a 450 volt?", "options": ["Circa due terzi", "Quasi nessuno", "Uno su dieci", "Tutti"], "correct": 0,
             "expl": "26 su 40, cioè il 65%: un risultato che sorprese anche gli psichiatri interpellati prima, che prevedevano pochissimi casi."},
-           {"q": "Che cosa faceva calare molto l'obbedienza?", "options": ["Avere la vittima vicina o lo sperimentatore lontano", "Un camice più elegante", "Scosse più deboli all'inizio", "Partecipanti più giovani"], "correct": 0,
+           {"q": "Che cosa faceva calare molto l'obbedienza?", "options": ["Avere la vittima vicina o lo sperimentatore lontano", "Uno sperimentatore più autorevole e con il camice", "Scosse molto deboli nelle prime prove dell'esperimento", "Partecipanti più giovani e con meno istruzione"], "correct": 0,
             "expl": "La vicinanza della vittima e la distanza dell'autorità riducevano molto la disponibilità a continuare."}])
 
 card(id="dissonanza-cognitiva", name="La dissonanza cognitiva", aka="Leon Festinger, 1957", area="psicologia", sub="sociale",
@@ -523,7 +523,7 @@ card(id="dissonanza-cognitiva", name="La dissonanza cognitiva", aka="Leon Festin
      source={"title": "Wikipedia – Dissonanza cognitiva", "url": "https://it.wikipedia.org/wiki/Dissonanza_cognitiva"},
      quiz=[{"q": "Nell'esperimento di Festinger e Carlsmith, chi giudicò più piacevole il compito noioso?", "options": ["Chi era stato pagato 1 dollaro", "Chi era stato pagato 20 dollari", "Chi non aveva mentito", "Nessuno"], "correct": 0,
             "expl": "Senza una buona giustificazione esterna, per ridurre la dissonanza cambiarono opinione sul compito."},
-           {"q": "Che cos'è la dissonanza cognitiva?", "options": ["Il disagio dato da convinzioni o azioni in contrasto", "Un disturbo dell'udito", "Una forma di memoria", "Un tipo di rinforzo"], "correct": 0,
+           {"q": "Che cos'è la dissonanza cognitiva?", "options": ["Il disagio dato da convinzioni o azioni in contrasto", "Il piacere di trovare un'idea che conferma ciò che pensiamo", "La difficoltà di ricordare due informazioni contrastanti", "Il dubbio che nasce quando due esperti non sono d'accordo"], "correct": 0,
             "expl": "È la tensione che nasce dall'incoerenza, e che spinge a ridurla."}])
 
 card(id="euristiche-bias", name="Euristiche e bias", aka="Amos Tversky e Daniel Kahneman, 1974", area="psicologia", sub="decisione",
@@ -543,7 +543,7 @@ card(id="euristiche-bias", name="Euristiche e bias", aka="Amos Tversky e Daniel 
      source={"title": "Wikipedia – Euristica (psicologia)", "url": "https://it.wikipedia.org/wiki/Euristica"},
      quiz=[{"q": "Dopo aver visto il numero 65 su una ruota, le persone stimavano numeri più alti. Che bias è?", "options": ["Ancoraggio", "Disponibilità", "Conferma", "Rappresentatività"], "correct": 0,
             "expl": "Un numero iniziale, anche casuale, fa da «ancora» per la stima successiva."},
-           {"q": "Perché «Linda è bancaria e femminista» non può essere più probabile di «Linda è bancaria»?", "options": ["Perché due condizioni insieme non possono essere più probabili di una sola", "Perché Linda non esiste", "Perché le bancarie non sono femministe", "Perché lo dice la legge"], "correct": 0,
+           {"q": "Perché «Linda è bancaria e femminista» non può essere più probabile di «Linda è bancaria»?", "options": ["Perché due condizioni insieme non sono più probabili di una sola", "Perché la descrizione di Linda è troppo vaga per decidere", "Perché in genere le bancarie non sono femministe", "Perché le probabilità di due fatti si sommano sempre"], "correct": 0,
             "expl": "La probabilità di A e B insieme è sempre minore o uguale a quella di A da sola: è la fallacia della congiunzione."}])
 
 card(id="motivazione-intrinseca", name="Motivazione intrinseca ed estrinseca", aka="Edward Deci e Richard Ryan", area="psicologia", sub="decisione",
@@ -564,7 +564,7 @@ card(id="motivazione-intrinseca", name="Motivazione intrinseca ed estrinseca", a
      source={"title": "Wikipedia – Motivazione intrinseca", "url": "https://en.wikipedia.org/wiki/Motivation#Intrinsic_and_extrinsic"},
      quiz=[{"q": "Quale gruppo di bambini disegnò meno nel gioco libero successivo?", "options": ["Chi aveva disegnato per un premio promesso", "Chi aveva ricevuto il premio a sorpresa", "Chi non aveva ricevuto premi", "Tutti allo stesso modo"], "correct": 0,
             "expl": "Il premio atteso aveva trasformato un piacere in un lavoro: tolto il premio, calò l'interesse."},
-           {"q": "Secondo la teoria dell'autodeterminazione, quali bisogni sostengono la motivazione?", "options": ["Autonomia, competenza, relazione", "Fame, sete, sonno", "Soldi, fama, potere", "Paura, rabbia, gioia"], "correct": 0,
+           {"q": "Secondo la teoria dell'autodeterminazione, quali bisogni sostengono la motivazione?", "options": ["Autonomia, competenza, relazione", "Premio, punizione, controllo", "Sicurezza, stima, appartenenza", "Curiosità, gioco, sorpresa"], "correct": 0,
             "expl": "Deci e Ryan indicano tre bisogni psicologici di base."}])
 
 card(id="freud-inconscio", name="Freud e l'inconscio", aka="Sigmund Freud (1856–1939)", area="psicologia", sub="psicoanalisi",
@@ -585,7 +585,7 @@ card(id="freud-inconscio", name="Freud e l'inconscio", aka="Sigmund Freud (1856�
      source={"title": "Wikipedia – Sigmund Freud", "url": "https://it.wikipedia.org/wiki/Sigmund_Freud"},
      quiz=[{"q": "Nella seconda topica, quale istanza media tra pulsioni, divieti e realtà?", "options": ["L'Io", "L'Es", "Il Super-io", "Il preconscio"], "correct": 0,
             "expl": "L'Io cerca un equilibrio tra le richieste dell'Es, quelle del Super-io e la realtà esterna."},
-           {"q": "Perché Popper criticava la psicoanalisi?", "options": ["Perché può spiegare tutto e quindi non può essere smentita", "Perché era troppo matematica", "Perché ignorava i sogni", "Perché usava animali"], "correct": 0,
+           {"q": "Perché Popper criticava la psicoanalisi?", "options": ["Perché può spiegare tutto e quindi non può essere smentita", "Perché si basava su pochi pazienti, tutti viennesi", "Perché dava troppa importanza alla sessualità infantile", "Perché non usava il metodo dell'introspezione"], "correct": 0,
             "expl": "Per Popper una teoria scientifica deve poter essere smentita dai fatti; la psicoanalisi riusciva a interpretare qualsiasi esito."}])
 
 # ---------------- Ondata 4 ----------------
@@ -605,7 +605,7 @@ card(id="neuroni-cervello", name="Neuroni e cervello", aka="neuroscienze", area=
      uses=["Medicina e neurologia", "Farmaci (molti agiscono sui neurotrasmettitori)", "Intelligenza artificiale (reti neurali)", "Riabilitazione"],
      diagram="neuroni-cervello",
      source={"title": "Wikipedia – Neurone", "url": "https://it.wikipedia.org/wiki/Neurone"},
-     quiz=[{"q": "Come passa il segnale da un neurone all'altro nella sinapsi?", "options": ["Con sostanze chimiche, i neurotrasmettitori", "Con onde sonore", "Con un filo continuo", "Con il sangue"], "correct": 0,
+     quiz=[{"q": "Come passa il segnale da un neurone all'altro nella sinapsi?", "options": ["Con sostanze chimiche, i neurotrasmettitori", "Con un impulso elettrico che salta lo spazio", "Con un contatto diretto tra le due membrane", "Con il sangue che porta il segnale tra i neuroni"], "correct": 0,
             "expl": "L'impulso elettrico arriva alla fine dell'assone e fa liberare neurotrasmettitori verso il neurone successivo."},
            {"q": "Quale lobo è legato soprattutto alla vista?", "options": ["Occipitale", "Frontale", "Temporale", "Parietale"], "correct": 0,
             "expl": "Il lobo occipitale, nella parte posteriore della testa, elabora le informazioni visive."}])
@@ -625,9 +625,9 @@ card(id="sensazione-percezione", name="Sensazione e percezione", aka="dalla luce
      uses=["Design e interfacce", "Arte e fotografia", "Sicurezza stradale", "Testimonianze (cosa si crede di aver visto)"],
      diagram="sensazione-percezione",
      source={"title": "Wikipedia – Percezione", "url": "https://it.wikipedia.org/wiki/Percezione"},
-     quiz=[{"q": "Che differenza c'è tra sensazione e percezione?", "options": ["La sensazione registra lo stimolo, la percezione lo interpreta", "Sono la stessa cosa", "La percezione viene prima", "La sensazione riguarda solo la vista"], "correct": 0,
+     quiz=[{"q": "Che differenza c'è tra sensazione e percezione?", "options": ["La sensazione registra lo stimolo, la percezione lo interpreta", "La percezione registra lo stimolo, la sensazione lo interpreta", "La sensazione riguarda la vista, la percezione gli altri sensi", "La sensazione è conscia, la percezione resta inconscia"], "correct": 0,
             "expl": "I sensi trasformano lo stimolo in segnali; il cervello li organizza e li interpreta."},
-           {"q": "Che cosa trovarono Segall, Campbell e Herskovits?", "options": ["Che l'ambiente in cui si cresce influenza alcune illusioni ottiche", "Che le illusioni non esistono", "Che tutti vedono allo stesso modo", "Che gli occhi cambiano forma"], "correct": 0,
+           {"q": "Che cosa trovarono Segall, Campbell e Herskovits?", "options": ["Che l'ambiente in cui si cresce influenza alcune illusioni ottiche", "Che le illusioni ottiche sono uguali in tutte le culture", "Che chi vive in città vede peggio le figure geometriche", "Che le illusioni dipendono soprattutto dalla lingua parlata"], "correct": 0,
             "expl": "Chi cresce tra edifici squadrati era più sensibile all'illusione di Müller-Lyer."}])
 
 card(id="falsi-ricordi", name="I falsi ricordi", aka="Elizabeth Loftus, dal 1974", area="psicologia", sub="mente-cognitiva",
@@ -645,9 +645,9 @@ card(id="falsi-ricordi", name="I falsi ricordi", aka="Elizabeth Loftus, dal 1974
      uses=["Processi e interrogatori", "Giornalismo", "Psicoterapia", "Vita quotidiana (litigi su «chi ha detto cosa»)"],
      diagram="falsi-ricordi",
      source={"title": "Wikipedia – Falso ricordo", "url": "https://it.wikipedia.org/wiki/Falso_ricordo"},
-     quiz=[{"q": "Nell'esperimento di Loftus e Palmer, che cosa cambiava le risposte?", "options": ["La parola usata nella domanda", "La durata del filmato", "Il colore delle auto", "L'età dei partecipanti"], "correct": 0,
+     quiz=[{"q": "Nell'esperimento di Loftus e Palmer, che cosa cambiava le risposte?", "options": ["La parola usata nella domanda", "La durata del filmato", "Il tempo passato dal filmato", "Il numero di domande poste"], "correct": 0,
             "expl": "«Schiantate» al posto di «urtate» faceva stimare velocità più alte e ricordare vetri rotti mai visti."},
-           {"q": "Che cosa mostrò Bartlett con la «guerra dei fantasmi»?", "options": ["Che i ricordi si adattano alla cultura di chi ricorda", "Che i fantasmi esistono", "Che la memoria è perfetta", "Che le leggende non si ricordano"], "correct": 0,
+           {"q": "Che cosa mostrò Bartlett con la «guerra dei fantasmi»?", "options": ["Che i ricordi si adattano alla cultura di chi ricorda", "Che i ricordi restano identici anche dopo molto tempo", "Che le storie straniere si dimenticano del tutto in fretta", "Che i dettagli insoliti sono quelli che si ricordano meglio"], "correct": 0,
             "expl": "Raccontando la storia, gli studenti la modificavano rendendola più simile alle loro abitudini e aspettative."}])
 
 card(id="intelligenza", name="L'intelligenza e il QI", aka="da Binet (1905) a oggi", area="psicologia", sub="mente-cognitiva",
@@ -666,9 +666,9 @@ card(id="intelligenza", name="L'intelligenza e il QI", aka="da Binet (1905) a og
      uses=["Diagnosi di difficoltà di apprendimento", "Ricerca", "Selezione del personale (con molti limiti)"],
      diagram="intelligenza",
      source={"title": "Wikipedia – Quoziente d'intelligenza", "url": "https://it.wikipedia.org/wiki/Quoziente_d%27intelligenza"},
-     quiz=[{"q": "Perché l'effetto Flynn suggerisce che l'ambiente conta?", "options": ["Perché i punteggi sono saliti troppo in fretta per dipendere dai geni", "Perché i test sono diventati più facili", "Perché la gente è diventata più alta", "Perché è stato misurato solo nei bambini"], "correct": 0,
+     quiz=[{"q": "Perché l'effetto Flynn suggerisce che l'ambiente conta?", "options": ["Perché i punteggi sono saliti troppo in fretta per dipendere dai geni", "Perché i test sono stati resi più facili ogni decennio", "Perché è stato osservato solo nei paesi ricchi", "Perché i punteggi sono saliti solo nelle prove di vocabolario"], "correct": 0,
             "expl": "Circa 3 punti ogni dieci anni in poche generazioni: i geni non cambiano così rapidamente."},
-           {"q": "Per quale scopo Binet creò il primo test?", "options": ["Individuare i bambini che avevano bisogno di aiuto a scuola", "Selezionare soldati", "Misurare l'intelligenza degli adulti", "Classificare i popoli"], "correct": 0,
+           {"q": "Per quale scopo Binet creò il primo test?", "options": ["Individuare i bambini che avevano bisogno di aiuto a scuola", "Selezionare i soldati più adatti per l'esercito", "Misurare un'intelligenza fissa e innata negli adulti", "Confrontare l'intelligenza dei diversi popoli"], "correct": 0,
             "expl": "Il governo francese voleva identificare chi aveva bisogno di un insegnamento speciale."}])
 
 card(id="teoria-mente", name="La teoria della mente", aka="il test di Sally e Anne", area="psicologia", sub="sviluppo",
@@ -709,7 +709,7 @@ card(id="teorie-emozioni", name="Che cos'è un'emozione", aka="James-Lange · Ca
      source={"title": "Wikipedia – Emozione", "url": "https://it.wikipedia.org/wiki/Emozione"},
      quiz=[{"q": "Secondo James-Lange, che cosa viene prima?", "options": ["La reazione del corpo", "Il sentimento di paura", "Il pensiero", "Il ricordo"], "correct": 0,
             "expl": "Per James e Lange l'emozione è la percezione dei cambiamenti del corpo."},
-           {"q": "Che cosa suggerisce l'esperimento del ponte sospeso?", "options": ["Che l'attivazione del corpo può essere attribuita alla causa sbagliata", "Che i ponti sono romantici", "Che la paura non esiste", "Che le donne hanno paura dei ponti"], "correct": 0,
+           {"q": "Che cosa suggerisce l'esperimento del ponte sospeso?", "options": ["Che l'attivazione del corpo si può attribuire alla causa sbagliata", "Che la paura rende le persone meno interessate agli altri", "Che l'emozione nasce prima dei cambiamenti del corpo", "Che gli uomini sotto stress non leggono bene le emozioni"], "correct": 0,
             "expl": "Il batticuore dovuto al ponte veniva in parte interpretato come attrazione per l'intervistatrice."}])
 
 card(id="psicologia-culturale", name="Le menti «WEIRD»", aka="Henrich, Heine e Norenzayan, 2010", area="psicologia", sub="culturale",
@@ -727,9 +727,9 @@ card(id="psicologia-culturale", name="Le menti «WEIRD»", aka="Henrich, Heine e
      uses=["Leggere con spirito critico la ricerca", "Design per mercati diversi", "Cooperazione internazionale", "Educazione"],
      diagram="psicologia-culturale",
      source={"title": "Wikipedia – WEIRD (psychology)", "url": "https://en.wikipedia.org/wiki/Psychology#WEIRD_bias"},
-     quiz=[{"q": "Che cosa significa WEIRD in questo contesto?", "options": ["Occidentali, istruiti, industrializzati, ricchi, democratici", "Persone strane", "Un test d'intelligenza", "Un tipo di esperimento"], "correct": 0,
+     quiz=[{"q": "Che cosa significa WEIRD in questo contesto?", "options": ["Occidentali, istruiti, industrializzati, ricchi, democratici", "Occidentali, istruiti, individualisti, razionali, diversi", "Un test per misurare le differenze tra culture", "Persone studiate in laboratori molto diversi tra loro"], "correct": 0,
             "expl": "È l'acronimo inglese per le caratteristiche dei partecipanti più studiati in psicologia."},
-           {"q": "Che cosa mostrò l'esperimento dell'acquario?", "options": ["Che culture diverse orientano l'attenzione su elementi diversi della scena", "Che i pesci hanno una cultura", "Che tutti vedono allo stesso modo", "Che gli americani vedono meglio"], "correct": 0,
+           {"q": "Che cosa mostrò l'esperimento dell'acquario?", "options": ["Che culture diverse orientano l'attenzione su elementi diversi della scena", "Che giapponesi e americani ricordano lo stesso numero di pesci", "Che gli americani notano di più lo sfondo e le piante", "Che i bambini di tutte le culture guardano i pesci grandi"], "correct": 0,
             "expl": "I partecipanti giapponesi descrivevano di più contesto e relazioni, gli americani l'elemento principale."}])
 
 # ---------------- Ondata 5 ----------------
@@ -748,9 +748,9 @@ card(id="cooperazione", name="Una specie che coopera", aka="Michael Tomasello ·
      uses=["Educazione", "Organizzazione del lavoro di squadra", "Origine della cultura e del linguaggio"],
      diagram="cooperazione",
      source={"title": "Wikipedia – Michael Tomasello", "url": "https://en.wikipedia.org/wiki/Michael_Tomasello"},
-     quiz=[{"q": "Che cosa facevano i bambini di 18 mesi davanti all'adulto con le mani piene?", "options": ["Aprivano l'armadietto per aiutarlo, senza che lo chiedesse", "Ridevano", "Chiedevano un premio", "Lo ignoravano"], "correct": 0,
+     quiz=[{"q": "Che cosa facevano i bambini di 18 mesi davanti all'adulto con le mani piene?", "options": ["Aprivano l'armadietto per aiutarlo, senza che lo chiedesse", "Aspettavano che l'adulto chiedesse aiuto prima di muoversi", "Aiutavano solo se prima avevano ricevuto un giocattolo", "Guardavano la madre per capire che cosa fare"], "correct": 0,
             "expl": "L'aiuto spontaneo compare molto presto: per Tomasello è un segno della nostra inclinazione a cooperare."},
-           {"q": "Che cos'è l'«effetto cricchetto»?", "options": ["La cultura che si accumula di generazione in generazione senza tornare indietro", "Un suono dei giocattoli", "Un tipo di rinforzo", "La perdita della memoria"], "correct": 0,
+           {"q": "Che cos'è l'«effetto cricchetto»?", "options": ["La cultura che si accumula di generazione in generazione", "La tendenza a imitare in modo esatto ogni gesto dell'adulto", "Il premio che rende stabile un comportamento cooperativo", "La perdita delle abitudini quando una generazione scompare"], "correct": 0,
             "expl": "Ogni generazione parte da ciò che la precedente ha raggiunto e aggiunge miglioramenti."}])
 
 card(id="geni-ambiente", name="Geni e ambiente", aka="nature and nurture · Francis Galton, 1874", area="psicologia", sub="sviluppo",
@@ -768,9 +768,9 @@ card(id="geni-ambiente", name="Geni e ambiente", aka="nature and nurture · Fran
      uses=["Medicina e prevenzione", "Educazione", "Dibattito pubblico su talento e disuguaglianze"],
      diagram="geni-ambiente",
      source={"title": "Wikipedia – Natura e cultura", "url": "https://it.wikipedia.org/wiki/Natura_e_cultura"},
-     quiz=[{"q": "Che cosa insegna il caso della fenilchetonuria?", "options": ["Che un effetto genetico può dipendere dall'ambiente (la dieta)", "Che i geni decidono tutto", "Che la dieta non conta", "Che la malattia non è genetica"], "correct": 0,
+     quiz=[{"q": "Che cosa insegna il caso della fenilchetonuria?", "options": ["Che un effetto genetico può dipendere dall'ambiente (la dieta)", "Che una malattia genetica non può essere prevenuta in alcun modo", "Che la dieta da sola può cambiare il DNA di una persona", "Che le malattie genetiche si manifestano solo negli adulti"], "correct": 0,
             "expl": "La causa è genetica, ma con la dieta giusta il danno non si produce: geni e ambiente interagiscono."},
-           {"q": "Se una caratteristica è molto ereditabile, allora…", "options": ["può comunque cambiare molto con l'ambiente", "non può mai cambiare", "dipende solo dai genitori", "non è influenzata dalla cultura"], "correct": 0,
+           {"q": "Se una caratteristica è molto ereditabile, allora…", "options": ["può comunque cambiare molto con l'ambiente", "è fissata alla nascita e non cambia", "dipende solo da ciò che fanno i genitori", "è uguale in tutte le popolazioni"], "correct": 0,
             "expl": "L'altezza è molto ereditabile, ma la statura media è cresciuta con l'alimentazione."}])
 
 card(id="identita-sociale", name="L'identità sociale", aka="Henri Tajfel, 1970–1979", area="psicologia", sub="sociale",
@@ -788,9 +788,9 @@ card(id="identita-sociale", name="L'identità sociale", aka="Henri Tajfel, 1970�
      uses=["Sport e tifo", "Politica e polarizzazione", "Gestione dei conflitti", "Cultura aziendale"],
      diagram="identita-sociale",
      source={"title": "Wikipedia – Teoria dell'identità sociale", "url": "https://it.wikipedia.org/wiki/Teoria_dell%27identit%C3%A0_sociale"},
-     quiz=[{"q": "Che cosa mostra il paradigma del gruppo minimo?", "options": ["Che anche gruppi formati per motivi banali portano a favorire il proprio", "Che i gruppi grandi vincono sempre", "Che l'arte divide le persone", "Che i ragazzi sono egoisti"], "correct": 0,
+     quiz=[{"q": "Che cosa mostra il paradigma del gruppo minimo?", "options": ["Che anche gruppi formati per motivi banali portano a favorire il proprio", "Che i gruppi si formano solo quando c'è un premio da dividere", "Che le persone preferiscono il gruppo più grande in cui entrare", "Che il conflitto nasce solo quando i gruppi si conoscono bene"], "correct": 0,
             "expl": "Bastava sapere di appartenere al «gruppo Klee» o al «gruppo Kandinsky» per favorirlo."},
-           {"q": "Che cosa attenuò il conflitto nell'esperimento di Sherif?", "options": ["Obiettivi comuni che richiedevano la collaborazione", "Separare i gruppi", "Premiare un solo gruppo", "Gare sportive"], "correct": 0,
+           {"q": "Che cosa attenuò il conflitto nell'esperimento di Sherif?", "options": ["Obiettivi comuni che richiedevano la collaborazione", "Gare sportive con premi per la squadra vincitrice", "Tenere i gruppi separati per qualche giorno", "Un premio dato al gruppo più collaborativo"], "correct": 0,
             "expl": "Gli obiettivi «sovraordinati», raggiungibili solo insieme, ridussero l'ostilità."}])
 
 card(id="pregiudizio", name="Stereotipi e pregiudizio", aka="Gordon Allport, 1954 · l'ipotesi del contatto", area="psicologia", sub="sociale",
@@ -808,9 +808,9 @@ card(id="pregiudizio", name="Stereotipi e pregiudizio", aka="Gordon Allport, 195
      uses=["Scuola e lavoro inclusivi", "Mediazione dei conflitti", "Formazione contro le discriminazioni"],
      diagram="pregiudizio",
      source={"title": "Wikipedia – Pregiudizio", "url": "https://it.wikipedia.org/wiki/Pregiudizio"},
-     quiz=[{"q": "Qual è la differenza tra stereotipo e discriminazione?", "options": ["Lo stereotipo è un'idea, la discriminazione un comportamento", "Sono la stessa cosa", "La discriminazione è un'idea", "Lo stereotipo è sempre positivo"], "correct": 0,
+     quiz=[{"q": "Qual è la differenza tra stereotipo e discriminazione?", "options": ["Lo stereotipo è un'idea, la discriminazione un comportamento", "Lo stereotipo è un comportamento, la discriminazione un'idea", "Lo stereotipo è conscio, la discriminazione inconsapevole", "Lo stereotipo riguarda i singoli, la discriminazione i gruppi"], "correct": 0,
             "expl": "Stereotipo (credenza), pregiudizio (atteggiamento), discriminazione (azione)."},
-           {"q": "Secondo Allport, a quali condizioni il contatto riduce di più il pregiudizio?", "options": ["Pari status, obiettivi comuni, collaborazione, sostegno istituzionale", "Basta vedersi una volta", "Solo se c'è competizione", "Solo tra bambini"], "correct": 0,
+           {"q": "Secondo Allport, a quali condizioni il contatto riduce di più il pregiudizio?", "options": ["Pari status, obiettivi comuni, collaborazione, istituzioni", "Incontri brevi e frequenti, anche senza collaborare", "Competizione leale tra gruppi con premi uguali", "Contatti solo tra i membri più istruiti di ogni gruppo"], "correct": 0,
             "expl": "Il contatto funziona meglio in queste condizioni, anche se una sintesi recente mostra effetti positivi molto diffusi."}])
 
 card(id="emozioni-base", name="Le emozioni sono universali?", aka="Paul Ekman e i suoi critici", area="psicologia", sub="emozioni",
@@ -828,9 +828,9 @@ card(id="emozioni-base", name="Le emozioni sono universali?", aka="Paul Ekman e 
      uses=["Comunicazione interculturale", "Animazione e videogiochi", "Riconoscimento facciale (con molti dubbi)"],
      diagram="emozioni-base",
      source={"title": "Wikipedia – Paul Ekman", "url": "https://it.wikipedia.org/wiki/Paul_Ekman"},
-     quiz=[{"q": "Perché lo studio con i Fore era importante per Ekman?", "options": ["Perché avevano avuto pochissimi contatti con le immagini occidentali", "Perché erano molto numerosi", "Perché parlavano inglese", "Perché erano attori"], "correct": 0,
+     quiz=[{"q": "Perché lo studio con i Fore era importante per Ekman?", "options": ["Perché avevano visto pochissime immagini occidentali", "Perché avevano molte più parole per le emozioni", "Perché la loro lingua non aveva parole per le emozioni", "Perché erano stati fotografati spesso dagli antropologi"], "correct": 0,
             "expl": "Se riconoscevano le stesse espressioni senza averle viste nei media occidentali, l'ipotesi dell'universalità ne usciva rafforzata."},
-           {"q": "Che cosa sono le «regole di esibizione»?", "options": ["Norme culturali su quando mostrare le emozioni", "Regole per le mostre d'arte", "Leggi sul riconoscimento facciale", "Espressioni universali"], "correct": 0,
+           {"q": "Che cosa sono le «regole di esibizione»?", "options": ["Norme culturali su quando mostrare le emozioni", "Espressioni innate che compaiono in tutte le culture", "Regole del volto che il cervello segue in automatico", "Norme su quali emozioni si possono provare"], "correct": 0,
             "expl": "Le stesse emozioni possono essere mostrate o nascoste a seconda delle norme della propria cultura."}])
 
 card(id="salute-mentale-culture", name="Salute mentale e culture", aka="DSM · ICD · concetti culturali del disagio", area="psicologia", sub="clinica",
@@ -849,9 +849,9 @@ card(id="salute-mentale-culture", name="Salute mentale e culture", aka="DSM · I
      uses=["Psichiatria e psicologia clinica", "Cura dei migranti", "Politiche di salute pubblica"],
      diagram="salute-mentale",
      source={"title": "Wikipedia – Sindrome culturalmente caratterizzata", "url": "https://it.wikipedia.org/wiki/Sindrome_culturalmente_caratterizzata"},
-     quiz=[{"q": "Perché dal DSM-III i disturbi sono definiti con elenchi di sintomi?", "options": ["Perché medici diversi arrivino alla stessa diagnosi", "Per renderli più lunghi", "Per eliminare le culture", "Per sostituire i medici"], "correct": 0,
+     quiz=[{"q": "Perché dal DSM-III i disturbi sono definiti con elenchi di sintomi?", "options": ["Perché medici diversi arrivino alla stessa diagnosi", "Perché i sintomi sono uguali in tutte le culture", "Perché si potesse fare diagnosi anche senza un medico", "Perché le cause dei disturbi erano già tutte note"], "correct": 0,
             "expl": "L'obiettivo era rendere le diagnosi più affidabili e confrontabili."},
-           {"q": "Che cosa distingueva Kleinman tra disease e illness?", "options": ["Il disturbo biologico e l'esperienza vissuta della malattia", "Due tipi di virus", "Malattie antiche e moderne", "Malattie fisiche e mentali"], "correct": 0,
+           {"q": "Che cosa distingueva Kleinman tra disease e illness?", "options": ["Il disturbo biologico e l'esperienza vissuta della malattia", "Una malattia del corpo e una malattia della mente", "Una malattia acuta e una che dura a lungo", "Una diagnosi del medico e una del guaritore tradizionale"], "correct": 0,
             "expl": "La stessa condizione biologica può essere vissuta, spiegata e raccontata in modi molto diversi."}])
 
 card(id="crisi-replicazione", name="La crisi di replicazione", aka="Open Science Collaboration, 2015", area="psicologia", sub="fondamenti",
@@ -871,7 +871,7 @@ card(id="crisi-replicazione", name="La crisi di replicazione", aka="Open Science
      source={"title": "Wikipedia – Crisi della replicazione", "url": "https://it.wikipedia.org/wiki/Crisi_della_replicazione"},
      quiz=[{"q": "Nel progetto del 2015, quanti dei 100 studi diedero di nuovo un risultato significativo?", "options": ["Circa un terzo", "Quasi tutti", "Nessuno", "Circa nove su dieci"], "correct": 0,
             "expl": "Circa il 36%, con effetti in media molto più piccoli degli originali."},
-           {"q": "Che cos'è la preregistrazione?", "options": ["Dichiarare ipotesi e analisi prima di raccogliere i dati", "Iscriversi a una rivista", "Pubblicare solo i risultati positivi", "Ripetere un esperimento due volte"], "correct": 0,
+           {"q": "Che cos'è la preregistrazione?", "options": ["Dichiarare ipotesi e analisi prima di raccogliere i dati", "Registrare i partecipanti prima di cominciare lo studio", "Pubblicare i risultati prima della revisione dei colleghi", "Ripetere un esperimento prima di pubblicarlo"], "correct": 0,
             "expl": "Impedisce di cambiare analisi dopo aver visto i dati, una delle cause dei falsi risultati."}])
 
 # ---------------- Ondata 6 ----------------
@@ -890,7 +890,7 @@ card(id="gestalt", name="La Gestalt", aka="Wertheimer, Köhler, Koffka · dal 19
      uses=["Design grafico e UX", "Cinema e animazione", "Studio delle illusioni ottiche"],
      diagram="gestalt",
      source={"title": "Wikipedia – Psicologia della Gestalt", "url": "https://it.wikipedia.org/wiki/Psicologia_della_Gestalt"},
-     quiz=[{"q": "Che cosa scoprì Wertheimer con due luci accese in successione?", "options": ["Che appaiono come un'unica luce in movimento", "Che sembrano due colori diversi", "Che si spengono da sole", "Nulla di nuovo"], "correct": 0,
+     quiz=[{"q": "Che cosa scoprì Wertheimer con due luci accese in successione?", "options": ["Che appaiono come un'unica luce in movimento", "Che sembrano due luci di colore leggermente diverso", "Che la seconda luce appare più forte della prima", "Che il cervello vede le due luci accese insieme"], "correct": 0,
             "expl": "Il movimento apparente: la mente costruisce un movimento che nelle luci non c'è."},
            {"q": "Quale legge ci fa vedere come gruppo dei punti vicini tra loro?", "options": ["Vicinanza", "Chiusura", "Figura e sfondo", "Rinforzo"], "correct": 0,
             "expl": "Gli elementi vicini tendono a essere percepiti come un insieme."}])
@@ -912,7 +912,7 @@ card(id="sistema-1-2", name="Pensiero veloce e lento", aka="Daniel Kahneman, 201
      source={"title": "Wikipedia – Pensieri lenti e veloci", "url": "https://it.wikipedia.org/wiki/Pensieri_lenti_e_veloci"},
      quiz=[{"q": "Quanto costa la palla?", "options": ["5 centesimi", "10 centesimi", "1 euro", "1,10 euro"], "correct": 0,
             "expl": "Palla 0,05 + mazza 1,05 = 1,10, e la mazza costa esattamente 1 € in più."},
-           {"q": "Che cosa sono il Sistema 1 e il Sistema 2?", "options": ["Due modi di pensare, non due parti del cervello", "Due emisferi cerebrali", "Due tipi di memoria", "Due test d'intelligenza"], "correct": 0,
+           {"q": "Che cosa sono il Sistema 1 e il Sistema 2?", "options": ["Due modi di pensare, non due parti del cervello", "I due emisferi del cervello, destro e sinistro", "La memoria a breve termine e quella a lungo termine", "La parte emotiva e quella razionale del cervello"], "correct": 0,
             "expl": "Sono etichette per descrivere un pensiero veloce e automatico e uno lento e controllato."}])
 
 card(id="effetto-spettatore", name="L'effetto spettatore", aka="Darley e Latané, 1968", area="psicologia", sub="sociale",
@@ -930,9 +930,9 @@ card(id="effetto-spettatore", name="L'effetto spettatore", aka="Darley e Latané
      uses=["Primo soccorso e sicurezza", "Contrasto al bullismo", "Formazione dei testimoni"],
      diagram="effetto-spettatore",
      source={"title": "Wikipedia – Effetto spettatore", "url": "https://it.wikipedia.org/wiki/Effetto_spettatore"},
-     quiz=[{"q": "Che cos'è la diffusione della responsabilità?", "options": ["Ognuno pensa che interverrà qualcun altro", "La paura del sangue", "L'obbedienza all'autorità", "La responsabilità legale"], "correct": 0,
+     quiz=[{"q": "Che cos'è la diffusione della responsabilità?", "options": ["Ognuno pensa che interverrà qualcun altro", "La paura di sbagliare davanti agli altri", "L'obbedienza a chi ha più autorità", "Ognuno copia ciò che fanno gli altri"], "correct": 0,
             "expl": "Con più testimoni, il senso di dovere di ciascuno si diluisce."},
-           {"q": "Che cosa conviene fare se hai bisogno di aiuto in mezzo alla folla?", "options": ["Rivolgersi a una persona precisa", "Gridare a tutti", "Aspettare in silenzio", "Allontanarsi"], "correct": 0,
+           {"q": "Che cosa conviene fare se hai bisogno di aiuto in mezzo alla folla?", "options": ["Rivolgersi a una persona precisa", "Gridare più forte che si può", "Rivolgersi a tutti i presenti", "Restare fermi e aspettare"], "correct": 0,
             "expl": "Indicare una persona rompe la diffusione della responsabilità."}])
 
 card(id="fondamenti-morali", name="Le basi della morale", aka="Jonathan Haidt · teoria dei fondamenti morali", area="psicologia", sub="sociale",
@@ -952,7 +952,7 @@ card(id="fondamenti-morali", name="Le basi della morale", aka="Jonathan Haidt ·
      source={"title": "Wikipedia – Moral foundations theory", "url": "https://en.wikipedia.org/wiki/Moral_foundations_theory"},
      quiz=[{"q": "Secondo Haidt, che cosa viene di solito prima nel giudizio morale?", "options": ["Un'intuizione immediata", "Un calcolo delle conseguenze", "La lettura di una legge", "Il parere di un esperto"], "correct": 0,
             "expl": "L'intuizione arriva prima; il ragionamento spesso serve a giustificarla."},
-           {"q": "Quale di questi NON è uno dei fondamenti morali di Haidt?", "options": ["Efficienza", "Cura", "Equità", "Lealtà"], "correct": 0,
+           {"q": "Quale di questi NON è uno dei fondamenti morali di Haidt?", "options": ["Efficienza", "Libertà", "Autorità", "Santità"], "correct": 0,
             "expl": "I fondamenti sono cura, equità, lealtà, autorità, santità e, più tardi, libertà."}])
 
 # ---------------- Ondata 7 ----------------
@@ -971,9 +971,9 @@ card(id="nascita-psicologia", name="Nasce la psicologia", aka="Wilhelm Wundt, Li
      uses=["Storia della disciplina", "Capire da dove vengono i metodi sperimentali"],
      diagram="nascita-psicologia",
      source={"title": "Wikipedia – Wilhelm Wundt", "url": "https://it.wikipedia.org/wiki/Wilhelm_Wundt"},
-     quiz=[{"q": "Che cosa fece Wundt nel 1879?", "options": ["Aprì il primo laboratorio di psicologia sperimentale", "Scrisse il primo libro di psicoanalisi", "Inventò il test d'intelligenza", "Fondò il comportamentismo"], "correct": 0,
+     quiz=[{"q": "Che cosa fece Wundt nel 1879?", "options": ["Aprì il primo laboratorio di psicologia sperimentale", "Pubblicò il primo grande manuale di psicologia americano", "Creò il primo test per misurare l'intelligenza dei bambini", "Fondò il metodo della libera associazione in terapia"], "correct": 0,
             "expl": "A Lipsia, con strumenti e procedure ripetibili."},
-           {"q": "Qual era il punto debole dell'introspezione?", "options": ["I resoconti interni non si potevano verificare da fuori", "Era troppo costosa", "Richiedeva animali", "Era vietata"], "correct": 0,
+           {"q": "Qual era il punto debole dell'introspezione?", "options": ["I resoconti interni non si potevano verificare da fuori", "Richiedeva strumenti troppo costosi per i laboratori", "Si poteva usare solo con persone senza istruzione", "I tempi di reazione erano troppo difficili da misurare"], "correct": 0,
             "expl": "Per questo il comportamentismo propose di studiare solo ciò che si osserva."}])
 
 card(id="attenzione", name="L'attenzione", aka="Cherry 1953 · il gorilla invisibile, 1999", area="psicologia", sub="mente-cognitiva",
@@ -991,7 +991,7 @@ card(id="attenzione", name="L'attenzione", aka="Cherry 1953 · il gorilla invisi
      uses=["Sicurezza stradale e lavoro", "Design delle interfacce e delle notifiche", "Studio efficace"],
      diagram="attenzione",
      source={"title": "Wikipedia – Cecità da disattenzione", "url": "https://it.wikipedia.org/wiki/Cecit%C3%A0_da_disattenzione"},
-     quiz=[{"q": "Che cosa mostra l'esperimento del gorilla invisibile?", "options": ["Che possiamo non vedere qualcosa di evidente se l'attenzione è altrove", "Che i gorilla sono difficili da vedere", "Che la vista è perfetta", "Che contiamo male"], "correct": 0,
+     quiz=[{"q": "Che cosa mostra l'esperimento del gorilla invisibile?", "options": ["Che possiamo non vedere qualcosa di evidente se l'attenzione è altrove", "Che contare richiede tutta la memoria di lavoro disponibile", "Che le persone vedono meglio i movimenti dei bianchi", "Che chi gioca a basket nota più dettagli degli altri"], "correct": 0,
             "expl": "Circa metà dei partecipanti, concentrati sui passaggi, non lo notò."},
            {"q": "Che cosa si nota spesso anche nel messaggio ignorato?", "options": ["Il proprio nome", "I numeri", "Le parole lunghe", "Nulla"], "correct": 0,
             "expl": "Il filtro dell'attenzione lascia passare le informazioni molto rilevanti per noi."}])
@@ -1011,9 +1011,9 @@ card(id="hebb", name="I neuroni che si attivano insieme", aka="Donald Hebb, 1949
      uses=["Riabilitazione dopo lesioni cerebrali", "Apprendimento e allenamento", "Reti neurali artificiali"],
      diagram="hebb",
      source={"title": "Wikipedia – Teoria hebbiana", "url": "https://it.wikipedia.org/wiki/Teoria_hebbiana"},
-     quiz=[{"q": "Che cosa dice la regola di Hebb?", "options": ["Neuroni che si attivano insieme rafforzano la loro connessione", "I neuroni non cambiano mai", "Ogni ricordo ha un solo neurone", "Il cervello smette di cambiare da adulti"], "correct": 0,
+     quiz=[{"q": "Che cosa dice la regola di Hebb?", "options": ["Neuroni attivi insieme rafforzano la loro connessione", "Ogni ricordo è conservato in un singolo neurone", "Le connessioni usate poco diventano più forti", "Il cervello adulto non cambia più le connessioni"], "correct": 0,
             "expl": "L'attività ripetuta e congiunta rafforza la sinapsi."},
-           {"q": "Che cosa si scoprì nei tassisti di Londra?", "options": ["Una parte dell'ippocampo più grande della media", "Un cervello più piccolo", "Nessuna differenza", "Più neuroni visivi"], "correct": 0,
+           {"q": "Che cosa si scoprì nei tassisti di Londra?", "options": ["Una parte dell'ippocampo più grande della media", "Un cervello più piccolo della media", "Più neuroni nelle aree della vista", "Una corteccia motoria più grande del normale"], "correct": 0,
             "expl": "Un esempio di come l'esperienza possa associarsi a cambiamenti nel cervello."}])
 
 card(id="infanzia-culture", name="Crescere in culture diverse", aka="Whiting · LeVine · Hrdy", area="psicologia", sub="culturale",
@@ -1031,9 +1031,9 @@ card(id="infanzia-culture", name="Crescere in culture diverse", aka="Whiting · 
      uses=["Pediatria e servizi per l'infanzia", "Famiglie migranti e multiculturali", "Leggere con spirito critico i manuali per genitori"],
      diagram="infanzia-culture",
      source={"title": "Wikipedia – Six Cultures Study", "url": "https://en.wikipedia.org/wiki/Six_Cultures_Study_of_Socialization"},
-     quiz=[{"q": "Che cosa sostiene Sarah Hrdy?", "options": ["Che gli esseri umani si sono evoluti con molte figure di cura", "Che solo la madre deve occuparsi dei figli", "Che i bambini crescono da soli", "Che il sonno separato è universale"], "correct": 0,
+     quiz=[{"q": "Che cosa sostiene Sarah Hrdy?", "options": ["Che gli esseri umani si sono evoluti con molte figure di cura", "Che i bambini crescono meglio se cura solo la madre", "Che i padri si sono occupati dei figli solo di recente", "Che dormire con i genitori ostacola l'autonomia"], "correct": 0,
             "expl": "È l'idea dell'allevamento cooperativo."},
-           {"q": "Che cosa osservò LeVine tra i Gusii?", "options": ["Molto contatto fisico e meno conversazione con i neonati", "Nessun contatto", "Neonati lasciati piangere a lungo", "Uguale agli Stati Uniti"], "correct": 0,
+           {"q": "Che cosa osservò LeVine tra i Gusii?", "options": ["Molto contatto fisico e meno conversazione", "Molta conversazione e poco contatto fisico", "Neonati lasciati piangere per renderli forti", "Le stesse cure delle madri americane"], "correct": 0,
             "expl": "Gli obiettivi di cura erano diversi da quelli delle madri americane."}])
 
 card(id="maslow", name="La piramide dei bisogni", aka="Abraham Maslow, 1943", area="psicologia", sub="decisione",
@@ -1051,9 +1051,9 @@ card(id="maslow", name="La piramide dei bisogni", aka="Abraham Maslow, 1943", ar
      uses=["Formazione e management (con cautela)", "Lavoro sociale", "Riflettere sulle proprie priorità"],
      diagram="maslow",
      source={"title": "Wikipedia – Piramide di Maslow", "url": "https://it.wikipedia.org/wiki/Piramide_di_Maslow"},
-     quiz=[{"q": "Qual è il bisogno più alto nella gerarchia di Maslow?", "options": ["Autorealizzazione", "Sicurezza", "Stima", "Cibo"], "correct": 0,
+     quiz=[{"q": "Qual è il bisogno più alto nella gerarchia di Maslow?", "options": ["Autorealizzazione", "Stima", "Appartenenza", "Sicurezza"], "correct": 0,
             "expl": "Sviluppare pienamente le proprie possibilità."},
-           {"q": "Che cosa trovò lo studio su 123 paesi?", "options": ["I bisogni contano ovunque ma non si soddisfano per forza in ordine", "Il modello è perfetto", "I bisogni cambiano del tutto tra paesi", "Solo il cibo conta"], "correct": 0,
+           {"q": "Che cosa trovò lo studio su 123 paesi?", "options": ["Contano ovunque, ma non si soddisfano per forza in ordine", "I bisogni si soddisfano sempre dal basso verso l'alto", "Nei paesi poveri contano solo i bisogni fisiologici", "L'autorealizzazione conta solo nei paesi occidentali"], "correct": 0,
             "expl": "Conferma parziale: bisogni universali, ordine meno rigido."}])
 
 card(id="stress", name="Lo stress", aka="Cannon · Selye · Lazarus", area="psicologia", sub="clinica",
@@ -1071,9 +1071,9 @@ card(id="stress", name="Lo stress", aka="Cannon · Selye · Lazarus", area="psic
      uses=["Salute e prevenzione", "Organizzazione del lavoro", "Sport e prestazioni"],
      diagram="stress",
      source={"title": "Wikipedia – Stress (medicina)", "url": "https://it.wikipedia.org/wiki/Stress_(medicina)"},
-     quiz=[{"q": "Che cos'è la reazione di «attacco o fuga»?", "options": ["La preparazione rapida del corpo ad affrontare un pericolo", "Un tipo di sport", "Una malattia", "Un sogno"], "correct": 0,
+     quiz=[{"q": "Che cos'è la reazione di «attacco o fuga»?", "options": ["La preparazione rapida del corpo ad affrontare un pericolo", "Un disturbo che compare dopo uno stress prolungato", "La scelta consapevole tra combattere e scappare", "La stanchezza che arriva dopo un grande sforzo"], "correct": 0,
             "expl": "Cuore, respiro e muscoli si attivano in pochi secondi."},
-           {"q": "Secondo Lazarus, da che cosa dipende molto lo stress?", "options": ["Dalla valutazione della situazione e delle proprie risorse", "Solo dal clima", "Solo dai geni", "Dall'età"], "correct": 0,
+           {"q": "Secondo Lazarus, da che cosa dipende molto lo stress?", "options": ["Da come valutiamo la situazione e le nostre risorse", "Dalla quantità di problemi che si hanno insieme", "Dal carattere che si eredita dai genitori", "Dall'età e dal sesso della persona"], "correct": 0,
             "expl": "La stessa situazione può essere una sfida o una minaccia a seconda di come la valutiamo."}])
 
 card(id="errore-attribuzione", name="L'errore fondamentale di attribuzione", aka="Jones e Harris, 1967 · Lee Ross, 1977", area="psicologia", sub="sociale",
@@ -1091,9 +1091,9 @@ card(id="errore-attribuzione", name="L'errore fondamentale di attribuzione", aka
      uses=["Relazioni e conflitti", "Valutazioni sul lavoro", "Giudizi in tribunale e nei media"],
      diagram="errore-attribuzione",
      source={"title": "Wikipedia – Errore fondamentale di attribuzione", "url": "https://it.wikipedia.org/wiki/Errore_fondamentale_di_attribuzione"},
-     quiz=[{"q": "In che cosa consiste l'errore fondamentale di attribuzione?", "options": ["Sopravvalutare il carattere e sottovalutare la situazione negli altri", "Dimenticare i nomi", "Fidarsi troppo degli altri", "Sbagliare i calcoli"], "correct": 0,
+     quiz=[{"q": "In che cosa consiste l'errore fondamentale di attribuzione?", "options": ["Sopravvalutare il carattere e sottovalutare la situazione negli altri", "Sopravvalutare la situazione e sottovalutare il carattere negli altri", "Attribuire a se stessi i successi e agli altri le colpe", "Giudicare gli altri sulla base di un solo comportamento"], "correct": 0,
             "expl": "Spieghiamo gli altri con «com'è fatto» più che con le circostanze."},
-           {"q": "Che cosa successe nell'esperimento sui saggi su Castro?", "options": ["Si attribuiva all'autore l'opinione anche se era imposta", "Nessuno credeva ai saggi", "Tutti cambiarono idea su Castro", "I saggi furono censurati"], "correct": 0,
+           {"q": "Che cosa successe nell'esperimento sui saggi su Castro?", "options": ["Si attribuiva all'autore l'opinione anche se era imposta", "I lettori capivano che l'opinione era imposta e non la attribuivano", "I lettori giudicavano il saggio solo in base alla qualità", "I lettori cambiavano opinione su Castro dopo la lettura"], "correct": 0,
             "expl": "Anche sapendo che la posizione era assegnata."}])
 
 # ---------------- Ondata 8 ----------------
@@ -1112,9 +1112,9 @@ card(id="terapia-cognitivo-comportamentale", name="La terapia cognitivo-comporta
      uses=["Ansia, fobie e attacchi di panico", "Depressione", "Insonnia e gestione dello stress"],
      diagram="tcc",
      source={"title": "Wikipedia – Terapia cognitivo-comportamentale", "url": "https://it.wikipedia.org/wiki/Terapia_cognitivo-comportamentale"},
-     quiz=[{"q": "Che cosa rappresenta la B nel modello ABC?", "options": ["La convinzione o il pensiero sull'evento", "Il comportamento", "Il cervello", "La biologia"], "correct": 0,
+     quiz=[{"q": "Che cosa rappresenta la B nel modello ABC?", "options": ["La convinzione o il pensiero sull'evento", "Il comportamento che segue l'evento", "Il corpo e le sue reazioni fisiche", "La base biologica del disturbo"], "correct": 0,
             "expl": "A = evento, B = convinzione (belief), C = conseguenza emotiva e comportamentale."},
-           {"q": "Come funziona l'esposizione graduale?", "options": ["Si affronta ciò che si teme a piccoli passi, dal più facile", "Si evita ciò che fa paura", "Si affronta subito la situazione peggiore", "Si prende un farmaco"], "correct": 0,
+           {"q": "Come funziona l'esposizione graduale?", "options": ["Si affronta ciò che si teme a piccoli passi, dal più facile", "Si affronta subito la situazione più temuta, per abituarsi", "Si evitano le situazioni temute finché l'ansia passa", "Si immagina la paura senza mai affrontarla davvero"], "correct": 0,
             "expl": "Passo dopo passo l'ansia diminuisce e la paura si estingue."}])
 
 card(id="big-five", name="I cinque grandi tratti", aka="il modello dei Big Five · OCEAN", area="psicologia", sub="personalita",
@@ -1132,9 +1132,9 @@ card(id="big-five", name="I cinque grandi tratti", aka="il modello dei Big Five 
      uses=["Ricerca su salute, lavoro e relazioni", "Selezione del personale (con cautela)", "Conoscere meglio se stessi"],
      diagram="big-five",
      source={"title": "Wikipedia – Big Five (psicologia)", "url": "https://it.wikipedia.org/wiki/Big_Five_(psicologia)"},
-     quiz=[{"q": "Da che cosa partì la ricerca sui Big Five?", "options": ["Dalle parole che la lingua usa per descrivere le persone", "Da esami del sangue", "Dai segni zodiacali", "Da sogni"], "correct": 0,
+     quiz=[{"q": "Da che cosa partì la ricerca sui Big Five?", "options": ["Dalle parole che la lingua usa per descrivere le persone", "Dalle risposte di gemelli cresciuti in famiglie diverse", "Dalle osservazioni dei pazienti in psicoterapia", "Dai tipi psicologici descritti da Carl Jung"], "correct": 0,
             "expl": "È l'ipotesi lessicale: le differenze importanti hanno parole per dirle."},
-           {"q": "Perché si parla di dimensioni e non di tipi?", "options": ["Perché ognuno ha un punteggio continuo su ogni scala", "Perché ci sono solo cinque tipi di persone", "Perché i tratti non si misurano", "Perché cambiano ogni giorno"], "correct": 0,
+           {"q": "Perché si parla di dimensioni e non di tipi?", "options": ["Perché ognuno ha un punteggio continuo su ogni scala", "Perché ci sono solo cinque tipi di persone", "Perché i tratti non si possono misurare con precisione", "Perché cambiano ogni giorno"], "correct": 0,
             "expl": "La maggior parte delle persone si colloca nella zona centrale di ogni scala."}])
 
 # ---------------- Ondata 9 ----------------
@@ -1173,9 +1173,9 @@ card(id="erikson", name="Le fasi della vita", aka="Erik Erikson, «Infanzia e so
      uses=["Educazione e orientamento", "Lavoro con gli adolescenti", "Riflettere sulle fasi della propria vita"],
      diagram="erikson",
      source={"title": "Wikipedia – Erik Erikson", "url": "https://it.wikipedia.org/wiki/Erik_Erikson"},
-     quiz=[{"q": "Quale crisi caratterizza l'adolescenza per Erikson?", "options": ["Identità contro confusione dei ruoli", "Fiducia contro sfiducia", "Integrità contro disperazione", "Intimità contro isolamento"], "correct": 0,
+     quiz=[{"q": "Quale crisi caratterizza l'adolescenza per Erikson?", "options": ["Identità contro confusione dei ruoli", "Autonomia contro vergogna e dubbio", "Integrità contro disperazione", "Intimità contro isolamento"], "correct": 0,
             "expl": "Erikson coniò proprio l'espressione «crisi d'identità»."},
-           {"q": "Che cos'è la generatività?", "options": ["Prendersi cura delle nuove generazioni e di ciò che resterà", "Avere molti figli", "Generare idee nuove al lavoro", "La crescita fisica"], "correct": 0,
+           {"q": "Che cos'è la generatività?", "options": ["Prendersi cura delle nuove generazioni e di ciò che resterà", "Il bisogno di avere molti figli e una famiglia grande", "La capacità di generare idee nuove al lavoro", "La spinta a raggiungere il successo personale"], "correct": 0,
             "expl": "È la tensione tipica dell'età adulta, opposta alla stagnazione."}])
 
 card(id="prigione-stanford", name="L'esperimento della prigione di Stanford", aka="Philip Zimbardo, 1971 · e le critiche", area="psicologia", sub="sociale",
@@ -1193,9 +1193,9 @@ card(id="prigione-stanford", name="L'esperimento della prigione di Stanford", ak
      uses=["Leggere criticamente gli esperimenti famosi", "Etica della ricerca", "Istituzioni carcerarie e potere"],
      diagram="prigione-stanford",
      source={"title": "Wikipedia – Esperimento carcerario di Stanford", "url": "https://it.wikipedia.org/wiki/Esperimento_carcerario_di_Stanford"},
-     quiz=[{"q": "Perché l'esperimento di Stanford è oggi molto criticato?", "options": ["Le guardie furono incoraggiate dallo staff e mancava un controllo", "Perché durò troppo", "Perché i partecipanti erano anziani", "Perché non fu mai pubblicato"], "correct": 0,
+     quiz=[{"q": "Perché l'esperimento di Stanford è oggi molto criticato?", "options": ["Le guardie furono spinte dallo staff e mancava un controllo", "Durò più del previsto e i partecipanti si stancarono", "I ruoli non furono assegnati a caso ma per carattere", "I risultati non furono mai pubblicati in una rivista"], "correct": 0,
             "expl": "Documenti successivi mostrano che i risultati non erano spontanei come si raccontava."},
-           {"q": "Che cosa trovò lo studio della BBC (2002)?", "options": ["Le guardie non diventarono tiranniche spontaneamente", "Gli stessi risultati di Stanford", "Che i detenuti comandavano sempre", "Nulla di interessante"], "correct": 0,
+           {"q": "Che cosa trovò lo studio della BBC (2002)?", "options": ["Le guardie non diventarono tiranniche spontaneamente", "Le guardie diventarono crudeli ancora più in fretta", "I detenuti presero subito il controllo della prigione", "I partecipanti rifiutarono di interpretare i ruoli"], "correct": 0,
             "expl": "Contavano identità di gruppo e leadership."}])
 
 card(id="psicoterapia-umanistica", name="La psicologia umanistica", aka="Carl Rogers, 1951 · la «terza forza»", area="psicologia", sub="clinica",
@@ -1213,9 +1213,9 @@ card(id="psicoterapia-umanistica", name="La psicologia umanistica", aka="Carl Ro
      uses=["Counseling e psicoterapia", "Ascolto attivo e mediazione", "Interviste e ricerca qualitativa"],
      diagram="psicoterapia-umanistica",
      source={"title": "Wikipedia – Psicologia umanistica", "url": "https://it.wikipedia.org/wiki/Psicologia_umanistica"},
-     quiz=[{"q": "Quali sono le tre condizioni di Rogers?", "options": ["Empatia, accettazione incondizionata, autenticità", "Premi, punizioni, estinzione", "Es, Io, Super-io", "Diagnosi, farmaco, controllo"], "correct": 0,
+     quiz=[{"q": "Quali sono le tre condizioni di Rogers?", "options": ["Empatia, accettazione incondizionata, autenticità", "Interpretazione, transfert, libera associazione", "Diagnosi, obiettivi, compiti per casa", "Ascolto, consiglio, incoraggiamento"], "correct": 0,
             "expl": "Il terapeuta crea il clima in cui il cliente può crescere."},
-           {"q": "Perché si parlava di «terza forza»?", "options": ["Si affiancava a psicoanalisi e comportamentismo", "Era la terza università", "Usava tre farmaci", "Aveva tre fondatori"], "correct": 0,
+           {"q": "Perché si parlava di «terza forza»?", "options": ["Si affiancava a psicoanalisi e comportamentismo", "Era la terza scuola nata in Europa", "Univa psicologia, medicina e filosofia", "Si basava su tre condizioni della terapia"], "correct": 0,
             "expl": "Un'alternativa che metteva al centro la persona e la sua esperienza."}])
 
 card(id="reti-neurali", name="Le reti neurali artificiali", aka="dal percettrone (1958) ai modelli linguistici", area="psicologia", sub="mente-cognitiva",
@@ -1233,7 +1233,7 @@ card(id="reti-neurali", name="Le reti neurali artificiali", aka="dal percettrone
      uses=["Riconoscimento di immagini e voce", "Traduzione e assistenti", "Modelli della mente in psicologia"],
      diagram="reti-neurali",
      source={"title": "Wikipedia – Rete neurale artificiale", "url": "https://it.wikipedia.org/wiki/Rete_neurale_artificiale"},
-     quiz=[{"q": "Come impara una rete neurale artificiale?", "options": ["Regolando i pesi delle connessioni in base agli errori", "Seguendo regole scritte a mano per ogni caso", "Copiando un cervello vero", "Non impara"], "correct": 0,
+     quiz=[{"q": "Come impara una rete neurale artificiale?", "options": ["Regolando i pesi delle connessioni in base agli errori", "Seguendo regole scritte a mano per ogni caso", "Copiando la struttura di un cervello vero", "Non impara"], "correct": 0,
             "expl": "Gli esempi correggono gradualmente i pesi."},
-           {"q": "Quale limite aveva il percettrone a un solo strato?", "options": ["Non poteva risolvere problemi come lo XOR", "Era troppo veloce", "Non usava numeri", "Imparava solo l'inglese"], "correct": 0,
+           {"q": "Quale limite aveva il percettrone a un solo strato?", "options": ["Non poteva risolvere problemi come lo XOR", "Non poteva imparare dai propri errori", "Usava solo numeri interi, non decimali", "Era troppo lento per i computer del tempo"], "correct": 0,
             "expl": "Servono più strati, addestrati con la retropropagazione."}])

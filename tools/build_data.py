@@ -216,6 +216,17 @@ if __name__ == "__main__":
         if c['year'] is None:
             print(f"Nota: scheda senza anno (non compare nelle Correnti 3D): {c['id']}")
     autolink(lib.CARDS, targets, lessico.LINKS)
+    # Mescola le risposte dei quiz in modo stabile (stesso ordine a ogni build),
+    # così la risposta giusta non è sempre nella stessa posizione.
+    import hashlib, random
+    for c in lib.CARDS:
+        for qi, q in enumerate(c.get("quiz", [])):
+            rnd = random.Random(int(hashlib.sha1(f"{c['id']}:{qi}".encode()).hexdigest()[:8], 16))
+            order = list(range(len(q["options"])))
+            rnd.shuffle(order)
+            right = q["options"][q["correct"]]
+            q["options"] = [q["options"][k] for k in order]
+            q["correct"] = q["options"].index(right)
     os.makedirs(OUT, exist_ok=True)
     packs = []
     for pid, name in PACKS:

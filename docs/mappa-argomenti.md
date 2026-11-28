@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**80 schede scritte su 114.**
+**90 schede scritte su 114.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -11,7 +11,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Il metodo sperimentale** — Come si scopre se un'idea sulla mente è vera? Si progetta un esperimento
 - ✅ **L'osservazione partecipante** — Per capire una cultura bisogna viverci dentro
 - ✅ **Socrate e il «so di non sapere»** — Il filosofo che non scrisse nulla e faceva domande a tutti
-- ⏳ ondata 7 · **Nasce la psicologia** — Wundt apre il primo laboratorio nel 1879: la mente si studia con esperimenti.
+- ✅ **Nasce la psicologia** — Il giorno in cui la mente entrò in laboratorio
 - ✅ **Nasce l'antropologia** — Da «selvaggi» e «civilizzati» a «vivere con le persone che studi»
 - ✅ **Il mito della caverna** — Prigionieri che scambiano le ombre per la realtà
 
@@ -20,11 +20,11 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 
 - ✅ **L'evoluzione umana** — Prima siamo diventati bipedi, poi il cervello è cresciuto, poi abbiamo popolato il mondo
 - ✅ **Il cervello sociale** — Abbiamo un cervello grande per tenere a mente chi è amico di chi?
-- ⏳ ondata 8 · **Le origini del linguaggio** — Quando e perché abbiamo cominciato a parlare: gesti, pettegolezzi, cooperazione.
+- ⏳ ondata 9 · **Le origini del linguaggio** — Quando e perché abbiamo cominciato a parlare: gesti, pettegolezzi, cooperazione.
 - ✅ **Una specie che coopera** — Già a un anno e mezzo i bambini aiutano gli sconosciuti, senza premi
 - ✅ **Cacciatori e raccoglitori** — Per oltre il 95% della nostra storia siamo vissuti senza agricoltura
 - ✅ **La rivoluzione neolitica** — Coltivare la terra ha cambiato tutto: villaggi, proprietà, disuguaglianza
-- ⏳ ondata 8 · **Geni e cultura evolvono insieme** — L'esempio del latte: una pratica culturale che ha cambiato il nostro DNA.
+- ⏳ ondata 9 · **Geni e cultura evolvono insieme** — L'esempio del latte: una pratica culturale che ha cambiato il nostro DNA.
 - ✅ **Geni e ambiente** — Geni o ambiente? La domanda giusta è: come si intrecciano?
 
 ## 3. Cervello, sensi e percezione
@@ -33,10 +33,10 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Neuroni e cervello** — 86 miliardi di cellule che si parlano con piccole scariche e sostanze chimiche
 - ✅ **Sensazione e percezione** — Gli occhi registrano, ma è il cervello a decidere che cosa vediamo
 - ✅ **La Gestalt** — Il tutto è diverso dalla somma delle parti
-- ⏳ ondata 7 · **L'attenzione** — Un filtro con capacità limitata: il cocktail party, il gorilla invisibile.
-- ⏳ ondata 7 · **I neuroni che si attivano insieme** — Hebb e la plasticità: come l'esperienza cambia le connessioni del cervello.
-- ⏳ ondata 8 · **Sonno e sogni** — Le fasi del sonno, a che cosa serve dormire, come le culture interpretano i sogni.
-- ⏳ ondata 7 · **Che effetto fa essere un pipistrello?** — Coscienza e qualia: perché l'esperienza vissuta è così difficile da spiegare.
+- ✅ **L'attenzione** — Puoi non vedere un gorilla che ti passa davanti
+- ✅ **I neuroni che si attivano insieme** — L'esperienza cambia fisicamente il cervello
+- ⏳ ondata 9 · **Sonno e sogni** — Le fasi del sonno, a che cosa serve dormire, come le culture interpretano i sogni.
+- ✅ **Che effetto fa essere un pipistrello?** — Possiamo sapere tutto di un cervello e non sapere che effetto fa averlo
 - ✅ **Il problema mente-corpo** — Come fa un pensiero a muovere un braccio?
 - ✅ **Cartesio: penso, dunque sono** — Dubitare di tutto per trovare una sola certezza
 
@@ -78,7 +78,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Wittgenstein e il linguaggio privato** — Può esistere una lingua che capisce solo chi la parla?
 - ✅ **La lingua cambia il pensiero?** — Parlare una lingua diversa fa vedere il mondo in modo diverso?
 - ✅ **Significante e significato** — Perché «albero» si dice così? Per nessuna ragione, ed è proprio questo il punto
-- ⏳ ondata 8 · **Oralità e scrittura** — Come cambiano memoria, pensiero e società quando si comincia a scrivere.
+- ⏳ ondata 9 · **Oralità e scrittura** — Come cambiano memoria, pensiero e società quando si comincia a scrivere.
 
 ## 7. Come cresciamo
 *Come cambiano il pensiero e i legami dall'infanzia all'età adulta, e quanto dipende dalla cultura?*
@@ -87,8 +87,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La zona di sviluppo prossimale** — Ciò che oggi sai fare con un aiuto, domani lo farai da solo
 - ✅ **L'attaccamento** — Il legame che fa sentire al sicuro, e da cui si parte per esplorare
 - ✅ **La teoria della mente** — Capire che gli altri possono credere cose diverse da ciò che sappiamo noi
-- ⏳ ondata 7 · **Crescere in culture diverse** — Chi si occupa dei bambini, come dormono, che cosa si aspetta da loro: risposte molto diverse nel mondo.
-- ⏳ ondata 8 · **Le fasi della vita** — Erikson: otto crisi psicosociali dalla fiducia di base all'integrità.
+- ✅ **Crescere in culture diverse** — Quello che sembra «normale» con i bambini è solo uno dei modi possibili
+- ⏳ ondata 9 · **Le fasi della vita** — Erikson: otto crisi psicosociali dalla fiducia di base all'integrità.
 
 ## 8. Emozioni e motivazione
 *Che cosa sono le emozioni, che cosa ci spinge ad agire, e quanto è universale?*
@@ -96,8 +96,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Che cos'è un'emozione** — Scappi perché hai paura, o hai paura perché scappi?
 - ✅ **Le emozioni sono universali?** — Un sorriso significa la stessa cosa in tutto il mondo?
 - ✅ **Motivazione intrinseca ed estrinseca** — Quando un premio può far passare la voglia di fare una cosa
-- ⏳ ondata 7 · **La piramide dei bisogni** — Maslow: un modello famosissimo, da conoscere insieme ai suoi limiti.
-- ⏳ ondata 7 · **Lo stress** — La reazione di attacco o fuga, lo stress cronico e le strategie per affrontarlo.
+- ✅ **La piramide dei bisogni** — Un modello famosissimo, che Maslow non disegnò mai come piramide
+- ✅ **Lo stress** — Una reazione utile per un leone, meno per una scadenza che dura mesi
 
 ## 9. Noi e gli altri
 *Quanto il comportamento dipende dalla situazione, dal gruppo e da chi consideriamo «dei nostri»?*
@@ -107,9 +107,9 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La dissonanza cognitiva** — Quando fai qualcosa contro ciò che pensi, spesso cambi ciò che pensi
 - ✅ **L'identità sociale** — Basta dividere le persone in due gruppi a caso perché favoriscano il proprio
 - ✅ **L'effetto spettatore** — Più persone guardano, meno ciascuno si sente responsabile
-- ⏳ ondata 7 · **L'errore fondamentale di attribuzione** — Spieghiamo gli altri con il carattere e noi stessi con la situazione.
+- ✅ **L'errore fondamentale di attribuzione** — «È maleducato» o «ha avuto una giornata pessima»?
 - ✅ **Stereotipi e pregiudizio** — Da dove vengono i pregiudizi, e che cosa li riduce davvero
-- ⏳ ondata 8 · **L'esperimento della prigione di Stanford** — Un esperimento famosissimo e molto criticato: che cosa dimostra davvero.
+- ⏳ ondata 9 · **L'esperimento della prigione di Stanford** — Un esperimento famosissimo e molto criticato: che cosa dimostra davvero.
 
 ## 10. Che cos'è una cultura
 *Che cosa impariamo vivendo in una società, e quanto cambia il modo stesso di pensare?*
@@ -120,7 +120,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Le tecniche del corpo** — Anche camminare, nuotare e dormire si imparano
 - ✅ **L'habitus** — Il gusto sembra personale, ma porta la firma della propria storia sociale
 - ✅ **La descrizione densa** — Che differenza c'è tra un tic e un occhiolino?
-- ⏳ ondata 8 · **Lo strutturalismo e il mito** — Lévi-Strauss: le opposizioni nascoste dietro miti e usanze.
+- ⏳ ondata 9 · **Lo strutturalismo e il mito** — Lévi-Strauss: le opposizioni nascoste dietro miti e usanze.
 
 ## 11. Scambio, parentela e potere
 *Che cosa tiene insieme una società: famiglia, scambi, regole, autorità?*
@@ -128,9 +128,9 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Il dono** — Nessun regalo è davvero gratis: dare, ricevere, ricambiare
 - ✅ **Parentela e tabù dell'incesto** — La famiglia non è solo biologia: è un sistema di regole che cambia da società a società
 - ✅ **Genere e cultura** — Che cosa vuol dire comportarsi «da uomo» o «da donna» cambia da cultura a cultura
-- ⏳ ondata 7 · **Reciprocità, redistribuzione, mercato** — Polanyi: tre modi di far circolare i beni, e perché il mercato non è l'unico.
-- ⏳ ondata 8 · **Bande, tribù, chefferie e stati** — Come cambia il potere con la grandezza e la ricchezza delle società.
-- ⏳ ondata 7 · **Il contratto sociale** — Hobbes, Locke, Rousseau: perché accettiamo leggi e governi.
+- ⏳ ondata 8 · **Reciprocità, redistribuzione, mercato** — Polanyi: tre modi di far circolare i beni, e perché il mercato non è l'unico.
+- ⏳ ondata 9 · **Bande, tribù, chefferie e stati** — Come cambia il potere con la grandezza e la ricchezza delle società.
+- ✅ **Il contratto sociale** — Perché accettiamo leggi e governi?
 
 ## 12. Rito, sacro e magia
 *Perché tutte le società hanno riti, cose sacre e spiegazioni del destino?*
@@ -139,8 +139,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Sacro e profano** — Quando un gruppo venera qualcosa, sta in fondo venerando se stesso
 - ✅ **Magia, scienza e religione** — Perché i pescatori delle Trobriand usavano la magia in alto mare, ma non nella laguna?
 - ✅ **Puro e impuro** — Lo sporco è materia fuori posto
-- ⏳ ondata 8 · **Lo sciamanesimo** — Viaggi dell'anima, trance e cura: una figura diffusa in molte culture.
-- ⏳ ondata 8 · **Morte e lutto** — Come le società trasformano la perdita in un passaggio condiviso.
+- ⏳ ondata 9 · **Lo sciamanesimo** — Viaggi dell'anima, trance e cura: una figura diffusa in molte culture.
+- ⏳ ondata 9 · **Morte e lutto** — Come le società trasformano la perdita in un passaggio condiviso.
 
 ## 13. Il bene e il giusto
 *Come si decide che cosa è giusto fare, e da dove vengono le nostre intuizioni morali?*
@@ -148,36 +148,36 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **L'etica delle virtù** — Non che cosa devo fare, ma che persona voglio diventare
 - ✅ **L'utilitarismo** — È giusto ciò che produce più felicità per più persone
 - ✅ **L'imperativo categorico** — Agisci solo come vorresti che agissero tutti
-- ⏳ ondata 7 · **Il dilemma del carrello** — Deviare un tram per salvare cinque persone: intuizioni diverse nel mondo.
+- ✅ **Il dilemma del carrello** — Devieresti un tram per salvare cinque persone, sacrificandone una?
 - ✅ **Le basi della morale** — Prima sentiamo che qualcosa è sbagliato, poi cerchiamo le ragioni
-- ⏳ ondata 8 · **Il velo d'ignoranza** — Rawls: scegliere le regole della società senza sapere chi saremo.
+- ⏳ ondata 9 · **Il velo d'ignoranza** — Rawls: scegliere le regole della società senza sapere chi saremo.
 
 ## 14. Il sé, la libertà e la cura
 *Chi siamo, quanto siamo liberi, e come si cura il disagio psichico?*
 
 - ✅ **Freud e l'inconscio** — Gran parte della mente lavora dove non la vediamo
 - ✅ **Lo stoicismo** — Distinguere ciò che dipende da noi da ciò che non dipende da noi
-- ⏳ ondata 7 · **La terapia cognitivo-comportamentale** — Pensieri, emozioni e comportamenti che si influenzano: come funziona.
-- ⏳ ondata 8 · **La psicologia umanistica** — Rogers e l'ascolto senza giudizio: la persona al centro.
+- ⏳ ondata 8 · **La terapia cognitivo-comportamentale** — Pensieri, emozioni e comportamenti che si influenzano: come funziona.
+- ⏳ ondata 9 · **La psicologia umanistica** — Rogers e l'ascolto senza giudizio: la persona al centro.
 - ✅ **Salute mentale e culture** — Il disagio psichico è uguale ovunque? E chi decide che cosa è un disturbo?
-- ⏳ ondata 7 · **I cinque grandi tratti** — Il modello più usato per descrivere la personalità.
-- ⏳ ondata 7 · **Libero arbitrio e determinismo** — Se ogni azione ha una causa, siamo ancora liberi? Anche Skinner ha detto la sua.
-- ⏳ ondata 8 · **L'esistenzialismo** — Sartre: l'esistenza precede l'essenza, siamo «condannati a essere liberi».
+- ⏳ ondata 8 · **I cinque grandi tratti** — Il modello più usato per descrivere la personalità.
+- ⏳ ondata 8 · **Libero arbitrio e determinismo** — Se ogni azione ha una causa, siamo ancora liberi? Anche Skinner ha detto la sua.
+- ⏳ ondata 9 · **L'esistenzialismo** — Sartre: l'esistenza precede l'essenza, siamo «condannati a essere liberi».
 
 ## 15. Il mondo connesso
 *Che cosa succede alle culture e alle menti in un mondo globale e digitale?*
 
 - ✅ **Antropologia e colonialismo** — Chi studia chi, e per conto di chi?
-- ⏳ ondata 8 · **Globalizzazione e culture** — Appadurai: flussi di persone, media e idee che mescolano le culture.
-- ⏳ ondata 8 · **Antropologia del digitale** — Comunità online, identità e riti nell'era dei social.
-- ⏳ ondata 8 · **Le reti neurali artificiali** — Dal percettrone ai modelli linguistici: neuroni finti che imparano.
+- ⏳ ondata 9 · **Globalizzazione e culture** — Appadurai: flussi di persone, media e idee che mescolano le culture.
+- ⏳ ondata 9 · **Antropologia del digitale** — Comunità online, identità e riti nell'era dei social.
+- ⏳ ondata 9 · **Le reti neurali artificiali** — Dal percettrone ai modelli linguistici: neuroni finti che imparano.
 
 ## 16. Come sappiamo che è vero
 *Che cosa rende una conoscenza affidabile, e quando la scienza cambia idea?*
 
 - ✅ **Hume e il problema dell'induzione** — Perché sei sicuro che domani il sole sorgerà?
-- ⏳ ondata 7 · **La falsificabilità** — Popper: una teoria è scientifica se può essere smentita dai fatti.
-- ⏳ ondata 7 · **Le rivoluzioni scientifiche** — Kuhn: i paradigmi e i momenti in cui una disciplina cambia modo di vedere.
+- ⏳ ondata 8 · **La falsificabilità** — Popper: una teoria è scientifica se può essere smentita dai fatti.
+- ⏳ ondata 8 · **Le rivoluzioni scientifiche** — Kuhn: i paradigmi e i momenti in cui una disciplina cambia modo di vedere.
 - ✅ **La crisi di replicazione** — Che cosa succede quando si rifanno gli esperimenti famosi?
-- ⏳ ondata 8 · **La logica di Aristotele** — Il sillogismo: la prima teoria di come si ragiona correttamente.
-- ⏳ ondata 8 · **La rivoluzione copernicana di Kant** — La mente non riceve soltanto: dà forma all'esperienza.
+- ⏳ ondata 9 · **La logica di Aristotele** — Il sillogismo: la prima teoria di come si ragiona correttamente.
+- ⏳ ondata 9 · **La rivoluzione copernicana di Kant** — La mente non riceve soltanto: dà forma all'esperienza.

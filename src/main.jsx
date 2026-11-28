@@ -16,6 +16,7 @@ import { MapScreen } from './screens/MapScreen'
 import { Quiz } from './screens/Quiz'
 import { Saved } from './screens/Saved'
 import { Percorso } from './screens/Percorso'
+import { Cerca } from './screens/Cerca'
 import { TermSheet } from './components/rich'
 
 function App () {
@@ -29,6 +30,7 @@ function App () {
   else if (name === 'quiz') screen = <Quiz />
   else if (name === 'salvati') screen = <Saved />
   else if (name === 'percorso') screen = <Percorso mod={params[0]} />
+  else if (name === 'cerca' || name === 'glossario') screen = <Cerca mode={name} q={params[0]} />
   else screen = <Feed />
   return <div class="shell">{screen}<Nav current={tab} /><TermSheet /></div>
 }

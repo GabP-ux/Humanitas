@@ -3,13 +3,14 @@
 // - altrimenti (voce del lessico o argomento del percorso ancora da scrivere): apre un foglio con la definizione
 import { signal } from '@preact/signals'
 import { useEffect, useRef } from 'preact/hooks'
-import { byId, glossary, planned, modules, plain } from '../data'
+import { byId, glossary, planned, modules, plain, principleById } from '../data'
 import { state } from '../store'
 
 const RE = /\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g
 export const termOpen = signal(null)
 
 export const termInfo = (id) => {
+  if (id && id.startsWith('filo:')) { const p = principleById.value[id.slice(5)]; return p ? { kind: 'principle', name: p.name, text: p.text, id } : null }
   const c = byId.value[id]
   if (c) return { kind: 'card', name: c.name, text: plain(c.short), id }
   const g = glossary.value[id]
@@ -49,7 +50,7 @@ export function TermSheet () {
   return (
     <dialog ref={ref} class="sheet-dlg" aria-label="Approfondimento" onClose={() => { termOpen.value = null }} onClick={(e) => { if (e.target === ref.current) termOpen.value = null }}>
       {info && <div class="dlg">
-        <div class="mono muted" style="font-size:13px">{info.kind === 'gloss' ? 'lessico' : info.kind === 'planned' ? 'argomento in arrivo' : 'scheda'}</div>
+        <div class="mono muted" style="font-size:13px">{info.kind === 'gloss' ? 'lessico' : info.kind === 'planned' ? 'argomento in arrivo' : info.kind === 'principle' ? 'filo conduttore' : 'scheda'}</div>
         <div style="font-family:var(--display);font-size:26px;line-height:1.1">{info.name}</div>
         <p style="margin:0;font-size:16px;line-height:1.55;color:var(--text-2)">{info.text}</p>
         {info.kind === 'planned' && <p class="muted" style="margin:0;font-size:14px">Ancora da scrivere: è nel percorso, modulo «{info.module?.title}». La scheda arriverà con l'ondata {info.wave}.</p>}

@@ -73,6 +73,7 @@ export function Feed () {
         <div style="display:flex;align-items:center;justify-content:space-between">
           <span style="display:flex;align-items:center;gap:8px;font-family:var(--display);font-size:28px;font-weight:400"><Icon.logo />Humanitas</span>
           <span style="display:flex;align-items:center;gap:4px"><span class="mono muted" style="font-size:14px">oggi · {seenToday}/{today.length}</span>
+            <a class="icon-btn" href="#/cerca" aria-label="Cerca e glossario"><Icon.search /></a>
             <button class="icon-btn" aria-label="Impostazioni e progressi" onClick={() => setPrefs(true)}><Icon.type /></button></span>
         </div>
         <div class="progress" style={{ gridTemplateColumns: `repeat(${today.length},1fr)` }} aria-hidden="true">

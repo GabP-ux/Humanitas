@@ -2,7 +2,7 @@
 import { byId, modules, principleById } from '../data'
 import { state, lessonState } from '../store'
 import { route } from '../router'
-import { Back } from '../components/ui'
+import { Back, Icon } from '../components/ui'
 import { termOpen } from '../components/rich'
 import { start } from './Quiz'
 
@@ -105,7 +105,7 @@ function Module ({ id }) {
 export function Percorso ({ mod }) {
   return (
     <div class="screen">
-      <header class="topbar">{mod ? <Back to="percorso" label="Percorso" /> : <h1>Percorso</h1>}</header>
+      <header class="topbar">{mod ? <Back to="percorso" label="Percorso" /> : <h1>Percorso</h1>}<span style="display:flex;gap:2px"><a class="icon-btn" href="#/glossario" aria-label="Glossario" style="font-family:var(--display);font-size:17px;text-decoration:none;width:auto;padding:0 8px">A–Z</a><a class="icon-btn" href="#/cerca" aria-label="Cerca"><Icon.search /></a></span></header>
       {mod ? <Module id={mod} /> : <Home />}
     </div>
   )

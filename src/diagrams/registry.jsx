@@ -7,6 +7,7 @@ import * as O2 from './ondata2'
 import * as O3 from './ondata3'
 import * as O4 from './ondata4'
 import * as O5 from './ondata5'
+import * as O6 from './ondata6'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -84,6 +85,16 @@ export const VIS = {
   'puro-impuro': vis(O5.PuroImpuro),
   'salute-mentale': vis(O5.SaluteMentale),
   'crisi-replicazione': vis(O5.CrisiReplicazione),
+  'nascita-antropologia': vis(O6.NascitaAntropologia),
+  'tecniche-corpo': vis(O6.TecnicheCorpo),
+  'habitus': vis(O6.Habitus),
+  'descrizione-densa': vis(O6.DescrizioneDensa),
+  'colonialismo': vis(O6.Colonialismo),
+  'gestalt': vis(O6.Gestalt),
+  'sistema-1-2': vis(O6.Sistema12),
+  'effetto-spettatore': vis(O6.EffettoSpettatore),
+  'fondamenti-morali': vis(O6.FondamentiMorali),
+  'saussure': vis(O6.Saussure),
 }
 
 export function Visual ({ k, mode }) {

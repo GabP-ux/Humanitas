@@ -270,3 +270,24 @@ card(id="kant-imperativo", name="L'imperativo categorico", aka="Immanuel Kant, 1
             "expl": "Universalizzata, la regola distrugge la fiducia nelle promesse e quindi rende impossibile se stessa."},
            {"q": "Che differenza c'è tra imperativo ipotetico e categorico?", "options": ["L'ipotetico dipende da uno scopo, il categorico vale senza condizioni", "Il categorico è più gentile", "L'ipotetico vale per tutti", "Non c'è differenza"], "correct": 0,
             "expl": "«Se vuoi X, fai Y» è ipotetico; il comando morale vale per chiunque, qualunque cosa desideri."}])
+
+# ---------------- Ondata 6 ----------------
+card(id="saussure", name="Significante e significato", aka="Ferdinand de Saussure, «Corso di linguistica generale», 1916", area="filosofia", sub="filosofia-linguaggio",
+     principles=["linguaggio", "simboli"], related=["sapir-whorf", "chomsky", "linguaggio-privato", "parentela"],
+     hook="Perché «albero» si dice così? Per nessuna ragione, ed è proprio questo il punto",
+     short="Il linguista svizzero Ferdinand de Saussure insegnò a Ginevra tra il 1907 e il 1911. Dopo la sua morte, due allievi ricostruirono le sue lezioni dagli appunti degli studenti e le pubblicarono nel 1916. Il libro propone di studiare la lingua come un sistema di segni, in cui ogni elemento vale per le differenze dagli altri. Da qui nacque lo strutturalismo, che influenzò antropologia, psicologia e filosofia.",
+     steps=["Il segno: unisce un significante (l'immagine sonora «albero») e un significato (il concetto di albero). Sono come le due facce di un foglio.",
+            "Arbitrarietà: non c'è nessun legame naturale tra suono e concetto: lo stesso albero è «tree», «Baum», «arbre».",
+            "Lingua e parola: la lingua (langue) è il sistema condiviso da una comunità; la parola (parole) è l'uso che ognuno ne fa in un momento.",
+            "Valore per differenza: «rosso» significa qualcosa perché si distingue da «arancione» e «rosa». Il significato di un segno dipende dal sistema intero."],
+     formula="segno = significante + significato · il valore nasce dalle differenze",
+     variants=[{"name": "Il ponte con l'antropologia", "text": "Claude Lévi-Strauss applicò il metodo alla parentela e ai miti: anche lì contano le relazioni e le opposizioni tra elementi."},
+               {"name": "Sincronia e diacronia", "text": "Saussure distinse lo studio di una lingua in un momento dato (sincronia) da quello della sua storia (diacronia), che prima dominava la linguistica."},
+               {"name": "Un libro non scritto da lui", "text": "Il «Corso» fu curato da Charles Bally e Albert Sechehaye; manoscritti ritrovati più tardi mostrano un pensiero in parte diverso."}],
+     uses=["Linguistica", "Semiotica e comunicazione", "Branding e design dei segni"],
+     diagram="saussure",
+     source={"title": "Wikipedia – Ferdinand de Saussure", "url": "https://it.wikipedia.org/wiki/Ferdinand_de_Saussure"},
+     quiz=[{"q": "Che cosa significa che il segno è «arbitrario»?", "options": ["Che non c'è un legame naturale tra suono e concetto", "Che ognuno usa le parole come vuole", "Che le parole cambiano ogni giorno", "Che i segni non hanno significato"], "correct": 0,
+            "expl": "Lo stesso concetto ha suoni diversi in lingue diverse: il legame è una convenzione."},
+           {"q": "Come si formò il «Corso di linguistica generale»?", "options": ["Dagli appunti degli studenti, dopo la morte di Saussure", "Lo scrisse Saussure da giovane", "È una raccolta di lettere", "È un dizionario"], "correct": 0,
+            "expl": "Lo curarono gli allievi Bally e Sechehaye nel 1916."}])

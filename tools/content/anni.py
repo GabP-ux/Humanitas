@@ -20,4 +20,7 @@ YEARS = {
     "cacciatori-raccoglitori": -40000, "rivoluzione-neolitica": -10000, "cooperazione": 2009, "geni-ambiente": 1874,
     "identita-sociale": 1971, "pregiudizio": 1954, "emozioni-base": 1971, "puro-impuro": 1966,
     "salute-mentale-culture": 1980, "crisi-replicazione": 2015,
+    # ondata 6
+    "nascita-antropologia": 1877, "tecniche-corpo": 1934, "habitus": 1979, "descrizione-densa": 1973, "colonialismo": 1973,
+    "gestalt": 1912, "sistema-1-2": 2011, "effetto-spettatore": 1968, "fondamenti-morali": 2004, "saussure": 1916,
 }

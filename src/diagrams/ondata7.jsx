@@ -121,8 +121,7 @@ export function Hebb ({ mode }) {
   const phases = [
     { k: 'Debole', note: 'Due neuroni collegati da una sinapsi: all\'inizio il segnale dall\'uno all\'altro passa a fatica.' },
     { k: 'Insieme', note: 'Si attivano spesso insieme (vedi un viso e senti un nome): la sinapsi si rafforza.' },
-    { k: 'Associazione', note: 'Ora basta che si attivi il primo perché risponda anche il secondo: il viso richiama il nome.' },
-    { k: 'Le prove', note: 'Bliss e Lømo (1973): dopo stimolazioni ripetute la stessa sinapsi risponde più forte per ore o giorni. È il potenziamento a lungo termine.' }
+    { k: 'Associazione', note: 'Ora basta che si attivi il primo perché risponda anche il secondo: il viso richiama il nome.' }
   ]
   const Neuron = ({ x, y, on, c }) => <g>
     <circle cx={x} cy={y} r={22} fill={on ? c : K.paper} opacity={on ? 0.85 : 1} stroke={c} stroke-width="1.6" class={on ? 'k-pulse' : ''} />
@@ -131,8 +130,8 @@ export function Hebb ({ mode }) {
   return <Stages mode={mode} phases={phases} h={186} ms={2800} label="La regola di Hebb"
     caption="Schema semplificato: in realtà ogni neurone ha migliaia di sinapsi."
     draw={(i) => {
-      const w = [1, 4, 4, 4][i]
-      if (i < 3) {
+      const w = [1, 4, 4][i]
+      {
         return <g>
           <Neuron x={90} y={90} on={i === 1 || i === 2} c={K.S} />
           <path d={`M112 90 H218`} stroke={K.ink} stroke-width={w} class="k-ease" />
@@ -143,13 +142,6 @@ export function Hebb ({ mode }) {
           <Lbl x={168} y={168} s={10.5} it>{['connessione debole', 'insieme, tante volte → si rafforza', 'A richiama B'][i]}</Lbl>
         </g>
       }
-      return <g>
-        <path d="M40 150 H296" stroke={K.ink} />
-        <Bar x={90} base={150} h={44} w={50} c={K.muted} label="prima" />
-        <Bar x={196} base={150} h={96} w={50} c={K.plus} label="dopo" />
-        <Lbl x={168} y={36} s={11} b c={K.ink}>risposta della sinapsi</Lbl>
-        <Lbl x={168} y={182} s={10} it>altezze indicative</Lbl>
-      </g>
     }} />
 }
 
@@ -269,21 +261,18 @@ export function InfanziaCulture ({ mode }) {
 export function Maslow ({ mode }) {
   const levels = [['fisiologici', K.minus], ['sicurezza', K.S], ['appartenenza', K.plus], ['stima', K.priv], ['autorealizzazione', K.gold]]
   const phases = [
-    { k: 'Base', note: 'Prima vengono i bisogni del corpo (cibo, acqua, sonno) e la sicurezza.' },
-    { k: 'Gli altri', note: 'Poi l\'appartenenza (affetti, amicizie, gruppo) e la stima (riconoscimento, rispetto di sé).' },
-    { k: 'In cima', note: 'L\'autorealizzazione: sviluppare i propri talenti. Per Maslow emerge quando i bisogni precedenti sono abbastanza soddisfatti.' },
+    { k: 'La gerarchia', note: 'Maslow (1943): prima i bisogni del corpo e la sicurezza, poi appartenenza e stima, infine l\'autorealizzazione. Ogni livello emerge quando i precedenti sono abbastanza soddisfatti, non per forza del tutto.' },
     { k: 'I dati', note: 'Tay e Diener (2011), 123 paesi: tutti questi bisogni contano per il benessere, ma non si soddisfano per forza uno dopo l\'altro.' }
   ]
-  const lit = [2, 4, 5, 5]
-  return <Stages mode={mode} phases={phases} h={186} ms={3000} label="La gerarchia dei bisogni di Maslow"
+  return <Stages mode={mode} phases={phases} h={186} ms={3600} label="La gerarchia dei bisogni di Maslow"
     caption="Maslow descrisse una gerarchia flessibile; la piramide è un disegno nato dopo."
     draw={(i) => {
-      if (i < 3) {
+      if (i === 0) {
         return <g>{levels.map(([l, c], j) => {
-          const y = 150 - j * 28, half = 150 - j * 26
-          return <g key={l} opacity={j < lit[i] ? 1 : 0.2} class="k-ease">
-            <path d={`M${168 - half} ${y} L${168 + half} ${y} L${168 + half - 26} ${y - 26} L${168 - half + 26} ${y - 26} Z`} fill={c} opacity=".35" stroke={c} stroke-width="1.2" />
-            <Lbl x={168} y={y - 9} s={j === 4 ? 9.5 : 11} b c={K.ink}>{l}</Lbl>
+          const y = 166 - j * 30, half = 140 - j * 24
+          return <g key={l} class="k-fade-in" style={{ animationDelay: j * 0.35 + 's' }}>
+            <path d={`M${168 - half} ${y} L${168 + half} ${y} L${168 + half - 24} ${y - 28} L${168 - half + 24} ${y - 28} Z`} fill={c} opacity=".35" stroke={c} stroke-width="1.2" />
+            <Lbl x={168} y={y - 10} s={j === 4 ? 9.5 : 11} b c={K.ink}>{l}</Lbl>
           </g>
         })}</g>
       }
@@ -389,10 +378,9 @@ export function ErroreAttribuzione ({ mode }) {
 // ---------- Contratto sociale ----------
 export function ContrattoSociale ({ mode }) {
   const phases = [
-    { k: 'Hobbes', note: 'Stato di natura come guerra di tutti contro tutti. Per avere pace, ognuno cede il potere a un sovrano forte, il Leviatano (1651).' },
+    { k: 'Hobbes', note: 'Un esperimento mentale, non un patto firmato davvero. Stato di natura come guerra di tutti contro tutti. Per avere pace, ognuno cede il potere a un sovrano forte, il Leviatano (1651).' },
     { k: 'Locke', note: 'Diritti naturali a vita, libertà e proprietà. Il governo esiste per proteggerli; se li viola, il popolo può ribellarsi (1689).' },
-    { k: 'Rousseau', note: 'Il patto è legittimo se ognuno, obbedendo alla volontà generale, obbedisce in fondo a se stesso (1762).' },
-    { k: 'Il metodo', note: 'Non un contratto firmato davvero, ma un esperimento mentale per chiedersi quando un potere è giustificato.' }
+    { k: 'Rousseau', note: 'Il patto è legittimo se ognuno, obbedendo alla volontà generale, obbedisce in fondo a se stesso (1762).' }
   ]
   const ring = Array.from({ length: 6 }, (_, j) => j * Math.PI / 3)
   return <Stages mode={mode} phases={phases} h={186} ms={3200} label="Il contratto sociale"
@@ -431,14 +419,6 @@ export function ContrattoSociale ({ mode }) {
           })}
         </g>
       }
-      return <g>
-        <Box x={8} y={70} w={96} h={44} label="stato" sub="di natura" c={K.muted} s={11} />
-        <Arrow x1={106} y1={92} x2={124} y2={92} anim />
-        <Box x={126} y={70} w={84} h={44} label="patto" sub="immaginato" c={K.priv} s={11} />
-        <Arrow x1={212} y1={92} x2={230} y2={92} anim />
-        <Box x={232} y={70} w={96} h={44} label="potere" sub="legittimo?" c={K.plus} s={11} />
-        <Lbl x={168} y={150} s={10.5} it>un esperimento mentale</Lbl>
-      </g>
     }} />
 }
 

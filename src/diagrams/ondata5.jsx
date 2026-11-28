@@ -219,8 +219,7 @@ export function GeniAmbiente ({ mode }) {
   const phases = [
     { k: 'Gemelli', note: 'I gemelli identici condividono quasi tutti i geni, quelli fraterni circa la metà. Se gli identici si somigliano di più in una caratteristica, i geni vi contribuiscono.' },
     { k: 'Altezza', note: 'L\'altezza è molto ereditabile, eppure in molti paesi la statura media è cresciuta di parecchi centimetri in un secolo, grazie a cibo e salute migliori.' },
-    { k: 'Dieta', note: 'Fenilchetonuria: una variante genetica impedisce di smaltire una sostanza dei cibi, che danneggia il cervello. Con una dieta adatta dalla nascita il danno si evita.' },
-    { k: 'Intreccio', note: 'Geni e ambiente non si sommano come due ingredienti separati: si influenzano a vicenda per tutta la vita.' }
+    { k: 'Dieta', note: 'Fenilchetonuria: una variante genetica impedisce di smaltire una sostanza dei cibi, che danneggia il cervello. Con una dieta adatta dalla nascita il danno si evita.' }
   ]
   return <Stages mode={mode} phases={phases} h={186} ms={3000} label="Geni e ambiente"
     caption="Schema qualitativo: le altezze delle barre non sono misure reali."
@@ -258,14 +257,6 @@ export function GeniAmbiente ({ mode }) {
           <Lbl x={168} y={180} s={10.5} it>stesso gene, ambiente diverso</Lbl>
         </g>
       }
-      const pts = (ph) => Array.from({ length: 29 }, (_, j) => `${30 + j * 10},${96 + 30 * Math.sin(j * 0.55 + ph)}`).join(' ')
-      return <g>
-        <polyline points={pts(0)} fill="none" stroke={K.priv} stroke-width="3" />
-        <polyline points={pts(Math.PI)} fill="none" stroke={K.plus} stroke-width="3" />
-        <Lbl x={30} y={52} s={11} a="start" c={K.priv} b>geni</Lbl>
-        <Lbl x={306} y={52} s={11} a="end" c={K.plus} b>ambiente</Lbl>
-        <Lbl x={168} y={160} s={10.5}>si intrecciano per tutta la vita</Lbl>
-      </g>
     }} />
 }
 
@@ -274,8 +265,7 @@ export function IdentitaSociale ({ mode }) {
   const phases = [
     { k: 'Dividere', note: 'Tajfel (1970–71): ragazzi divisi in due gruppi, apparentemente secondo la preferenza per i quadri di Klee o di Kandinsky. Non si conoscono e non interagiscono.' },
     { k: 'Dare', note: 'Ognuno distribuisce piccole somme ad altri due ragazzi anonimi, sapendo solo a quale gruppo appartengono.' },
-    { k: 'Favorire', note: 'Molti preferiscono una scelta che dà meno al proprio gruppo, pur di dargli più che all\'altro: conta la differenza.' },
-    { k: 'La teoria', note: 'Tajfel e Turner (1979): ci classifichiamo in gruppi, ci identifichiamo con il nostro e lo confrontiamo con gli altri per sentirci di valore.' }
+    { k: 'Favorire', note: 'Molti preferiscono una scelta che dà meno al proprio gruppo, pur di dargli più che all\'altro: conta la differenza.' }
   ]
   const L = (x) => [0, 1, 2].map(j => <Fig1 key={j} x={x + j * 24} y={110} c={K.S} s={0.9} />)
   const R = (x) => [0, 1, 2].map(j => <Fig1 key={j} x={x + j * 24} y={110} c={K.minus} s={0.9} />)
@@ -312,14 +302,6 @@ export function IdentitaSociale ({ mode }) {
           <Lbl x={168} y={178} s={10.5} it>meno per sé, ma più dell'altro</Lbl>
         </g>
       }
-      return <g>
-        <Box x={8} y={72} w={96} h={44} label="categorizzo" sub="noi / loro" c={K.S} s={11} />
-        <Arrow x1={106} y1={94} x2={124} y2={94} />
-        <Box x={126} y={72} w={96} h={44} label="mi identifico" sub="«io sono dei nostri»" c={K.priv} s={11} />
-        <Arrow x1={224} y1={94} x2={240} y2={94} />
-        <Box x={242} y={72} w={88} h={44} label="confronto" sub="«noi meglio»" c={K.R} s={11} />
-        <Lbl x={168} y={150} s={10.5} it>Tajfel e Turner, 1979</Lbl>
-      </g>
     }} />
 }
 
@@ -328,8 +310,7 @@ export function Pregiudizio ({ mode }) {
   const phases = [
     { k: 'Tre livelli', note: 'Stereotipo: un\'idea su un gruppo. Pregiudizio: un atteggiamento, spesso ostile. Discriminazione: un comportamento che tratta peggio le persone di quel gruppo.' },
     { k: 'Scorciatoia', note: 'La mente raggruppa per semplificare. Il rischio è applicare l\'etichetta a ogni individuo, ignorando quanto le persone di uno stesso gruppo siano diverse.' },
-    { k: 'Contatto', note: 'Allport (1954): il contatto tra gruppi riduce il pregiudizio soprattutto con pari status, obiettivi comuni, collaborazione e sostegno delle istituzioni.' },
-    { k: 'Le prove', note: 'Pettigrew e Tropp (2006) hanno riunito oltre 500 studi: nella grande maggioranza il contatto si accompagna a meno pregiudizio.' }
+    { k: 'Contatto', note: 'Allport (1954): il contatto tra gruppi riduce il pregiudizio soprattutto con pari status, obiettivi comuni, collaborazione e sostegno delle istituzioni. Una sintesi di oltre 500 studi (Pettigrew e Tropp, 2006) conferma che il contatto si accompagna in genere a meno pregiudizio.' }
   ]
   return <Stages mode={mode} phases={phases} h={186} ms={3000} label="Stereotipi, pregiudizio e contatto"
     caption="Schema semplificato delle idee di Gordon Allport e delle ricerche successive."
@@ -365,12 +346,6 @@ export function Pregiudizio ({ mode }) {
           </g>)}
         </g>
       }
-      return <g>
-        <Lbl x={168} y={30} s={11} b c={K.ink}>oltre 500 studi riuniti (2006)</Lbl>
-        {Array.from({ length: 40 }, (_, j) => <circle key={j} cx={40 + (j % 10) * 28} cy={60 + Math.floor(j / 10) * 24} r={8}
-          fill={j % 10 === 9 && j < 20 ? K.muted : K.plus} opacity=".75" />)}
-        <Lbl x={168} y={170} s={10.5} it>la grande maggioranza: contatto → meno pregiudizio</Lbl>
-      </g>
     }} />
 }
 
@@ -544,8 +519,7 @@ export function SaluteMentale ({ mode }) {
 // ---------- Crisi di replicazione ----------
 export function CrisiReplicazione ({ mode }) {
   const phases = [
-    { k: 'Ripetere', note: 'Open Science Collaboration (2015): 100 studi di psicologia rifatti da 270 ricercatori. Negli originali il 97% aveva un risultato significativo; nelle repliche circa il 36%.' },
-    { k: 'Effetti', note: 'Anche quando l\'effetto ricompariva, era in media circa la metà di quello pubblicato.' },
+    { k: 'Ripetere', note: 'Open Science Collaboration (2015): 100 studi di psicologia rifatti da 270 ricercatori. Negli originali il 97% aveva un risultato significativo, nelle repliche circa il 36%; e gli effetti ritrovati erano in media circa la metà di quelli pubblicati.' },
     { k: 'Le cause', note: 'Campioni piccoli; analisi scelte dopo aver visto i dati, provando finché qualcosa «risulta» (p-hacking); riviste che pubblicano soprattutto risultati positivi.' },
     { k: 'I rimedi', note: 'Registrare prima ipotesi e analisi, campioni più grandi, dati e materiali condivisi, repliche in molti laboratori.' }
   ]
@@ -554,22 +528,18 @@ export function CrisiReplicazione ({ mode }) {
     draw={(i) => {
       if (i === 0) {
         return <g>
-          <path d="M40 150 H296" stroke={K.ink} />
-          <Bar x={86} base={150} h={97 * 1.1} w={50} c={K.S} val="97%" label="originali" />
-          <Bar x={200} base={150} h={36 * 1.1} w={50} c={K.R} val="~36%" label="repliche" />
-          <Lbl x={168} y={182} s={10} it>studi con risultato significativo</Lbl>
+          <path d="M14 140 H322" stroke={K.ink} />
+          <Lbl x={84} y={24} s={10.5} b c={K.ink}>risultati significativi</Lbl>
+          <Bar x={26} base={140} h={97 * 0.95} w={46} c={K.S} val="97%" label="originali" />
+          <Bar x={96} base={140} h={36 * 0.95} w={46} c={K.R} val="~36%" label="repliche" />
+          <path d="M168 20 V160" stroke={K.line} stroke-dasharray="3 4" />
+          <Lbl x={252} y={24} s={10.5} b c={K.ink}>dimensione dell'effetto</Lbl>
+          <Bar x={194} base={140} h={92} w={46} c={K.S} label="pubblicato" />
+          <Bar x={264} base={140} h={46} w={46} c={K.R} val="~metà" label="replica" />
+          <Lbl x={168} y={180} s={10} it>100 studi rifatti, 2015</Lbl>
         </g>
       }
       if (i === 1) {
-        return <g>
-          <path d="M40 150 H296" stroke={K.ink} />
-          <Bar x={86} base={150} h={100} w={50} c={K.S} label="pubblicato" />
-          <Bar x={200} base={150} h={50} w={50} c={K.R} label="replica" />
-          <Lbl x={225} y={92} s={10.5} it>circa la metà</Lbl>
-          <Lbl x={168} y={182} s={10} it>dimensione media dell'effetto</Lbl>
-        </g>
-      }
-      if (i === 2) {
         const ends = [40, 70, 100, 130, 160]
         return <g>
           <circle cx={30} cy={100} r={7} fill={K.ink} />

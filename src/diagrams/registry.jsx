@@ -9,6 +9,7 @@ import * as O4 from './ondata4'
 import * as O5 from './ondata5'
 import * as O6 from './ondata6'
 import * as O7 from './ondata7'
+import * as O8 from './ondata8'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -106,6 +107,12 @@ export const VIS = {
   'errore-attribuzione': vis(O7.ErroreAttribuzione),
   'contratto-sociale': vis(O7.ContrattoSociale),
   'dilemma-carrello': vis(O7.DilemmaCarrello),
+  'economie': vis(O8.Economie),
+  'tcc': vis(O8.Tcc),
+  'big-five': vis(O8.BigFive),
+  'libero-arbitrio': vis(O8.LiberoArbitrio),
+  'popper': vis(O8.Popper),
+  'kuhn': vis(O8.Kuhn),
 }
 
 export function Visual ({ k, mode }) {

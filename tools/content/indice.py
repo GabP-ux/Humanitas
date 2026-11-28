@@ -23,6 +23,7 @@ subs = {
     "etica": ("filosofia", "Etica"),
     "neuroscienze": ("psicologia", "Cervello e percezione"),
     "clinica": ("psicologia", "Salute mentale e cura"),
+    "personalita": ("psicologia", "Personalità"),
     "mente-cognitiva": ("psicologia", "Memoria, pensiero, intelligenza"),
     "emozioni": ("psicologia", "Emozioni"),
     "culturale": ("psicologia", "Psicologia culturale"),

@@ -10,7 +10,7 @@ Ogni scheda ha uno schema che mostra **come funziona** il concetto: la sequenza 
 
 ## 1. Prima di disegnare
 1. Rileggi la voce citata in `source` e scrivi in una riga la catena da mostrare (es. «suono + cibo, ripetuti → il suono da solo provoca salivazione»).
-2. Dividila in **fasi** (2–6). Ogni fase ha un'etichetta breve per il pulsante (`k`) e una spiegazione di una o due frasi (`note`), che compare sotto lo schema nella scheda.
+2. Dividila in **fasi**: tante quante servono a quel concetto, né una di più né una di meno (da 2 a 6; un'idea semplice può averne 2, un esperimento con più condizioni 5). Non aggiungere fasi di riepilogo che ripetono il testo, né «prove» con numeri inventati: se un dato conta, va nella fase che lo riguarda. Ogni fase ha un'etichetta breve per il pulsante (`k`) e una spiegazione di una o due frasi (`note`), che compare sotto lo schema nella scheda.
 3. Usa `Stages` per gli schemi a fasi; `useAuto` + `Slider`/`Seg` quando c'è una grandezza da far variare (es. il numero della prova in Thorndike).
 
 ## 2. Linguaggio visivo (uguale in tutta l'app)

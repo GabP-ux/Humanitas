@@ -196,7 +196,6 @@ export function DescrizioneDensa ({ mode }) {
   const phases = [
     { k: 'Sottile', note: 'Descrizione sottile: «contrae la palpebra destra». Vera per entrambi i ragazzi, ma non dice che cosa sta succedendo.' },
     { k: 'Densa', note: 'Descrizione densa: uno ha un tic, l\'altro fa l\'occhiolino a un amico. Per distinguerli serve conoscere il codice condiviso.' },
-    { k: 'La rete', note: 'Per Geertz la cultura è una rete di significati tessuta dalle persone stesse: l\'antropologo la legge e la interpreta, come un testo.' },
     { k: 'Bali', note: 'Il combattimento dei galli a Bali, per Geertz, è un racconto che i balinesi fanno a se stessi su status, onore e rivalità.' }
   ]
   const Eye = ({ x, y, wink }) => <g>
@@ -224,16 +223,6 @@ export function DescrizioneDensa ({ mode }) {
           <ArrowQ x1={262} y1={76} cx={284} cy={58} x2={298} y2={62} c={K.R} w={1.3} />
         </g>
       }
-      if (i === 2) {
-        const N = [[60, 50], [130, 40], [210, 56], [280, 44], [90, 110], [170, 104], [250, 116], [130, 160], [220, 160]]
-        const E = [[0, 1], [1, 2], [2, 3], [0, 4], [1, 5], [2, 5], [3, 6], [4, 5], [5, 6], [4, 7], [5, 7], [5, 8], [6, 8], [7, 8]]
-        return <g>
-          {E.map(([a, b], j) => <path key={j} d={`M${N[a][0]} ${N[a][1]} L${N[b][0]} ${N[b][1]}`} stroke={K.priv} stroke-width="1.2" opacity=".7" />)}
-          {N.map(([x, y], j) => <circle key={j} cx={x} cy={y} r={j === 5 ? 8 : 5} fill={j === 5 ? K.R : K.paper} stroke={K.priv} stroke-width="1.4" />)}
-          <Lbl x={192} y={98} s={10} a="start" c={K.R}>un gesto</Lbl>
-          <Lbl x={168} y={182} s={10} it>il significato dipende dai fili attorno</Lbl>
-        </g>
-      }
       return <g>
         <ellipse cx={168} cy={110} rx={120} ry={44} fill="none" stroke={K.ink} stroke-dasharray="4 4" />
         <g transform="translate(130 112)"><ellipse cx="0" cy="0" rx="16" ry="11" fill={K.minus} opacity=".8" /><circle cx="14" cy="-10" r="6" fill={K.minus} /><path d="M18 -10 l7 2 l-7 2" fill={K.R} /></g>
@@ -249,8 +238,7 @@ export function Colonialismo ({ mode }) {
   const phases = [
     { k: 'Accesso', note: 'Il lavoro sul campo avveniva spesso nelle colonie e talvolta su incarico dei governi coloniali, come gli studi di Evans-Pritchard sui Nuer del Sudan.' },
     { k: 'Governo', note: 'Con il «governo indiretto» l\'amministrazione britannica governava attraverso capi locali: conoscere parentela e istituzioni era utile al potere.' },
-    { k: 'Critica', note: 'Talal Asad (1973) e Edward Said (1978, «Orientalismo») mostrano come il sapere sugli «altri» fosse intrecciato con il dominio.' },
-    { k: 'Riflessività', note: 'Oggi chi fa ricerca dichiara la propria posizione, collabora con le persone studiate e ne condivide i risultati; cresce l\'antropologia fatta da studiosi di ogni paese.' }
+    { k: 'Riflessività', note: 'Dagli anni \'70 le critiche di Talal Asad (1973) e di Edward Said («Orientalismo», 1978) mostrano l\'intreccio tra sapere e dominio. Oggi chi fa ricerca dichiara la propria posizione, collabora con le persone studiate e ne condivide i risultati; cresce l\'antropologia fatta da studiosi di ogni paese.' }
   ]
   return <Stages mode={mode} phases={phases} h={186} ms={3000} label="Antropologia e colonialismo"
     caption="Schema semplificato di un rapporto storico complesso."
@@ -276,15 +264,6 @@ export function Colonialismo ({ mode }) {
           <Fig1 x={292} y={104} s={1} c={K.S} /><Lbl x={292} y={134} s={10}>antropologo</Lbl>
           <ArrowQ x1={282} y1={90} cx={262} cy={40} x2={236} y2={38} c={K.S} dash w={1.3} />
           <Lbl x={290} y={50} s={9.5} it c={K.S}>informa</Lbl>
-        </g>
-      }
-      if (i === 2) {
-        const Book = ({ x, y, t, d, c }) => <g><rect x={x} y={y} width={116} height={80} rx={3} fill={K.paper} stroke={c} stroke-width="1.6" />
-          <path d={`M${x + 8} ${y} V${y + 80}`} stroke={c} /><Lbl x={x + 62} y={y + 34} s={11} b c={c}>{t}</Lbl><Lbl x={x + 62} y={y + 56} s={10.5}>{d}</Lbl></g>
-        return <g>
-          <Book x={30} y={40} t="Asad" d="1973" c={K.S} />
-          <Book x={190} y={40} t="Said" d="1978" c={K.priv} />
-          <Lbl x={168} y={154} s={10.5} it>sapere e potere sono intrecciati</Lbl>
         </g>
       }
       return <g>
@@ -357,8 +336,7 @@ export function Sistema12 ({ mode }) {
   const phases = [
     { k: 'Il problema', note: 'Mazza e palla costano insieme 1,10 €. La mazza costa 1 € più della palla. Quanto costa la palla?' },
     { k: 'Veloce', note: 'Il Sistema 1 risponde all\'istante: «10 centesimi». Ma allora la mazza costerebbe 1,10 € e il totale 1,20 €.' },
-    { k: 'Lento', note: 'Il Sistema 2 verifica: palla 0,05 €, mazza 1,05 €, totale 1,10 €, differenza 1 €. Serve attenzione e sforzo.' },
-    { k: 'Due modi', note: 'Il Sistema 1 lavora sempre, veloce e senza fatica; il Sistema 2 interviene quando serve, ma è pigro e spesso si fida del primo.' }
+    { k: 'Lento', note: 'Il Sistema 2 verifica: palla 0,05 €, mazza 1,05 €, totale 1,10 €, differenza 1 €. Serve attenzione e sforzo.' }
   ]
   return <Stages mode={mode} phases={phases} h={186} ms={3200} label="Sistema 1 e Sistema 2"
     caption="Sistema 1 e Sistema 2 sono etichette per due modi di pensare, non due zone del cervello."
@@ -393,14 +371,6 @@ export function Sistema12 ({ mode }) {
           <Lbl x={220} y={134} s={10.5}>differenza 1 € ✓</Lbl>
         </g>
       }
-      return <g>
-        <Box x={20} y={30} w={136} h={120} label="" c={K.gold} />
-        <Lbl x={88} y={54} s={12} b c={K.ink}>Sistema 1</Lbl>
-        {['veloce', 'automatico', 'senza fatica', 'intuitivo'].map((l, j) => <Lbl key={l} x={88} y={80 + j * 18} s={10.5}>{l}</Lbl>)}
-        <Box x={180} y={30} w={136} h={120} label="" c={K.S} />
-        <Lbl x={248} y={54} s={12} b c={K.ink}>Sistema 2</Lbl>
-        {['lento', 'controllato', 'faticoso', 'calcola'].map((l, j) => <Lbl key={l} x={248} y={80 + j * 18} s={10.5}>{l}</Lbl>)}
-      </g>
     }} />
 }
 

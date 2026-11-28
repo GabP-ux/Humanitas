@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**90 schede scritte su 114.**
+**96 schede scritte su 114.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -128,7 +128,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Il dono** — Nessun regalo è davvero gratis: dare, ricevere, ricambiare
 - ✅ **Parentela e tabù dell'incesto** — La famiglia non è solo biologia: è un sistema di regole che cambia da società a società
 - ✅ **Genere e cultura** — Che cosa vuol dire comportarsi «da uomo» o «da donna» cambia da cultura a cultura
-- ⏳ ondata 8 · **Reciprocità, redistribuzione, mercato** — Polanyi: tre modi di far circolare i beni, e perché il mercato non è l'unico.
+- ✅ **Reciprocità, redistribuzione, mercato** — Il mercato è solo uno dei modi in cui gli esseri umani si scambiano le cose
 - ⏳ ondata 9 · **Bande, tribù, chefferie e stati** — Come cambia il potere con la grandezza e la ricchezza delle società.
 - ✅ **Il contratto sociale** — Perché accettiamo leggi e governi?
 
@@ -157,11 +157,11 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 
 - ✅ **Freud e l'inconscio** — Gran parte della mente lavora dove non la vediamo
 - ✅ **Lo stoicismo** — Distinguere ciò che dipende da noi da ciò che non dipende da noi
-- ⏳ ondata 8 · **La terapia cognitivo-comportamentale** — Pensieri, emozioni e comportamenti che si influenzano: come funziona.
+- ✅ **La terapia cognitivo-comportamentale** — Non è solo ciò che succede, ma ciò che ci diciamo su ciò che succede
 - ⏳ ondata 9 · **La psicologia umanistica** — Rogers e l'ascolto senza giudizio: la persona al centro.
 - ✅ **Salute mentale e culture** — Il disagio psichico è uguale ovunque? E chi decide che cosa è un disturbo?
-- ⏳ ondata 8 · **I cinque grandi tratti** — Il modello più usato per descrivere la personalità.
-- ⏳ ondata 8 · **Libero arbitrio e determinismo** — Se ogni azione ha una causa, siamo ancora liberi? Anche Skinner ha detto la sua.
+- ✅ **I cinque grandi tratti** — Cinque misure per descrivere come una persona tende a essere
+- ✅ **Libero arbitrio e determinismo** — Se ogni azione ha una causa, sei ancora libero?
 - ⏳ ondata 9 · **L'esistenzialismo** — Sartre: l'esistenza precede l'essenza, siamo «condannati a essere liberi».
 
 ## 15. Il mondo connesso
@@ -176,8 +176,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 *Che cosa rende una conoscenza affidabile, e quando la scienza cambia idea?*
 
 - ✅ **Hume e il problema dell'induzione** — Perché sei sicuro che domani il sole sorgerà?
-- ⏳ ondata 8 · **La falsificabilità** — Popper: una teoria è scientifica se può essere smentita dai fatti.
-- ⏳ ondata 8 · **Le rivoluzioni scientifiche** — Kuhn: i paradigmi e i momenti in cui una disciplina cambia modo di vedere.
+- ✅ **La falsificabilità** — Una teoria che spiega tutto non spiega niente
+- ✅ **Le rivoluzioni scientifiche** — La scienza non cresce sempre a piccoli passi: a volte cambia occhiali
 - ✅ **La crisi di replicazione** — Che cosa succede quando si rifanno gli esperimenti famosi?
 - ⏳ ondata 9 · **La logica di Aristotele** — Il sillogismo: la prima teoria di come si ragiona correttamente.
 - ⏳ ondata 9 · **La rivoluzione copernicana di Kant** — La mente non riceve soltanto: dà forma all'esperienza.

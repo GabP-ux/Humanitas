@@ -413,3 +413,24 @@ card(id="colonialismo", name="Antropologia e colonialismo", aka="Talal Asad, 197
             "expl": "Conoscere istituzioni e capi locali era utile al governo, soprattutto con il «governo indiretto»."},
            {"q": "Che cosa si intende per riflessività?", "options": ["Dichiarare e analizzare la propria posizione di ricercatore", "Guardarsi allo specchio", "Ripetere un esperimento", "Usare solo numeri"], "correct": 0,
             "expl": "Chi studia fa parte della ricerca: riconoscerlo rende il lavoro più onesto."}])
+
+# ---------------- Ondata 8 ----------------
+card(id="economie", name="Reciprocità, redistribuzione, mercato", aka="Karl Polanyi, «La grande trasformazione», 1944", area="antropologia", sub="antropologia-sociale",
+     principles=["reciprocita", "contesto-culturale"], related=["dono", "cacciatori-raccoglitori", "rivoluzione-neolitica", "cooperazione"],
+     hook="Il mercato è solo uno dei modi in cui gli esseri umani si scambiano le cose",
+     short="Lo storico dell'economia Karl Polanyi sostenne che, per gran parte della storia, l'economia non era una sfera separata, ma era «incastonata» nella parentela, nella religione e nella politica. Distinse tre modi fondamentali di far circolare beni e servizi. Nelle società reali convivono quasi sempre, in proporzioni diverse.",
+     steps=["Reciprocità: doni e controdoni tra persone o gruppi legati da rapporti stabili, come nel dono studiato da Mauss o nella condivisione della carne tra cacciatori.",
+            "Redistribuzione: i beni confluiscono verso un centro (un capo, un tempio, un palazzo, oggi lo Stato con le tasse) e da lì vengono ridistribuiti.",
+            "Scambio di mercato: beni comprati e venduti a prezzi che si formano tra domanda e offerta, tra persone che possono anche non conoscersi.",
+            "La «grande trasformazione»: nell'Europa dell'Ottocento il mercato diventa il principio dominante e tende a trattare come merci anche lavoro, terra e denaro. Polanyi riteneva che questo provocasse reazioni e crisi sociali."],
+     formula="reciprocità (tra pari) · redistribuzione (verso un centro) · mercato (prezzi)",
+     variants=[{"name": "Il ponte con la psicologia", "text": "Nel «gioco dell'ultimatum» uno propone come dividere una somma e l'altro può accettare o rifiutare. In 15 piccole società di tutto il mondo (Henrich e colleghi, 2001) le offerte variavano molto ed erano più alte dove gli scambi di mercato erano più diffusi."},
+               {"name": "Oggi", "text": "Anche nelle economie di mercato una famiglia funziona per reciprocità e il sistema sanitario pubblico per redistribuzione."},
+               {"name": "Il dibattito", "text": "Gli antropologi «formalisti» pensavano che il calcolo economico fosse universale; i «sostantivisti», con Polanyi, che dipendesse dalle istituzioni di ogni società."}],
+     uses=["Economia e politiche pubbliche", "Studi su cooperative e beni comuni", "Capire le economie informali"],
+     diagram="economie",
+     source={"title": "Wikipedia – Karl Polanyi", "url": "https://it.wikipedia.org/wiki/Karl_Polanyi"},
+     quiz=[{"q": "Che cosa caratterizza la redistribuzione?", "options": ["I beni vanno verso un centro e poi vengono ridistribuiti", "Lo scambio a prezzi di mercato", "Il dono tra amici", "Il baratto tra sconosciuti"], "correct": 0,
+            "expl": "Un capo, un tempio o lo Stato raccolgono e ridistribuiscono."},
+           {"q": "Che cosa intende Polanyi dicendo che l'economia era «incastonata»?", "options": ["Che era inseparabile da parentela, religione e politica", "Che usava gioielli come moneta", "Che non esisteva", "Che era tutta di mercato"], "correct": 0,
+            "expl": "Lo scambio seguiva le regole dei legami sociali, non una logica separata."}])

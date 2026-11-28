@@ -26,4 +26,7 @@ YEARS = {
     # ondata 7
     "nascita-psicologia": 1879, "attenzione": 1953, "hebb": 1949, "coscienza": 1974, "infanzia-culture": 1963,
     "maslow": 1943, "stress": 1936, "errore-attribuzione": 1967, "contratto-sociale": 1651, "dilemma-carrello": 1967,
+    # ondata 8
+    "economie": 1944, "terapia-cognitivo-comportamentale": 1967, "big-five": 1990, "libero-arbitrio": 1983,
+    "popper": 1934, "kuhn": 1962,
 }

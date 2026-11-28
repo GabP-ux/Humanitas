@@ -1,5 +1,6 @@
 import { useState } from 'preact/hooks'
 import { route } from '../router'
+import { state, resetProgress } from '../store'
 
 const S = { fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true' }
 export const Icon = {
@@ -64,6 +65,31 @@ export function ReadingPrefs () {
       <Row k="size" label="Dimensione del testo" opts={[['m', 'Normale'], ['l', 'Grande'], ['xl', 'Molto grande']]} />
       <Row k="motion" label="Animazioni degli schemi" opts={[[true, 'Attive'], [false, 'Ferme']]} />
       <p class="muted" style="margin:0;font-size:14px;line-height:1.5">Con le animazioni ferme, ogni schema resta leggibile e puoi avanzare a mano, passo per passo.</p>
+    </div>
+  )
+}
+
+// Azzera i progressi, con una conferma in due passi (niente finestre del browser)
+export function ResetProgress () {
+  const [ask, setAsk] = useState(false)
+  const [withSaved, setWithSaved] = useState(false)
+  const [done, setDone] = useState('')
+  const s = state.value
+  const n = Object.keys(s.learned || {}).length, v = Object.keys(s.seen || {}).length, q = Object.keys(s.quiz || {}).length
+  return (
+    <div style="display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--line);padding-top:14px">
+      <div style="font-family:var(--display);font-size:22px">I tuoi progressi</div>
+      <p class="muted" style="margin:0;font-size:14px;line-height:1.5">{n} schede segnate come studiate · {v} aperte · {q} risposte ai quiz.</p>
+      {!ask && <button class="btn" onClick={() => { setAsk(true); setDone('') }}>Azzera i progressi…</button>}
+      {ask && <div style="display:flex;flex-direction:column;gap:10px">
+        <p style="margin:0;font-size:15px;line-height:1.5">Le spunte, le schede aperte e i risultati dei quiz verranno cancellati. Non si può annullare: se vuoi, prima esporta un backup da «Salvati».</p>
+        <label style="display:flex;gap:8px;align-items:center;font-size:15px"><input type="checkbox" checked={withSaved} onChange={(e) => setWithSaved(e.currentTarget.checked)} />Cancella anche salvati e quaderni</label>
+        <div style="display:flex;gap:8px">
+          <button class="btn" onClick={() => setAsk(false)}>Annulla</button>
+          <button class="btn primary" style="background:var(--d-resp);border-color:var(--d-resp)" onClick={() => { resetProgress(withSaved); setAsk(false); setDone(withSaved ? 'Progressi, salvati e quaderni azzerati.' : 'Progressi azzerati. I salvati sono rimasti.') }}>Sì, azzera</button>
+        </div>
+      </div>}
+      {done && <div role="status" style="font-size:14px">{done}</div>}
     </div>
   )
 }

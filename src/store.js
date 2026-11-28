@@ -107,3 +107,12 @@ export async function importBackup (file) {
   if (!['humanitas', 'nosce'].includes(data.app) || !data.state) throw new Error('File non valido')
   state.value = { ...empty(), ...data.state }
 }
+
+// Azzera i progressi: schede viste, spunte «studiata» e risposte ai quiz.
+// Con withSaved azzera anche salvati e quaderni.
+export function resetProgress (withSaved = false) {
+  update(s => {
+    s.seen = {}; s.learned = {}; s.quiz = {}
+    if (withSaved) { s.saved = {}; s.folders = [] }
+  })
+}

@@ -29,4 +29,9 @@ YEARS = {
     # ondata 8
     "economie": 1944, "terapia-cognitivo-comportamentale": 1967, "big-five": 1990, "libero-arbitrio": 1983,
     "popper": 1934, "kuhn": 1962,
+    # ondata 9
+    "origine-linguaggio": -100000, "coevoluzione": -7500, "oralita-scrittura": 1982, "strutturalismo": 1955,
+    "forme-politiche": 1962, "sciamanesimo": 1951, "morte-lutto": 1907, "globalizzazione": 1996, "antropologia-digitale": 2008,
+    "sonno-sogni": 1953, "erikson": 1950, "prigione-stanford": 1971, "psicoterapia-umanistica": 1951, "reti-neurali": 1958,
+    "velo-ignoranza": 1971, "esistenzialismo": 1946, "logica-aristotele": -350, "kant-conoscenza": 1781,
 }

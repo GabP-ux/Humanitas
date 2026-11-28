@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks'
 import { cards, breadcrumb, areaColor, plain } from '../data'
 import { state, markSeen, toggleSave } from '../store'
 import { VIS, Visual } from '../diagrams/registry'
-import { Icon, WImg, Crumb, ReadingPrefs } from '../components/ui'
+import { Icon, WImg, Crumb, ReadingPrefs, ResetProgress } from '../components/ui'
 
 const PACK = 5
 
@@ -73,7 +73,7 @@ export function Feed () {
         <div style="display:flex;align-items:center;justify-content:space-between">
           <span style="display:flex;align-items:center;gap:8px;font-family:var(--display);font-size:28px;font-weight:400"><Icon.logo />Humanitas</span>
           <span style="display:flex;align-items:center;gap:4px"><span class="mono muted" style="font-size:14px">oggi · {seenToday}/{today.length}</span>
-            <button class="icon-btn" aria-label="Impostazioni di lettura" onClick={() => setPrefs(true)}><Icon.type /></button></span>
+            <button class="icon-btn" aria-label="Impostazioni e progressi" onClick={() => setPrefs(true)}><Icon.type /></button></span>
         </div>
         <div class="progress" style={{ gridTemplateColumns: `repeat(${today.length},1fr)` }} aria-hidden="true">
           {today.map((c) => <div key={c.id} class={state.value.seen[c.id] ? 'on' : ''} />)}
@@ -88,7 +88,7 @@ export function Feed () {
         </div></section>
       </main>
       <dialog ref={dlg} class="sheet-dlg" aria-label="Impostazioni di lettura" onClose={() => setPrefs(false)} onClick={(e) => { if (e.target === dlg.current) setPrefs(false) }}>
-        <div class="dlg"><ReadingPrefs /><button class="btn primary" onClick={() => setPrefs(false)}>Fatto</button></div>
+        <div class="dlg"><ReadingPrefs /><ResetProgress /><button class="btn primary" onClick={() => setPrefs(false)}>Fatto</button></div>
       </dialog>
       {toast > 0 && <div class="toast" key={toast} role="status">Salvato tra i "Fogli sparsi" <a href="#/salvati">Scegli quaderno</a></div>}
     </div>

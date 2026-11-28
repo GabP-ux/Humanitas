@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**96 schede scritte su 114.**
+**114 schede scritte su 114.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -20,11 +20,11 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 
 - ✅ **L'evoluzione umana** — Prima siamo diventati bipedi, poi il cervello è cresciuto, poi abbiamo popolato il mondo
 - ✅ **Il cervello sociale** — Abbiamo un cervello grande per tenere a mente chi è amico di chi?
-- ⏳ ondata 9 · **Le origini del linguaggio** — Quando e perché abbiamo cominciato a parlare: gesti, pettegolezzi, cooperazione.
+- ✅ **Le origini del linguaggio** — Le parole non lasciano fossili: come sappiamo da dove vengono?
 - ✅ **Una specie che coopera** — Già a un anno e mezzo i bambini aiutano gli sconosciuti, senza premi
 - ✅ **Cacciatori e raccoglitori** — Per oltre il 95% della nostra storia siamo vissuti senza agricoltura
 - ✅ **La rivoluzione neolitica** — Coltivare la terra ha cambiato tutto: villaggi, proprietà, disuguaglianza
-- ⏳ ondata 9 · **Geni e cultura evolvono insieme** — L'esempio del latte: una pratica culturale che ha cambiato il nostro DNA.
+- ✅ **Geni e cultura evolvono insieme** — Un'usanza, allevare animali da latte, ha cambiato il nostro DNA
 - ✅ **Geni e ambiente** — Geni o ambiente? La domanda giusta è: come si intrecciano?
 
 ## 3. Cervello, sensi e percezione
@@ -35,7 +35,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La Gestalt** — Il tutto è diverso dalla somma delle parti
 - ✅ **L'attenzione** — Puoi non vedere un gorilla che ti passa davanti
 - ✅ **I neuroni che si attivano insieme** — L'esperienza cambia fisicamente il cervello
-- ⏳ ondata 9 · **Sonno e sogni** — Le fasi del sonno, a che cosa serve dormire, come le culture interpretano i sogni.
+- ✅ **Sonno e sogni** — Passiamo circa un terzo della vita dormendo: che cosa fa il cervello intanto?
 - ✅ **Che effetto fa essere un pipistrello?** — Possiamo sapere tutto di un cervello e non sapere che effetto fa averlo
 - ✅ **Il problema mente-corpo** — Come fa un pensiero a muovere un braccio?
 - ✅ **Cartesio: penso, dunque sono** — Dubitare di tutto per trovare una sola certezza
@@ -78,7 +78,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Wittgenstein e il linguaggio privato** — Può esistere una lingua che capisce solo chi la parla?
 - ✅ **La lingua cambia il pensiero?** — Parlare una lingua diversa fa vedere il mondo in modo diverso?
 - ✅ **Significante e significato** — Perché «albero» si dice così? Per nessuna ragione, ed è proprio questo il punto
-- ⏳ ondata 9 · **Oralità e scrittura** — Come cambiano memoria, pensiero e società quando si comincia a scrivere.
+- ✅ **Oralità e scrittura** — Scrivere non è solo registrare il pensiero: lo cambia
 
 ## 7. Come cresciamo
 *Come cambiano il pensiero e i legami dall'infanzia all'età adulta, e quanto dipende dalla cultura?*
@@ -88,7 +88,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **L'attaccamento** — Il legame che fa sentire al sicuro, e da cui si parte per esplorare
 - ✅ **La teoria della mente** — Capire che gli altri possono credere cose diverse da ciò che sappiamo noi
 - ✅ **Crescere in culture diverse** — Quello che sembra «normale» con i bambini è solo uno dei modi possibili
-- ⏳ ondata 9 · **Le fasi della vita** — Erikson: otto crisi psicosociali dalla fiducia di base all'integrità.
+- ✅ **Le fasi della vita** — Si cresce per tutta la vita, una crisi alla volta
 
 ## 8. Emozioni e motivazione
 *Che cosa sono le emozioni, che cosa ci spinge ad agire, e quanto è universale?*
@@ -109,7 +109,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **L'effetto spettatore** — Più persone guardano, meno ciascuno si sente responsabile
 - ✅ **L'errore fondamentale di attribuzione** — «È maleducato» o «ha avuto una giornata pessima»?
 - ✅ **Stereotipi e pregiudizio** — Da dove vengono i pregiudizi, e che cosa li riduce davvero
-- ⏳ ondata 9 · **L'esperimento della prigione di Stanford** — Un esperimento famosissimo e molto criticato: che cosa dimostra davvero.
+- ✅ **L'esperimento della prigione di Stanford** — Uno degli esperimenti più famosi, e uno dei più discussi
 
 ## 10. Che cos'è una cultura
 *Che cosa impariamo vivendo in una società, e quanto cambia il modo stesso di pensare?*
@@ -120,7 +120,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Le tecniche del corpo** — Anche camminare, nuotare e dormire si imparano
 - ✅ **L'habitus** — Il gusto sembra personale, ma porta la firma della propria storia sociale
 - ✅ **La descrizione densa** — Che differenza c'è tra un tic e un occhiolino?
-- ⏳ ondata 9 · **Lo strutturalismo e il mito** — Lévi-Strauss: le opposizioni nascoste dietro miti e usanze.
+- ✅ **Lo strutturalismo e il mito** — Dietro miti e usanze diversissimi, le stesse coppie di opposti
 
 ## 11. Scambio, parentela e potere
 *Che cosa tiene insieme una società: famiglia, scambi, regole, autorità?*
@@ -129,7 +129,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Parentela e tabù dell'incesto** — La famiglia non è solo biologia: è un sistema di regole che cambia da società a società
 - ✅ **Genere e cultura** — Che cosa vuol dire comportarsi «da uomo» o «da donna» cambia da cultura a cultura
 - ✅ **Reciprocità, redistribuzione, mercato** — Il mercato è solo uno dei modi in cui gli esseri umani si scambiano le cose
-- ⏳ ondata 9 · **Bande, tribù, chefferie e stati** — Come cambia il potere con la grandezza e la ricchezza delle società.
+- ✅ **Bande, tribù, chefferie e stati** — Come cambia il potere quando un gruppo cresce
 - ✅ **Il contratto sociale** — Perché accettiamo leggi e governi?
 
 ## 12. Rito, sacro e magia
@@ -139,8 +139,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Sacro e profano** — Quando un gruppo venera qualcosa, sta in fondo venerando se stesso
 - ✅ **Magia, scienza e religione** — Perché i pescatori delle Trobriand usavano la magia in alto mare, ma non nella laguna?
 - ✅ **Puro e impuro** — Lo sporco è materia fuori posto
-- ⏳ ondata 9 · **Lo sciamanesimo** — Viaggi dell'anima, trance e cura: una figura diffusa in molte culture.
-- ⏳ ondata 9 · **Morte e lutto** — Come le società trasformano la perdita in un passaggio condiviso.
+- ✅ **Lo sciamanesimo** — Il guaritore che viaggia nel mondo degli spiriti
+- ✅ **Morte e lutto** — Ogni società trasforma la perdita in un passaggio condiviso
 
 ## 13. Il bene e il giusto
 *Come si decide che cosa è giusto fare, e da dove vengono le nostre intuizioni morali?*
@@ -150,7 +150,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **L'imperativo categorico** — Agisci solo come vorresti che agissero tutti
 - ✅ **Il dilemma del carrello** — Devieresti un tram per salvare cinque persone, sacrificandone una?
 - ✅ **Le basi della morale** — Prima sentiamo che qualcosa è sbagliato, poi cerchiamo le ragioni
-- ⏳ ondata 9 · **Il velo d'ignoranza** — Rawls: scegliere le regole della società senza sapere chi saremo.
+- ✅ **Il velo d'ignoranza** — Scegli le regole della società senza sapere chi sarai
 
 ## 14. Il sé, la libertà e la cura
 *Chi siamo, quanto siamo liberi, e come si cura il disagio psichico?*
@@ -158,19 +158,19 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Freud e l'inconscio** — Gran parte della mente lavora dove non la vediamo
 - ✅ **Lo stoicismo** — Distinguere ciò che dipende da noi da ciò che non dipende da noi
 - ✅ **La terapia cognitivo-comportamentale** — Non è solo ciò che succede, ma ciò che ci diciamo su ciò che succede
-- ⏳ ondata 9 · **La psicologia umanistica** — Rogers e l'ascolto senza giudizio: la persona al centro.
+- ✅ **La psicologia umanistica** — Ascoltare senza giudicare può già essere una cura
 - ✅ **Salute mentale e culture** — Il disagio psichico è uguale ovunque? E chi decide che cosa è un disturbo?
 - ✅ **I cinque grandi tratti** — Cinque misure per descrivere come una persona tende a essere
 - ✅ **Libero arbitrio e determinismo** — Se ogni azione ha una causa, sei ancora libero?
-- ⏳ ondata 9 · **L'esistenzialismo** — Sartre: l'esistenza precede l'essenza, siamo «condannati a essere liberi».
+- ✅ **L'esistenzialismo** — «L'esistenza precede l'essenza»: prima ci siamo, poi decidiamo chi essere
 
 ## 15. Il mondo connesso
 *Che cosa succede alle culture e alle menti in un mondo globale e digitale?*
 
 - ✅ **Antropologia e colonialismo** — Chi studia chi, e per conto di chi?
-- ⏳ ondata 9 · **Globalizzazione e culture** — Appadurai: flussi di persone, media e idee che mescolano le culture.
-- ⏳ ondata 9 · **Antropologia del digitale** — Comunità online, identità e riti nell'era dei social.
-- ⏳ ondata 9 · **Le reti neurali artificiali** — Dal percettrone ai modelli linguistici: neuroni finti che imparano.
+- ✅ **Globalizzazione e culture** — Il mondo non diventa tutto uguale: si mescola
+- ✅ **Antropologia del digitale** — Fare etnografia dentro un mondo virtuale, o dentro WhatsApp
+- ✅ **Le reti neurali artificiali** — Neuroni finti che imparano regolando le loro connessioni
 
 ## 16. Come sappiamo che è vero
 *Che cosa rende una conoscenza affidabile, e quando la scienza cambia idea?*
@@ -179,5 +179,5 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La falsificabilità** — Una teoria che spiega tutto non spiega niente
 - ✅ **Le rivoluzioni scientifiche** — La scienza non cresce sempre a piccoli passi: a volte cambia occhiali
 - ✅ **La crisi di replicazione** — Che cosa succede quando si rifanno gli esperimenti famosi?
-- ⏳ ondata 9 · **La logica di Aristotele** — Il sillogismo: la prima teoria di come si ragiona correttamente.
-- ⏳ ondata 9 · **La rivoluzione copernicana di Kant** — La mente non riceve soltanto: dà forma all'esperienza.
+- ✅ **La logica di Aristotele** — Se tutti gli uomini sono mortali e Socrate è un uomo…
+- ✅ **La rivoluzione copernicana di Kant** — Non è la mente che si adatta agli oggetti: sono gli oggetti che si adattano alla mente

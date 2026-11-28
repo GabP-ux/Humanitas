@@ -35,6 +35,7 @@ subs = {
     "filosofia-antica": ("filosofia", "Filosofia antica"),
     "conoscenza": ("filosofia", "Teoria della conoscenza"),
     "filosofia-mente": ("filosofia", "Filosofia della mente"),
+    "filosofia-contemporanea": ("filosofia", "Filosofia contemporanea"),
 }
 principles = [
     {"id": "natura-cultura", "name": "Natura e cultura",

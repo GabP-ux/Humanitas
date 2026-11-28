@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks'
 import { byId, index, breadcrumb, areaById, subById } from '../data'
 import { state, moveToFolder, addFolder, renameFolder, deleteFolder, toggleSave, exportBackup, importBackup } from '../store'
-import { Icon, WImg } from '../components/ui'
+import { Icon, WImg, ResetProgress } from '../components/ui'
 
 function Sheet ({ open, onClose, children, label }) {
   const ref = useRef()
@@ -127,6 +127,7 @@ function BackupSheet ({ open, onClose }) {
       </label>
       {msg && <div role="status" style="font-size:13px">{msg}</div>}
       {usage && <div class="mono muted" style="font-size:13px">{usage}</div>}
+      <ResetProgress />
     </Sheet>
   )
 }

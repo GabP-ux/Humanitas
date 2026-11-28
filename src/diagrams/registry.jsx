@@ -10,6 +10,7 @@ import * as O5 from './ondata5'
 import * as O6 from './ondata6'
 import * as O7 from './ondata7'
 import * as O8 from './ondata8'
+import * as O9 from './ondata9'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -113,6 +114,24 @@ export const VIS = {
   'libero-arbitrio': vis(O8.LiberoArbitrio),
   'popper': vis(O8.Popper),
   'kuhn': vis(O8.Kuhn),
+  'origine-linguaggio': vis(O9.OrigineLinguaggio),
+  'coevoluzione': vis(O9.Coevoluzione),
+  'oralita-scrittura': vis(O9.OralitaScrittura),
+  'strutturalismo': vis(O9.Strutturalismo),
+  'forme-politiche': vis(O9.FormePolitiche),
+  'sciamanesimo': vis(O9.Sciamanesimo),
+  'morte-lutto': vis(O9.MorteLutto),
+  'globalizzazione': vis(O9.Globalizzazione),
+  'antropologia-digitale': vis(O9.AntropologiaDigitale),
+  'sonno-sogni': vis(O9.SonnoSogni),
+  'erikson': vis(O9.Erikson),
+  'prigione-stanford': vis(O9.PrigioneStanford),
+  'psicoterapia-umanistica': vis(O9.Rogers),
+  'reti-neurali': vis(O9.RetiNeurali),
+  'velo-ignoranza': vis(O9.VeloIgnoranza),
+  'esistenzialismo': vis(O9.Esistenzialismo),
+  'logica-aristotele': vis(O9.LogicaAristotele),
+  'kant-conoscenza': vis(O9.KantConoscenza),
 }
 
 export function Visual ({ k, mode }) {

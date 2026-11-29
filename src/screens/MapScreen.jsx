@@ -189,7 +189,7 @@ function Sheet ({ id }) {
         <div class="grab" />
         <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
           <div style="min-width:0">
-            <div style="font-family:var(--display);font-size:22px;font-weight:400">{c.name}</div>
+            <div style="font-family:var(--display);font-size:22px;font-weight:400;line-height:1.15;overflow-wrap:break-word;hyphens:auto">{c.name}</div>
             <div class="mono muted" style="font-size:13px;text-transform:uppercase">{subById.value[c.sub]?.name} · {seen ? 'studiata' : 'da studiare'}</div>
           </div>
           <a class="btn primary small" href={'#/t/' + c.id} style="flex-shrink:0">Apri scheda</a>
@@ -254,7 +254,7 @@ export function MapScreen ({ focus }) {
     <div class="screen">
       <header class="topbar"><h1>Mappa</h1></header>
       <div style="padding:0 16px 10px">
-        <div class="seg" role="group" aria-label="Vista della mappa">
+        <div class="seg tight" role="group" aria-label="Vista della mappa">
           <button aria-pressed={tab === 'graph'} onClick={() => setTab('graph')}>Connessioni</button>
           <button aria-pressed={tab === '3d'} onClick={() => setTab('3d')}>Costellazione</button>
           <button aria-pressed={tab === 'lines'} onClick={() => setTab('lines')}>Correnti 3D</button>

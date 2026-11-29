@@ -93,7 +93,7 @@ function Module ({ id }) {
         <span style="font-size:14.5px;color:var(--text-2);line-height:1.45">{seenIds.length ? `Domande sulle lezioni che hai segnato come studiate (${seenIds.length}). Le sbagliate tornano nel ripasso.` : 'Segna almeno una lezione come studiata (la spunta in fondo alla scheda) per sbloccare la verifica.'}</span>
         <button class="btn primary" disabled={!seenIds.length} onClick={() => { start('modulo', { ids: seenIds, title: m.title }); route('quiz') }}>Inizia la verifica</button>
       </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px">
         {n > 0 ? <a class="btn small" href={'#/percorso/' + mods[n - 1].id}>← {mods[n - 1].title}</a> : <span />}
         {n < mods.length - 1 && <a class="btn small" href={'#/percorso/' + mods[n + 1].id}>{mods[n + 1].title} →</a>}
       </div>

@@ -186,7 +186,7 @@ function PathNav ({ id }) {
     <section class="card" style="padding:14px 16px;display:flex;flex-direction:column;gap:10px">
       <div class="crumb" style="display:block">percorso · {m.title} · lezione {k + 1} di {m.lessons.length}</div>
       <div style="font-size:14.5px;color:var(--text-2)">{st === 2 ? 'Lezione completata: studiata e verificata.' : st === 1 ? 'Studiata. Rispondi giusto alle domande qui sopra per completarla.' : 'Quando l\'hai capita, metti la spunta qui sopra.'}</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px">
         {prev ? <a class="btn small" href={'#/t/' + prev.id}>← {byId.value[prev.id]?.name}</a> : <a class="btn small" href={'#/percorso/' + m.id}>Il modulo</a>}
         {next ? <a class="btn small primary" href={'#/t/' + next.id}>{byId.value[next.id]?.name} →</a> : <a class="btn small primary" href={'#/percorso/' + m.id}>Fine modulo →</a>}
       </div>

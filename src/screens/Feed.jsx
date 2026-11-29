@@ -42,15 +42,15 @@ function FeedItem ({ c, next, onSaved }) {
         <div class="chips">{c.uses.slice(0, 4).map(u => <span class="chip" key={u}>{u}</span>)}</div>
         <div style="margin-top:auto;display:flex;flex-direction:column;gap:10px">
           <a class="btn primary" href={'#/t/' + c.id}>Leggi la scheda <Icon.arrow /></a>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px">
             <button class={'btn' + (saved ? ' on' : '')} aria-pressed={saved} onClick={() => { if (toggleSave(c.id)) onSaved() }}>
               <Icon.bookmark s={18} filled={saved} />{saved ? 'Salvato' : 'Salva'}
             </button>
             <a class="btn" href={'#/mappa/' + c.id}><Icon.map s={18} />Sulla mappa</a>
           </div>
           <div style="display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)">
-            <span>Fonte: <a href={c.source.url} target="_blank" rel="noopener">{c.source.title}</a></span>
-            {next && <span class="mono" style="white-space:nowrap">↓ {next}</span>}
+            <span style="min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Fonte: <a href={c.source.url} target="_blank" rel="noopener">{c.source.title.replace(/^Wikipedia( \(inglese\))? – /, 'Wikipedia$1 · ')}</a></span>
+            {next && <span class="mono" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:45%">↓ {next}</span>}
           </div>
         </div>
       </article>
@@ -71,8 +71,8 @@ export function Feed () {
     <div class="screen">
       <header style="padding:14px 20px 8px;display:flex;flex-direction:column;gap:10px">
         <div style="display:flex;align-items:center;justify-content:space-between">
-          <span style="display:flex;align-items:center;gap:8px;font-family:var(--display);font-size:28px;font-weight:400"><Icon.logo />Humanitas</span>
-          <span style="display:flex;align-items:center;gap:4px"><span class="mono muted" style="font-size:14px">oggi · {seenToday}/{today.length}</span>
+          <span style="display:flex;align-items:center;gap:8px;font-family:var(--display);font-size:clamp(24px,7.6vw,28px);font-weight:400;min-width:0"><Icon.logo />Humanitas</span>
+          <span style="display:flex;align-items:center;gap:4px"><span class="mono muted today-count" style="font-size:14px;white-space:nowrap">oggi · {seenToday}/{today.length}</span>
             <a class="icon-btn" href="#/cerca" aria-label="Cerca e glossario"><Icon.search /></a>
             <button class="icon-btn" aria-label="Impostazioni e progressi" onClick={() => setPrefs(true)}><Icon.type /></button></span>
         </div>

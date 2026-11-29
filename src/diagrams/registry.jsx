@@ -17,6 +17,7 @@ import * as O12 from './ondata12'
 import * as O13 from './ondata13'
 import * as O14 from './ondata14'
 import * as O15 from './ondata15'
+import * as O16 from './ondata16'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -192,6 +193,15 @@ export const VIS = {
   'modelli-cultura': vis(O15.ModelliCultura),
   'mead-samoa': vis(O15.MeadSamoa),
   'lingue-pericolo': vis(O15.LinguePericolo),
+  'debito': vis(O16.Debito),
+  'resistenza': vis(O16.Resistenza),
+  'guerra-violenza': vis(O16.GuerraViolenza),
+  'diritto-conflitti': vis(O16.DirittoConflitti),
+  'lavoro-tempo': vis(O16.LavoroTempo),
+  'citta': vis(O16.Citta),
+  'sviluppo-economico': vis(O16.SviluppoEconomico),
+  'marx-alienazione': vis(O16.MarxAlienazione),
+  'foucault-potere': vis(O16.FoucaultPotere),
 }
 
 export function Visual ({ k, mode }) {

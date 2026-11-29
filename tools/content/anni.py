@@ -52,4 +52,7 @@ YEARS = {
     # ondata 15
     "razza-costrutto": 1972, "etnicita": 1969, "nazione-immaginata": 1983, "famiglie-matrimonio": 1967, "cibo-cultura": 1974,
     "corpo-segni": 1980, "modelli-cultura": 1934, "mead-samoa": 1928, "lingue-pericolo": 1992,
+    # ondata 16
+    "debito": 2011, "resistenza": 1985, "guerra-violenza": 1996, "diritto-conflitti": 1940, "lavoro-tempo": 1967,
+    "citta": 1903, "sviluppo-economico": 1990, "marx-alienazione": 1844, "foucault-potere": 1975,
 }

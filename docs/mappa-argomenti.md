@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**168 schede scritte su 168.**
+**177 schede scritte su 177.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -176,6 +176,13 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Bande, tribù, chefferie e stati** — Come cambia il potere quando un gruppo cresce
 - ✅ **Il contratto sociale** — Perché accettiamo leggi e governi?
 - ✅ **Famiglie e matrimoni** — Esistono società senza matrimonio?
+- ✅ **Il debito** — Il baratto è venuto prima della moneta? Gli antropologi non l'hanno mai trovato
+- ✅ **Le armi dei deboli** — Lavorare piano, fingere di non capire, raccontare barzellette sul padrone: anche questa è resistenza
+- ✅ **Guerra e violenza** — La guerra è antica quanto l'umanità, o è nata con l'agricoltura e gli Stati?
+- ✅ **Risolvere i conflitti** — Il capo dalla pelle di leopardo non giudicava: mediava
+- ✅ **Lavoro e tempo** — Prima dell'orologio, si lavorava «finché il lavoro era fatto»
+- ✅ **Marx e l'alienazione** — Quando il lavoro rende estranei a ciò che si produce, e a se stessi
+- ✅ **Foucault e la disciplina** — Dal supplizio in piazza all'orario della prigione: come cambia il modo di punire
 
 ## 12. Rito, sacro e magia
 *Perché tutte le società hanno riti, cose sacre e spiegazioni del destino?*
@@ -229,6 +236,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Globalizzazione e culture** — Il mondo non diventa tutto uguale: si mescola
 - ✅ **Antropologia del digitale** — Fare etnografia dentro un mondo virtuale, o dentro WhatsApp
 - ✅ **Le reti neurali artificiali** — Neuroni finti che imparano regolando le loro connessioni
+- ✅ **La città** — In città siamo più liberi e più soli? Simmel lo chiedeva già nel 1903
+- ✅ **Lo sviluppo** — Un progetto per far crescere l'agricoltura finì per rafforzare lo Stato
 
 ## 17. Come sappiamo che è vero
 *Che cosa rende una conoscenza affidabile, e quando la scienza cambia idea?*

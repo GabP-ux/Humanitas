@@ -1,9 +1,16 @@
+import { ttsOk, voicePrefs, itVoices, setVoicePref, setRate, testVoice } from '../tts/reader'
 import { useState } from 'preact/hooks'
 import { route } from '../router'
 import { state, resetProgress } from '../store'
 
 const S = { fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true' }
 export const Icon = {
+  listen: () => <svg width="22" height="22" viewBox="0 0 24 24" {...S}><path d="M4 10v4h4l5 4V6L8 10H4z" /><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" /></svg>,
+  play: () => <svg width="22" height="22" viewBox="0 0 24 24" {...S}><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" /></svg>,
+  pause: () => <svg width="22" height="22" viewBox="0 0 24 24" {...S}><path d="M8 5v14M16 5v14" stroke-width="3" /></svg>,
+  prev: () => <svg width="20" height="20" viewBox="0 0 24 24" {...S}><path d="M6 5v14M19 5l-10 7 10 7z" /></svg>,
+  next: () => <svg width="20" height="20" viewBox="0 0 24 24" {...S}><path d="M18 5v14M5 5l10 7-10 7z" /></svg>,
+  stop: () => <svg width="20" height="20" viewBox="0 0 24 24" {...S}><rect x="6" y="6" width="12" height="12" rx="1.5" /></svg>,
   search: () => <svg width="22" height="22" viewBox="0 0 24 24" {...S}><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg>,
   path: () => <svg width="22" height="22" viewBox="0 0 24 24" {...S}><circle cx="6" cy="19" r="2" /><circle cx="18" cy="5" r="2" /><path d="M8 19h7.5a3.5 3.5 0 0 0 0-7h-7a3.5 3.5 0 0 1 0-7H16" /></svg>,
   feed: () => <svg width="22" height="22" viewBox="0 0 24 24" {...S}><rect x="5" y="3" width="14" height="18" rx="3" /><path d="M9 8h6M9 12h6M9 16h3" /></svg>,
@@ -66,6 +73,28 @@ export function ReadingPrefs () {
       <Row k="size" label="Dimensione del testo" opts={[['m', 'Normale'], ['l', 'Grande'], ['xl', 'Molto grande']]} />
       <Row k="motion" label="Animazioni degli schemi" opts={[[true, 'Attive'], [false, 'Ferme']]} />
       <p class="muted" style="margin:0;font-size:14px;line-height:1.5">Con le animazioni ferme, ogni schema resta leggibile e puoi avanzare a mano, passo per passo.</p>
+    </div>
+  )
+}
+
+// Voce per la lettura ad alta voce: si sceglie tra le voci italiane del dispositivo
+export function VoicePrefs () {
+  if (!ttsOk) return <div style="border-top:1px solid var(--line);padding-top:14px"><div style="font-family:var(--display);font-size:22px">Lettura ad alta voce</div><p class="muted" style="margin:6px 0 0;font-size:14px">Questo browser non ha la sintesi vocale.</p></div>
+  const vp = voicePrefs.value; const vs = itVoices.value
+  const cur = vs.find(v => v.voiceURI === vp.voice) || vs[0]
+  return (
+    <div style="display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--line);padding-top:14px">
+      <div style="font-family:var(--display);font-size:22px">Lettura ad alta voce</div>
+      {vs.length === 0
+        ? <p class="muted" style="margin:0;font-size:14px;line-height:1.5">Nessuna voce italiana trovata. Su Android: Impostazioni › Lingue › Sintesi vocale, e scarica la voce italiana di Google.</p>
+        : <label class="pref-row" style="flex-direction:column;align-items:stretch;gap:6px"><span>Voce</span>
+            <select class="select" value={cur?.voiceURI} onChange={(e) => setVoicePref('voice', e.currentTarget.value)}>
+              {vs.map(v => <option key={v.voiceURI} value={v.voiceURI}>{v.name}{v.localService ? '' : ' · online'}</option>)}
+            </select></label>}
+      <div class="pref-row"><span>Velocità</span>
+        <div class="seg" role="group" aria-label="Velocità">{[[0.85, 'Lenta'], [1, 'Normale'], [1.15, 'Svelta'], [1.3, 'Veloce']].map(([r, l]) => <button key={r} aria-pressed={vp.rate === r} onClick={() => setRate(r)}>{l}</button>)}</div></div>
+      <button class="btn" onClick={testVoice}><Icon.listen />Prova la voce</button>
+      <p class="muted" style="margin:0;font-size:14px;line-height:1.5">La voce è quella del dispositivo: le voci con «online» o «Google» di solito suonano più naturali. I nomi stranieri vengono letti con una pronuncia corretta a mano.</p>
     </div>
   )
 }

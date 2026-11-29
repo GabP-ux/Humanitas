@@ -4,6 +4,7 @@ import { state, markSeen, toggleSave, answerQuiz, lessonState, toggleLearned } f
 import { Rich, Term, termInfo } from '../components/rich'
 import { VIS, Visual } from '../diagrams/registry'
 import { Icon, WImg, Crumb, Back } from '../components/ui'
+import { ttsOk, reading, play, pause, resume, stop, skip } from '../tts/reader'
 
 export function Detail ({ id }) {
   const c = byId.value[id]
@@ -11,18 +12,25 @@ export function Detail ({ id }) {
   if (!c) return <div class="screen"><div class="topbar"><Back /></div><div class="empty">Scheda non trovata.</div></div>
   const saved = !!state.value.saved[c.id]
   const v = c.diagram && VIS[c.diagram]
+  const r = reading.value; const mine = r.id === c.id
+  const rd = (b) => mine && r.block === b ? ' reading' : ''
   return (
     <div class="screen">
       <header class="topbar" style="padding:6px 8px;border-bottom:1px solid var(--line-soft)">
         <Back label="Indietro" />
         <span class="mono muted" style="font-size:13.5px;text-transform:uppercase">Scheda</span>
+        <span style="display:flex;gap:2px">
+        {ttsOk && <button class="icon-btn" style="color:var(--accent)" aria-label={mine ? (r.playing ? 'Metti in pausa la lettura' : 'Riprendi la lettura') : 'Ascolta la scheda'} aria-pressed={mine} onClick={() => mine ? (r.playing ? pause() : resume()) : play(c)}>
+          {mine && r.playing ? <Icon.pause /> : <Icon.listen />}
+        </button>}
         <button class="icon-btn" style="color:var(--accent)" aria-label={saved ? 'Togli dai salvati' : 'Salva la scheda'} aria-pressed={saved} onClick={() => toggleSave(c.id)}>
           <Icon.bookmark filled={saved} />
         </button>
+        </span>
       </header>
       <main class="scroll detail-scroll hide-sb">
         <div class="detail">
-          <section class="card detail-head">
+          <section class={'card detail-head' + rd('head')} data-tts="head">
             <Crumb color={areaColor(c)} text={breadcrumb(c)} />
             <h1>{c.name}</h1>
             {c.aka && <div class="muted" style="font-size:15px;font-style:italic">{c.aka}</div>}
@@ -36,7 +44,7 @@ export function Detail ({ id }) {
           <section>
             <h2 class="section-title">Spiegazione</h2>
             <div style="display:flex;flex-direction:column;gap:12px">
-              {c.steps.map((s, i) => <div class="step" key={i}><span class="n">{i + 1}</span><p><Rich t={s} /></p></div>)}
+              {c.steps.map((s, i) => <div class={'step' + rd('step-' + i)} data-tts={'step-' + i} key={i}><span class="n">{i + 1}</span><p><Rich t={s} /></p></div>)}
               {c.formula && <div class="card formula" style="border-radius:14px">{c.formula}</div>}
             </div>
           </section>
@@ -59,12 +67,12 @@ export function Detail ({ id }) {
             <section>
               <h2 class="section-title">Sviluppi, varianti e critiche</h2>
               <div style="display:flex;flex-direction:column;gap:8px">
-                {c.variants.map(v => <div class="card variant" key={v.name}><b>{v.name}</b><span><Rich t={v.text} /></span></div>)}
+                {c.variants.map((v, i) => <div class={'card variant' + rd('var-' + i)} data-tts={'var-' + i} key={v.name}><b>{v.name}</b><span><Rich t={v.text} /></span></div>)}
               </div>
             </section>
           )}
 
-          {c.note && <div class="card" style="padding:12px 14px;border-radius:14px;font-size:14.5px;line-height:1.5;color:var(--text-2);border-color:var(--gold);background:var(--note-bg)"><b style="color:var(--gold)">Da sapere · </b><Rich t={c.note} /></div>}
+          {c.note && <div class={'card' + rd('note')} data-tts="note" style="padding:12px 14px;border-radius:14px;font-size:14.5px;line-height:1.5;color:var(--text-2);border-color:var(--gold);background:var(--note-bg)"><b style="color:var(--gold)">Da sapere · </b><Rich t={c.note} /></div>}
 
           {c.uses.length > 0 && (
             <section>
@@ -117,6 +125,24 @@ export function Detail ({ id }) {
           </div>
         </div>
       </main>
+      {mine && <Player r={r} />}
+    </div>
+  )
+}
+
+// Barra della lettura ad alta voce: segue la frase letta e permette di saltare tra i blocchi
+function Player ({ r }) {
+  useEffect(() => {
+    const el = r.block && document.querySelector(`[data-tts="${r.block}"]`)
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  }, [r.block])
+  return (
+    <div class="player" role="region" aria-label="Lettura ad alta voce">
+      <button class="icon-btn" aria-label="Blocco precedente" onClick={() => skip(-1)}><Icon.prev /></button>
+      <button class="icon-btn play" aria-label={r.playing ? 'Pausa' : 'Riprendi'} onClick={() => r.playing ? pause() : resume()}>{r.playing ? <Icon.pause /> : <Icon.play />}</button>
+      <button class="icon-btn" aria-label="Blocco successivo" onClick={() => skip(1)}><Icon.next /></button>
+      <div class="player-bar" aria-hidden="true"><i style={{ width: (r.n ? (r.i + 1) / r.n * 100 : 0) + '%' }} /></div>
+      <button class="icon-btn" aria-label="Ferma la lettura" onClick={stop}><Icon.stop /></button>
     </div>
   )
 }

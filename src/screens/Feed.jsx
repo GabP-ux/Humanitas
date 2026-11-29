@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks'
 import { cards, breadcrumb, areaColor, plain } from '../data'
 import { state, markSeen, toggleSave } from '../store'
 import { VIS, Visual } from '../diagrams/registry'
-import { Icon, WImg, Crumb, ReadingPrefs, ResetProgress } from '../components/ui'
+import { Icon, WImg, Crumb, ReadingPrefs, VoicePrefs, ResetProgress } from '../components/ui'
 
 const PACK = 5
 
@@ -89,7 +89,7 @@ export function Feed () {
         </div></section>
       </main>
       <dialog ref={dlg} class="sheet-dlg" aria-label="Impostazioni di lettura" onClose={() => setPrefs(false)} onClick={(e) => { if (e.target === dlg.current) setPrefs(false) }}>
-        <div class="dlg"><ReadingPrefs /><ResetProgress /><button class="btn primary" onClick={() => setPrefs(false)}>Fatto</button></div>
+        <div class="dlg"><ReadingPrefs /><VoicePrefs /><ResetProgress /><button class="btn primary" onClick={() => setPrefs(false)}>Fatto</button></div>
       </dialog>
       {toast > 0 && <div class="toast" key={toast} role="status">Salvato tra i "Fogli sparsi" <a href="#/salvati">Scegli quaderno</a></div>}
     </div>

@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**186 schede scritte su 186.**
+**198 schede scritte su 198.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -49,6 +49,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Che effetto fa essere un pipistrello?** — Possiamo sapere tutto di un cervello e non sapere che effetto fa averlo
 - ✅ **Il problema mente-corpo** — Come fa un pensiero a muovere un braccio?
 - ✅ **Cartesio: penso, dunque sono** — Dubitare di tutto per trovare una sola certezza
+- ✅ **L'anima come forma del corpo** — Se l'occhio fosse un animale, la vista sarebbe la sua anima
+- ✅ **L'uomo volante di Avicenna** — Sospeso nel vuoto, senza sentire nulla: sapresti ancora di esistere?
 
 ## 4. Come impariamo
 *Che cosa cambia in noi quando impariamo qualcosa, e che ruolo hanno l'ambiente e gli altri?*
@@ -202,7 +204,19 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Che cos'è una religione** — Definire la religione è più difficile di quanto sembri
 - ✅ **La festa e il carnevale** — Per qualche giorno il mondo va alla rovescia: poi tutto torna come prima?
 
-## 13. Il bene e il giusto
+## 13. Le vie della saggezza
+*Come hanno pensato la realtà e la vita buona le grandi tradizioni filosofiche, in Grecia e in Asia?*
+
+- ✅ **I primi filosofi** — Di che cosa è fatto il mondo? La prima risposta fu: d'acqua
+- ✅ **I sofisti** — «L'uomo è misura di tutte le cose»
+- ✅ **Epicuro e il piacere** — «Quando ci siamo noi la morte non c'è, quando c'è la morte non ci siamo noi»
+- ✅ **Lo scetticismo antico** — Sospendere il giudizio, e trovare la quiete
+- ✅ **Confucio** — «Non fare agli altri ciò che non vorresti fosse fatto a te»
+- ✅ **Il Buddha e il non-sé** — Un carro non è le ruote, né l'asse, né il timone. Eppure c'è un carro
+- ✅ **Il taoismo** — Niente è più morbido dell'acqua, eppure niente la batte nel vincere il duro
+- ✅ **Agostino e il tempo** — «Se nessuno me lo chiede, lo so; se voglio spiegarlo a chi me lo chiede, non lo so»
+
+## 14. Il bene e il giusto
 *Come si decide che cosa è giusto fare, e da dove vengono le nostre intuizioni morali?*
 
 - ✅ **L'etica delle virtù** — Non che cosa devo fare, ma che persona voglio diventare
@@ -212,7 +226,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Le basi della morale** — Prima sentiamo che qualcosa è sbagliato, poi cerchiamo le ragioni
 - ✅ **Il velo d'ignoranza** — Scegli le regole della società senza sapere chi sarai
 
-## 14. Il sé e la libertà
+## 15. Il sé e la libertà
 *Chi siamo, che cosa ci rende diversi, e quanto siamo liberi?*
 
 - ✅ **Freud e l'inconscio** — Gran parte della mente lavora dove non la vediamo
@@ -220,8 +234,9 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **I cinque grandi tratti** — Cinque misure per descrivere come una persona tende a essere
 - ✅ **Libero arbitrio e determinismo** — Se ogni azione ha una causa, sei ancora libero?
 - ✅ **L'esistenzialismo** — «L'esistenza precede l'essenza»: prima ci siamo, poi decidiamo chi essere
+- ✅ **Le tre parti dell'anima** — Un auriga e due cavalli che tirano in direzioni opposte
 
-## 15. Disagio psichico e cura
+## 16. Disagio psichico e cura
 *Che cos'è un disturbo mentale, come si cura, e quanto conta la cultura?*
 
 - ✅ **Salute mentale e culture** — Il disagio psichico è uguale ovunque? E chi decide che cosa è un disturbo?
@@ -237,7 +252,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Gli psicofarmaci** — Funzionano? Sì, spesso. Quanto? Meno di quanto dicono alcuni, più di quanto dicono altri
 - ✅ **La mindfulness** — Prestare attenzione al momento presente, senza giudicare
 
-## 16. Il mondo connesso
+## 17. Il mondo connesso
 *Che cosa succede alle culture e alle menti in un mondo globale e digitale?*
 
 - ✅ **Antropologia e colonialismo** — Chi studia chi, e per conto di chi?
@@ -248,7 +263,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Lo sviluppo** — Un progetto per far crescere l'agricoltura finì per rafforzare lo Stato
 - ✅ **L'Antropocene** — Quando l'umanità diventa una forza geologica
 
-## 17. Come sappiamo che è vero
+## 18. Come sappiamo che è vero
 *Che cosa rende una conoscenza affidabile, e quando la scienza cambia idea?*
 
 - ✅ **Hume e il problema dell'induzione** — Perché sei sicuro che domani il sole sorgerà?
@@ -257,3 +272,4 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La crisi di replicazione** — Che cosa succede quando si rifanno gli esperimenti famosi?
 - ✅ **La logica di Aristotele** — Se tutti gli uomini sono mortali e Socrate è un uomo…
 - ✅ **La rivoluzione copernicana di Kant** — Non è la mente che si adatta agli oggetti: sono gli oggetti che si adattano alla mente
+- ✅ **Il rasoio di Ockham** — Tra due spiegazioni, prova prima quella che richiede meno ipotesi

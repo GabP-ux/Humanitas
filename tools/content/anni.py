@@ -58,4 +58,8 @@ YEARS = {
     # ondata 17
     "tarantismo": 1961, "crisi-presenza": 1958, "animismo": 1999, "religione-geertz": 1966, "festa-carnevale": 1965,
     "primatologia": 1960, "ontologie": 2005, "musica-culture": 1973, "antropocene": 2000,
+    # ondata 18
+    "presocratici": -585, "sofisti": -440, "platone-anima": -370, "aristotele-anima": -350, "epicuro": -306,
+    "scetticismo": -320, "agostino-tempo": 398, "avicenna-uomo-volante": 1027, "rasoio-ockham": 1323,
+    "confucio": -500, "buddhismo-se": -450, "taoismo": -400,
 }

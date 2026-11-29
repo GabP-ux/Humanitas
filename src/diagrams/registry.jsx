@@ -19,6 +19,7 @@ import * as O14 from './ondata14'
 import * as O15 from './ondata15'
 import * as O16 from './ondata16'
 import * as O17 from './ondata17'
+import * as O18 from './ondata18'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -212,6 +213,18 @@ export const VIS = {
   'ontologie': vis(O17.Ontologie),
   'musica-culture': vis(O17.MusicaCulture),
   'antropocene': vis(O17.Antropocene),
+  'presocratici': vis(O18.Presocratici),
+  'sofisti': vis(O18.Sofisti),
+  'platone-anima': vis(O18.PlatoneAnima),
+  'aristotele-anima': vis(O18.AristoteleAnima),
+  'epicuro': vis(O18.Epicuro),
+  'scetticismo': vis(O18.Scetticismo),
+  'agostino-tempo': vis(O18.AgostinoTempo),
+  'avicenna-uomo-volante': vis(O18.Avicenna),
+  'rasoio-ockham': vis(O18.Ockham),
+  'confucio': vis(O18.Confucio),
+  'buddhismo-se': vis(O18.BuddhismoSe),
+  'taoismo': vis(O18.Taoismo),
 }
 
 export function Visual ({ k, mode }) {

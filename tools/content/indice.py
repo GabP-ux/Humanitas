@@ -38,6 +38,8 @@ subs = {
     "filosofia-mente": ("filosofia", "Filosofia della mente"),
     "filosofia-contemporanea": ("filosofia", "Filosofia contemporanea"),
     "filosofia-moderna": ("filosofia", "Filosofia moderna"),
+    "filosofia-medievale": ("filosofia", "Filosofia medievale"),
+    "filosofie-asia": ("filosofia", "Filosofie dell'Asia"),
 }
 principles = [
     {"id": "natura-cultura", "name": "Natura e cultura",

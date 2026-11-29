@@ -17,9 +17,9 @@ card(id="dono", name="Il dono", aka="Marcel Mauss, «Saggio sul dono», 1925", a
      uses=["Regali di festa e inviti", "Volontariato e donazioni", "Economia e reciprocità", "Software libero e comunità online"],
      diagram="dono",
      source={"title": "Wikipedia – Saggio sul dono", "url": "https://it.wikipedia.org/wiki/Saggio_sul_dono"},
-     quiz=[{"q": "Quali sono i tre obblighi del dono secondo Mauss?", "options": ["Dare, ricevere, ricambiare", "Comprare, vendere, risparmiare", "Chiedere, rifiutare, dimenticare", "Dare, tenere, scambiare"], "correct": 0,
+     quiz=[{"q": "Nel «Saggio sul dono» di Mauss, quali sono i tre obblighi che creano legami?", "options": ["Dare, ricevere, ricambiare", "Comprare, vendere, risparmiare", "Chiedere, rifiutare, dimenticare", "Dare, tenere, scambiare"], "correct": 0,
             "expl": "Il dono obbliga chi lo offre, chi lo riceve e chi deve restituirlo: così crea legami."},
-           {"q": "Nell'anello kula che cosa dà prestigio?", "options": ["Far circolare gli oggetti preziosi", "Tenere gli oggetti più a lungo degli altri", "Scambiarli con cibo o altri beni utili", "Possedere il maggior numero di oggetti"], "correct": 0,
+           {"q": "Nel kula, lo scambio cerimoniale di collane e bracciali tra le isole della Melanesia, che cosa dà prestigio?", "options": ["Far circolare gli oggetti preziosi", "Tenere gli oggetti più a lungo degli altri", "Scambiarli con cibo o altri beni utili", "Possedere il maggior numero di oggetti"], "correct": 0,
             "expl": "Collane e bracciali passano di mano in mano lungo l'anello: chi li riceve li tiene per un po', poi li dona ad altri partner."}])
 
 card(id="riti-passaggio", name="Riti di passaggio", aka="Arnold van Gennep, 1909 · Victor Turner", area="antropologia", sub="antropologia-rito",
@@ -38,9 +38,9 @@ card(id="riti-passaggio", name="Riti di passaggio", aka="Arnold van Gennep, 1909
      uses=["Cerimonie di laurea e matrimonio", "Onboarding in azienda", "Feste di maturità", "Riti religiosi"],
      diagram="riti-passaggio",
      source={"title": "Wikipedia – Rito di passaggio", "url": "https://it.wikipedia.org/wiki/Rito_di_passaggio"},
-     quiz=[{"q": "Qual è la fase centrale di un rito di passaggio?", "options": ["Il margine, o fase liminale", "La separazione dal gruppo e dal vecchio stato", "L'aggregazione al nuovo stato sociale", "La purificazione iniziale"], "correct": 0,
+     quiz=[{"q": "Un rito di passaggio (iniziazione, matrimonio…) ha tre fasi. Qual è quella centrale?", "options": ["Il margine, o fase liminale", "La separazione dal gruppo e dal vecchio stato", "L'aggregazione al nuovo stato sociale", "La purificazione iniziale"], "correct": 0,
             "expl": "Tra la separazione e l'aggregazione c'è la soglia: la persona non è più quella di prima e non ancora quella di dopo."},
-           {"q": "Che cosa intende Turner con «communitas»?", "options": ["Il legame forte tra chi vive insieme la fase di soglia", "Il gruppo che accoglie chi ha finito il rito", "La gerarchia rigida che guida la fase di soglia", "La comunità del villaggio riunita tutta insieme per la festa finale"], "correct": 0,
+           {"q": "Nella fase di soglia dei riti di passaggio, che cosa intende Turner con «communitas»?", "options": ["Il legame forte tra chi vive insieme la fase di soglia", "Il gruppo che accoglie chi ha finito il rito", "La gerarchia rigida che guida la fase di soglia", "La comunità del villaggio riunita tutta insieme per la festa finale"], "correct": 0,
             "expl": "Nella liminalità le differenze di rango si sospendono e nasce un forte senso di uguaglianza e solidarietà."}])
 
 card(id="relativismo-culturale", name="Relativismo culturale", aka="Franz Boas e la sua scuola", area="antropologia", sub="teoria-metodo",
@@ -59,7 +59,7 @@ card(id="relativismo-culturale", name="Relativismo culturale", aka="Franz Boas e
      uses=["Ricerca etnografica", "Mediazione culturale", "Viaggi e lavoro all'estero", "Design per culture diverse"],
      diagram="relativismo",
      source={"title": "Wikipedia – Relativismo culturale", "url": "https://it.wikipedia.org/wiki/Relativismo_culturale"},
-     quiz=[{"q": "Qual è il contrario del relativismo culturale?", "options": ["L'etnocentrismo", "L'empirismo", "Il funzionalismo", "Lo strutturalismo"], "correct": 0,
+     quiz=[{"q": "Qual è il contrario del relativismo culturale, cioè giudicare le altre culture con i criteri della propria?", "options": ["L'etnocentrismo", "L'empirismo", "Il funzionalismo", "Lo strutturalismo"], "correct": 0,
             "expl": "L'etnocentrismo giudica le altre culture con il metro della propria."},
            {"q": "Il relativismo culturale implica che ogni pratica sia moralmente giusta?", "options": ["No: è un metodo per capire, non un giudizio morale", "Sì: ogni pratica va accettata nella sua cultura", "No: serve a stabilire quale cultura è migliore", "Sì, ma solo per le pratiche più antiche"], "correct": 0,
             "expl": "Capire una pratica nel suo contesto è diverso dall'approvarla: il relativismo morale è una posizione distinta e molto discussa."}])
@@ -80,9 +80,9 @@ card(id="etnografia", name="L'osservazione partecipante", aka="etnografia · Bro
      uses=["Ricerca antropologica", "Ricerca sugli utenti nel design", "Studi sulle organizzazioni", "Giornalismo d'inchiesta"],
      diagram="etnografia",
      source={"title": "Wikipedia – Osservazione partecipante", "url": "https://it.wikipedia.org/wiki/Osservazione_partecipante"},
-     quiz=[{"q": "Che cosa distingue l'osservazione partecipante dall'antropologia «da tavolino»?", "options": ["Vivere a lungo con le persone e impararne la lingua", "Distribuire questionari dettagliati alla popolazione", "Confrontare i resoconti di molti viaggiatori diversi", "Osservare da lontano senza farsi notare dagli abitanti"], "correct": 0,
+     quiz=[{"q": "Che cosa distingue l'osservazione partecipante dall'antropologia «da tavolino» dell'Ottocento?", "options": ["Vivere a lungo con le persone e impararne la lingua", "Distribuire questionari dettagliati alla popolazione", "Confrontare i resoconti di molti viaggiatori diversi", "Osservare da lontano senza farsi notare dagli abitanti"], "correct": 0,
             "expl": "Malinowski propose di stabilirsi nel villaggio e partecipare alla vita quotidiana, per capire il punto di vista di chi ci vive."},
-           {"q": "Perché il diario di Malinowski fece scalpore?", "options": ["Mostrava giudizi sprezzanti verso le persone studiate", "Rivelava che non aveva mai visitato davvero le Trobriand", "Conteneva dati inventati sullo scambio del kula", "Criticava duramente il governo coloniale britannico"], "correct": 0,
+           {"q": "Malinowski fu il modello dell'antropologo sul campo. Perché il suo diario privato, pubblicato dopo la morte, fece scalpore?", "options": ["Mostrava giudizi sprezzanti verso le persone studiate", "Rivelava che non aveva mai visitato davvero le Trobriand", "Conteneva dati inventati sullo scambio del kula", "Criticava duramente il governo coloniale britannico"], "correct": 0,
             "expl": "Il diario privato rivelò un lato poco «neutrale» del ricercatore e spinse l'antropologia a riflettere sul proprio sguardo."}])
 
 # ---------------- Ondata 3 ----------------
@@ -102,9 +102,9 @@ card(id="cultura", name="Che cos'è la cultura", aka="Edward B. Tylor, 1871", ar
      uses=["Lavoro in team internazionali", "Viaggi e migrazioni", "Design e localizzazione di prodotti", "Educazione"],
      diagram="cultura",
      source={"title": "Wikipedia – Cultura (antropologia)", "url": "https://it.wikipedia.org/wiki/Cultura"},
-     quiz=[{"q": "Qual è la caratteristica centrale della definizione di Tylor?", "options": ["La cultura è acquisita vivendo in una società", "La cultura comprende solo arte, musica e letteratura", "La cultura si trasmette soprattutto con i geni", "La cultura è la stessa in tutte le società"], "correct": 0,
+     quiz=[{"q": "Nella prima definizione antropologica di cultura (Tylor, 1871), qual è la caratteristica centrale?", "options": ["La cultura è acquisita vivendo in una società", "La cultura comprende solo arte, musica e letteratura", "La cultura si trasmette soprattutto con i geni", "La cultura è la stessa in tutte le società"], "correct": 0,
             "expl": "Tylor parla di capacità e abitudini «acquisite» come membri di una società: la cultura si impara."},
-           {"q": "Nell'immagine dell'iceberg, che cosa sta sotto l'acqua?", "options": ["Valori e modi di pensare dati per scontati", "Cibi, abiti, feste e danze tradizionali di un popolo", "Lingua parlata, monumenti e opere d'arte", "Leggi scritte, istituzioni e regole ufficiali dello Stato"], "correct": 0,
+           {"q": "Nell'immagine della cultura come iceberg, che cosa sta sotto l'acqua?", "options": ["Valori e modi di pensare dati per scontati", "Cibi, abiti, feste e danze tradizionali di un popolo", "Lingua parlata, monumenti e opere d'arte", "Leggi scritte, istituzioni e regole ufficiali dello Stato"], "correct": 0,
             "expl": "La parte visibile (cibi, abiti, feste) poggia su una parte nascosta molto più grande."}])
 
 card(id="sapir-whorf", name="La lingua cambia il pensiero?", aka="ipotesi di Sapir-Whorf · relatività linguistica", area="antropologia", sub="antropologia-linguistica",
@@ -123,9 +123,9 @@ card(id="sapir-whorf", name="La lingua cambia il pensiero?", aka="ipotesi di Sap
      uses=["Traduzione", "Apprendimento delle lingue", "Linguaggio inclusivo", "Marketing internazionale"],
      diagram="sapir-whorf",
      source={"title": "Wikipedia – Ipotesi di Sapir-Whorf", "url": "https://it.wikipedia.org/wiki/Ipotesi_di_Sapir-Whorf"},
-     quiz=[{"q": "Quale versione dell'ipotesi di Sapir-Whorf è oggi più accettata?", "options": ["Quella debole: la lingua orienta l'attenzione", "Quella forte: la lingua determina il pensiero", "Nessuna delle due, l'ipotesi è stata respinta", "Entrambe allo stesso modo, secondo i contesti"], "correct": 0,
+     quiz=[{"q": "L'ipotesi di Sapir-Whorf dice che la lingua influenza il pensiero. Quale versione è oggi più accettata?", "options": ["Quella debole: la lingua orienta l'attenzione", "Quella forte: la lingua determina il pensiero", "Nessuna delle due, l'ipotesi è stata respinta", "Entrambe allo stesso modo, secondo i contesti"], "correct": 0,
             "expl": "La versione forte è stata abbandonata; quella debole ha trovato alcune conferme sperimentali."},
-           {"q": "Che cosa hanno di speciale le direzioni in guugu yimithirr?", "options": ["Si usano i punti cardinali invece di destra e sinistra", "Si usano parole diverse per destra e sinistra", "Le direzioni si indicano con gesti, non parole", "Si usa il corpo di chi parla come riferimento"], "correct": 0,
+           {"q": "In una lingua aborigena australiana (guugu yimithirr) le direzioni si indicano in modo particolare. Come?", "options": ["Si usano i punti cardinali invece di destra e sinistra", "Si usano parole diverse per destra e sinistra", "Le direzioni si indicano con gesti, non parole", "Si usa il corpo di chi parla come riferimento"], "correct": 0,
             "expl": "I parlanti dicono «a nord» o «a est» anche per oggetti vicini, e sono sempre orientati."}])
 
 # ---------------- Ondata 4 ----------------
@@ -145,9 +145,9 @@ card(id="evoluzione-umana", name="L'evoluzione umana", aka="antropologia biologi
      uses=["Musei e divulgazione", "Medicina e genetica", "Dibattito su natura e cultura", "Contrasto al razzismo"],
      diagram="evoluzione-umana",
      source={"title": "Wikipedia – Evoluzione umana", "url": "https://it.wikipedia.org/wiki/Evoluzione_umana"},
-     quiz=[{"q": "Che cosa è venuto prima nell'evoluzione umana?", "options": ["Camminare su due piedi", "Il cervello molto grande", "Il linguaggio articolato", "L'agricoltura e i villaggi"], "correct": 0,
+     quiz=[{"q": "Nell'evoluzione umana, che cosa è venuto prima?", "options": ["Camminare su due piedi", "Il cervello molto grande", "Il linguaggio articolato", "L'agricoltura e i villaggi"], "correct": 0,
             "expl": "Le australopitecine erano già bipedi milioni di anni prima che il cervello crescesse molto."},
-           {"q": "Dove e quando compare Homo sapiens?", "options": ["In Africa, circa 300 000 anni fa", "In Europa, circa 40 000 anni fa", "In Asia, circa 1 milione di anni fa", "In Africa, circa 10 000 anni fa"], "correct": 0,
+           {"q": "Dove e quando compare la nostra specie, Homo sapiens?", "options": ["In Africa, circa 300 000 anni fa", "In Europa, circa 40 000 anni fa", "In Asia, circa 1 milione di anni fa", "In Africa, circa 10 000 anni fa"], "correct": 0,
             "expl": "I fossili più antichi attribuiti a sapiens vengono dal Marocco e risalgono a circa 300 000 anni fa."}])
 
 card(id="cervello-sociale", name="Il cervello sociale", aka="Robin Dunbar · il numero 150", area="antropologia", sub="antropologia-biologica",
@@ -165,9 +165,9 @@ card(id="cervello-sociale", name="Il cervello sociale", aka="Robin Dunbar · il 
      uses=["Organizzazione di aziende e comunità", "Social network", "Studi sui gruppi umani"],
      diagram="cervello-sociale",
      source={"title": "Wikipedia – Numero di Dunbar", "url": "https://it.wikipedia.org/wiki/Numero_di_Dunbar"},
-     quiz=[{"q": "Su che cosa si basa la stima del numero di Dunbar?", "options": ["Sul legame tra neocorteccia e grandezza dei gruppi", "Sul numero di persone che riusciamo a ricordare con il loro nome", "Sulle dimensioni medie dei villaggi agricoli", "Sulla capacità della memoria di lavoro umana"], "correct": 0,
+     quiz=[{"q": "Il «numero di Dunbar» (circa 150) stima quante relazioni stabili possiamo gestire. Su che cosa si basa?", "options": ["Sul legame tra neocorteccia e grandezza dei gruppi", "Sul numero di persone che riusciamo a ricordare con il loro nome", "Sulle dimensioni medie dei villaggi agricoli", "Sulla capacità della memoria di lavoro umana"], "correct": 0,
             "expl": "Dunbar proiettò sull'uomo la relazione osservata nei primati tra neocorteccia e gruppo."},
-           {"q": "Secondo Dunbar, a che cosa sarebbe servito il linguaggio?", "options": ["A curare molti legami, come uno spulciarsi a distanza", "A coordinare la caccia di grandi animali", "A trasmettere le tecniche per fare utensili", "A contare e scambiare beni tra gruppi"], "correct": 0,
+           {"q": "Secondo l'ipotesi del cervello sociale (Dunbar), a che cosa sarebbe servito il linguaggio?", "options": ["A curare molti legami, come uno spulciarsi a distanza", "A coordinare la caccia di grandi animali", "A trasmettere le tecniche per fare utensili", "A contare e scambiare beni tra gruppi"], "correct": 0,
             "expl": "Il pettegolezzo permette di curare più relazioni contemporaneamente di quanto faccia lo spulciamento."}])
 
 card(id="parentela", name="Parentela e tabù dell'incesto", aka="Claude Lévi-Strauss, 1949", area="antropologia", sub="antropologia-sociale",
@@ -186,7 +186,7 @@ card(id="parentela", name="Parentela e tabù dell'incesto", aka="Claude Lévi-St
      uses=["Diritto di famiglia ed eredità", "Genealogia", "Studi sulle famiglie contemporanee", "Adozione e procreazione assistita"],
      diagram="parentela",
      source={"title": "Wikipedia – Parentela", "url": "https://it.wikipedia.org/wiki/Parentela_(antropologia)"},
-     quiz=[{"q": "Secondo Lévi-Strauss, che cosa produce il tabù dell'incesto?", "options": ["Scambi e alleanze tra gruppi diversi", "Famiglie chiuse e isolate", "Matrimoni dentro il clan", "Gruppi più piccoli e più uniti al loro interno"], "correct": 0,
+     quiz=[{"q": "Secondo Lévi-Strauss, che cosa produce il divieto di sposarsi tra parenti stretti (tabù dell'incesto)?", "options": ["Scambi e alleanze tra gruppi diversi", "Famiglie chiuse e isolate", "Matrimoni dentro il clan", "Gruppi più piccoli e più uniti al loro interno"], "correct": 0,
             "expl": "Vietando il matrimonio interno, obbliga a cercare coniugi fuori e quindi a creare alleanze."},
            {"q": "In una società matrilineare si appartiene…", "options": ["al gruppo della madre", "al gruppo del padre", "a entrambi i gruppi", "a nessun gruppo"], "correct": 0,
             "expl": "Nella discendenza matrilineare l'appartenenza passa per la linea materna."}])
@@ -207,7 +207,7 @@ card(id="genere-cultura", name="Genere e cultura", aka="Margaret Mead, «Sesso e
      uses=["Studi di genere", "Educazione", "Lavoro e organizzazioni", "Pubblicità e media"],
      diagram="genere-cultura",
      source={"title": "Wikipedia – Margaret Mead", "url": "https://it.wikipedia.org/wiki/Margaret_Mead"},
-     quiz=[{"q": "Qual era la tesi principale di «Sesso e temperamento»?", "options": ["Molti tratti «maschili» e «femminili» dipendono dalla cultura", "Uomini e donne hanno gli stessi identici ruoli in tutte le culture", "Il temperamento dipende soprattutto dagli ormoni", "In Nuova Guinea i ruoli di genere sono invertiti ovunque"], "correct": 0,
+     quiz=[{"q": "Margaret Mead confrontò tre popoli della Nuova Guinea nel libro «Sesso e temperamento». Qual era la tesi principale?", "options": ["Molti tratti «maschili» e «femminili» dipendono dalla cultura", "Uomini e donne hanno gli stessi identici ruoli in tutte le culture", "Il temperamento dipende soprattutto dagli ormoni", "In Nuova Guinea i ruoli di genere sono invertiti ovunque"], "correct": 0,
             "expl": "Mead sostenne che i temperamenti associati ai sessi variano molto tra società e quindi sono in gran parte appresi."},
            {"q": "Che differenza c'è tra sesso e genere?", "options": ["Il sesso è biologico, il genere riguarda ruoli sociali", "Il genere è biologico, il sesso è una costruzione sociale", "Sono due parole diverse per la stessa cosa", "Il sesso cambia da cultura a cultura, il genere no"], "correct": 0,
             "expl": "È la distinzione che si è sviluppata anche a partire da studi come quelli di Mead."}])
@@ -227,9 +227,9 @@ card(id="sacro-profano", name="Sacro e profano", aka="Émile Durkheim, 1912", ar
      uses=["Sociologia della religione", "Studi su sport e tifo", "Comunicazione politica", "Riti civili e memoria pubblica"],
      diagram="sacro-profano",
      source={"title": "Wikipedia – Le forme elementari della vita religiosa", "url": "https://it.wikipedia.org/wiki/Le_forme_elementari_della_vita_religiosa"},
-     quiz=[{"q": "Per Durkheim, che cosa rappresenta il totem?", "options": ["Il clan stesso, come una bandiera", "Un antenato preciso del clan", "Un dio della natura", "Una preda proibita"], "correct": 0,
+     quiz=[{"q": "Studiando il totemismo degli aborigeni australiani, che cosa rappresenta il totem secondo Durkheim?", "options": ["Il clan stesso, come una bandiera", "Un antenato preciso del clan", "Un dio della natura", "Una preda proibita"], "correct": 0,
             "expl": "Il totem è l'emblema del gruppo: venerandolo, il gruppo celebra se stesso."},
-           {"q": "Che cos'è l'effervescenza collettiva?", "options": ["L'energia intensa delle grandi cerimonie", "La calma che segue le grandi cerimonie collettive", "Uno stato di trance vissuto da un singolo sciamano", "La rivalità che nasce tra clan durante le feste"], "correct": 0,
+           {"q": "Nella teoria della religione di Durkheim, che cos'è l'«effervescenza collettiva»?", "options": ["L'energia intensa delle grandi cerimonie", "La calma che segue le grandi cerimonie collettive", "Uno stato di trance vissuto da un singolo sciamano", "La rivalità che nasce tra clan durante le feste"], "correct": 0,
             "expl": "È l'esperienza di una forza che sembra esterna e che per Durkheim nasce dal gruppo riunito."}])
 
 card(id="magia-scienza-religione", name="Magia, scienza e religione", aka="Frazer · Malinowski · Evans-Pritchard", area="antropologia", sub="antropologia-rito",
@@ -247,9 +247,9 @@ card(id="magia-scienza-religione", name="Magia, scienza e religione", aka="Fraze
      uses=["Studi sulla superstizione", "Sport e prestazione", "Medicina e placebo", "Comprendere altre culture"],
      diagram="magia",
      source={"title": "Wikipedia (inglese) – Magia (antropologia)", "url": "https://en.wikipedia.org/wiki/Magic_(supernatural)#Anthropological_and_sociological_theories"},
-     quiz=[{"q": "Dove usavano la magia i pescatori delle Trobriand, secondo Malinowski?", "options": ["In alto mare, dove la pesca era rischiosa", "Nella laguna, dove la pesca era facile e sicura", "In ogni tipo di pesca, senza distinzione", "Solo durante le feste che aprivano la stagione"], "correct": 0,
+     quiz=[{"q": "Malinowski osservò quando i pescatori delle isole Trobriand usavano la magia. Dove la usavano?", "options": ["In alto mare, dove la pesca era rischiosa", "Nella laguna, dove la pesca era facile e sicura", "In ogni tipo di pesca, senza distinzione", "Solo durante le feste che aprivano la stagione"], "correct": 0,
             "expl": "La magia compariva dove l'abilità tecnica non bastava a garantire sicurezza e risultato."},
-           {"q": "Che cosa spiega la stregoneria per gli Azande, nel caso del granaio?", "options": ["Perché il crollo ha colpito proprio quelle persone", "Perché le termiti avevano mangiato i pali del granaio", "Chi aveva costruito il granaio senza seguire le regole", "Perché il legno marcisce con il tempo e l'umidità"], "correct": 0,
+           {"q": "Per gli Azande dell'Africa centrale, se un granaio crolla e ferisce chi sta sotto, che cosa spiega la stregoneria?", "options": ["Perché il crollo ha colpito proprio quelle persone", "Perché le termiti avevano mangiato i pali del granaio", "Chi aveva costruito il granaio senza seguire le regole", "Perché il legno marcisce con il tempo e l'umidità"], "correct": 0,
             "expl": "Il «come» è chiaro anche agli Azande (le termiti); la stregoneria risponde al «perché proprio a loro»."}])
 
 # ---------------- Ondata 5 ----------------
@@ -268,9 +268,9 @@ card(id="cacciatori-raccoglitori", name="Cacciatori e raccoglitori", aka="il mod
      uses=["Archeologia e preistoria", "Salute e stili di vita", "Studi sull'uguaglianza"],
      diagram="cacciatori-raccoglitori",
      source={"title": "Wikipedia – Cacciatori-raccoglitori", "url": "https://it.wikipedia.org/wiki/Cacciatori-raccoglitori"},
-     quiz=[{"q": "Per quale parte della storia di Homo sapiens siamo stati cacciatori-raccoglitori?", "options": ["Oltre il 95%", "Per circa metà", "Per circa il 10%", "Solo all'inizio, per pochi secoli"], "correct": 0,
+     quiz=[{"q": "Per quale parte della storia della nostra specie siamo vissuti come cacciatori e raccoglitori?", "options": ["Oltre il 95%", "Per circa metà", "Per circa il 10%", "Solo all'inizio, per pochi secoli"], "correct": 0,
             "expl": "Circa 300 000 anni di sapiens contro poco più di 10 000 di agricoltura."},
-           {"q": "A che cosa serve la condivisione della carne?", "options": ["A proteggere tutti da una caccia andata male", "A mostrare chi è il cacciatore più abile", "A scegliere il capo che guiderà la banda", "A non sprecare la carne che si guasta"], "correct": 0,
+           {"q": "Nei gruppi di cacciatori e raccoglitori, a che cosa serve la condivisione della carne?", "options": ["A proteggere tutti da una caccia andata male", "A mostrare chi è il cacciatore più abile", "A scegliere il capo che guiderà la banda", "A non sprecare la carne che si guasta"], "correct": 0,
             "expl": "Chi oggi condivide riceverà domani: un'assicurazione basata sulla reciprocità."}])
 
 card(id="rivoluzione-neolitica", name="La rivoluzione neolitica", aka="da circa 12 000 anni fa", area="antropologia", sub="antropologia-sociale",
@@ -288,9 +288,9 @@ card(id="rivoluzione-neolitica", name="La rivoluzione neolitica", aka="da circa 
      uses=["Archeologia", "Storia dell'alimentazione", "Studi sulla disuguaglianza", "Origine delle malattie infettive"],
      diagram="rivoluzione-neolitica",
      source={"title": "Wikipedia – Rivoluzione neolitica", "url": "https://it.wikipedia.org/wiki/Rivoluzione_neolitica"},
-     quiz=[{"q": "Dove nacque per prima l'agricoltura, secondo le prove più antiche?", "options": ["Nella Mezzaluna fertile del Vicino Oriente", "Nella valle del Nilo in Egitto", "Nelle pianure della Cina settentrionale", "Nelle valli dell'Europa centrale"], "correct": 0,
+     quiz=[{"q": "Dove nacque per prima l'agricoltura, secondo le prove archeologiche più antiche?", "options": ["Nella Mezzaluna fertile del Vicino Oriente", "Nella valle del Nilo in Egitto", "Nelle pianure della Cina settentrionale", "Nelle valli dell'Europa centrale"], "correct": 0,
             "expl": "Le tracce più antiche vengono dal Vicino Oriente, ma l'agricoltura nacque indipendentemente anche in altre regioni."},
-           {"q": "Quale conseguenza ebbe l'agricoltura sulla salute nei primi millenni?", "options": ["La statura media calò e aumentarono le malattie", "La statura media salì grazie al cibo più abbondante", "Le malattie infettive diminuirono nei villaggi", "La dieta diventò più varia e più ricca di carne"], "correct": 0,
+           {"q": "Quale conseguenza ebbe il passaggio all'agricoltura sulla salute delle persone, nei primi millenni?", "options": ["La statura media calò e aumentarono le malattie", "La statura media salì grazie al cibo più abbondante", "Le malattie infettive diminuirono nei villaggi", "La dieta diventò più varia e più ricca di carne"], "correct": 0,
             "expl": "Dieta meno varia, lavoro duro e convivenza con animali e folle peggiorarono la salute di molti."}])
 
 card(id="puro-impuro", name="Puro e impuro", aka="Mary Douglas, «Purezza e pericolo», 1966", area="antropologia", sub="antropologia-rito",
@@ -308,9 +308,9 @@ card(id="puro-impuro", name="Puro e impuro", aka="Mary Douglas, «Purezza e peri
      uses=["Tabù alimentari", "Igiene e salute pubblica", "Studi su disgusto e pregiudizio", "Riti religiosi"],
      diagram="puro-impuro",
      source={"title": "Wikipedia – Mary Douglas", "url": "https://it.wikipedia.org/wiki/Mary_Douglas"},
-     quiz=[{"q": "Per Mary Douglas, che cos'è lo sporco?", "options": ["Materia fuori posto rispetto a un ordine", "Ciò che porta germi e malattie da cui difendersi", "Ciò che una religione vieta di toccare o mangiare", "Ciò che è vecchio, consumato o rotto"], "correct": 0,
+     quiz=[{"q": "Per l'antropologa Mary Douglas, che studiò le idee di purezza e impurità, che cos'è lo sporco?", "options": ["Materia fuori posto rispetto a un ordine", "Ciò che porta germi e malattie da cui difendersi", "Ciò che una religione vieta di toccare o mangiare", "Ciò che è vecchio, consumato o rotto"], "correct": 0,
             "expl": "Una cosa diventa «sporca» quando viola le categorie con cui una cultura ordina il mondo."},
-           {"q": "Perché il maiale è impuro nel Levitico, secondo Douglas?", "options": ["Perché ha lo zoccolo diviso ma non rumina", "Perché mangia di tutto, anche gli scarti degli altri", "Perché vive nel fango e porta malattie", "Perché era l'animale sacro dei popoli vicini"], "correct": 0,
+           {"q": "Nelle regole alimentari della Bibbia (Levitico) il maiale è impuro. Come lo spiega Mary Douglas?", "options": ["Perché ha lo zoccolo diviso ma non rumina", "Perché mangia di tutto, anche gli scarti degli altri", "Perché vive nel fango e porta malattie", "Perché era l'animale sacro dei popoli vicini"], "correct": 0,
             "expl": "Non corrisponde al modello tipico degli animali puri, che hanno entrambe le caratteristiche."}])
 
 # ---------------- Ondata 6 ----------------
@@ -329,9 +329,9 @@ card(id="nascita-antropologia", name="Nasce l'antropologia", aka="dall'evoluzion
      uses=["Capire la storia delle idee sulle differenze umane", "Riconoscere i pregiudizi evoluzionisti ancora in circolazione"],
      diagram="nascita-antropologia",
      source={"title": "Wikipedia – Antropologia culturale", "url": "https://it.wikipedia.org/wiki/Antropologia_culturale"},
-     quiz=[{"q": "Che cosa sosteneva l'evoluzionismo culturale dell'Ottocento?", "options": ["Che tutte le società passano per gli stessi stadi, fino al «civile»", "Che ogni cultura ha una storia propria e va capita nei suoi termini", "Che le culture si diffondono da pochi centri, copiandosi", "Che le società cambiano solo per contatto con l'Europa"], "correct": 0,
+     quiz=[{"q": "Che cosa sosteneva l'evoluzionismo culturale, la prima teoria dell'antropologia nell'Ottocento?", "options": ["Che tutte le società passano per gli stessi stadi, fino al «civile»", "Che ogni cultura ha una storia propria e va capita nei suoi termini", "Che le culture si diffondono da pochi centri, copiandosi", "Che le società cambiano solo per contatto con l'Europa"], "correct": 0,
             "expl": "Morgan e altri ordinavano le società su un'unica scala del progresso, con l'Europa in cima."},
-           {"q": "Che cosa cambiò con Malinowski?", "options": ["Il lavoro sul campo prolungato, nella lingua locale", "Lo studio comparato di miti raccolti da tutto il mondo", "L'uso di questionari inviati per posta ai missionari", "La misura dei crani per classificare i popoli"], "correct": 0,
+           {"q": "Che cosa cambiò nel metodo dell'antropologia con Malinowski, nel primo Novecento?", "options": ["Il lavoro sul campo prolungato, nella lingua locale", "Lo studio comparato di miti raccolti da tutto il mondo", "L'uso di questionari inviati per posta ai missionari", "La misura dei crani per classificare i popoli"], "correct": 0,
             "expl": "Vivere a lungo con le persone e partecipare alla loro vita divenne il metodo della disciplina."}])
 
 card(id="tecniche-corpo", name="Le tecniche del corpo", aka="Marcel Mauss, 1934", area="antropologia", sub="genere",
@@ -349,9 +349,9 @@ card(id="tecniche-corpo", name="Le tecniche del corpo", aka="Marcel Mauss, 1934"
      uses=["Sport e insegnamento dei movimenti", "Ergonomia", "Studi sul corpo e sul genere"],
      diagram="tecniche-corpo",
      source={"title": "Wikipedia (inglese) – Tecniche del corpo", "url": "https://en.wikipedia.org/wiki/Techniques_of_the_Body"},
-     quiz=[{"q": "Che cosa sono per Mauss le «tecniche del corpo»?", "options": ["Modi di usare il corpo appresi dalla propria società", "Movimenti istintivi e innati, uguali in tutti i popoli", "Esercizi di ginnastica insegnati a scuola", "Gesti rituali usati solo nelle cerimonie"], "correct": 0,
+     quiz=[{"q": "Che cosa sono le «tecniche del corpo» descritte da Mauss (camminare, nuotare, dormire…)?", "options": ["Modi di usare il corpo appresi dalla propria società", "Movimenti istintivi e innati, uguali in tutti i popoli", "Esercizi di ginnastica insegnati a scuola", "Gesti rituali usati solo nelle cerimonie"], "correct": 0,
             "expl": "Camminare, nuotare, dormire: gesti appresi che sembrano naturali."},
-           {"q": "Da dove avevano copiato la camminata le ragazze di Parigi, secondo Mauss?", "options": ["Dal cinema americano", "Dai soldati in marcia", "Dai romanzi d'amore", "Dalle riviste di moda francesi"], "correct": 0,
+           {"q": "Mauss notò che le ragazze di Parigi avevano cominciato a camminare in un modo nuovo. Da dove l'avevano copiato?", "options": ["Dal cinema americano", "Dai soldati in marcia", "Dai romanzi d'amore", "Dalle riviste di moda francesi"], "correct": 0,
             "expl": "Un esempio di imitazione di modelli prestigiosi."}])
 
 card(id="habitus", name="L'habitus", aka="Pierre Bourdieu, «La distinzione», 1979", area="antropologia", sub="antropologia-sociale",
@@ -369,9 +369,9 @@ card(id="habitus", name="L'habitus", aka="Pierre Bourdieu, «La distinzione», 1
      uses=["Sociologia dell'educazione", "Marketing e consumi", "Studi sulla mobilità sociale"],
      diagram="habitus",
      source={"title": "Wikipedia – Habitus (sociologia)", "url": "https://it.wikipedia.org/wiki/Habitus_(sociologia)"},
-     quiz=[{"q": "Che cos'è l'habitus per Bourdieu?", "options": ["Gusti e modi di fare presi dal proprio ambiente", "Un insieme di regole scritte di buona educazione", "Un istinto innato che porta a certe preferenze", "L'abito tradizionale che indica la classe sociale"], "correct": 0,
+     quiz=[{"q": "Che cos'è l'«habitus» nella teoria di Bourdieu?", "options": ["Gusti e modi di fare presi dal proprio ambiente", "Un insieme di regole scritte di buona educazione", "Un istinto innato che porta a certe preferenze", "L'abito tradizionale che indica la classe sociale"], "correct": 0,
             "expl": "Abitudini incorporate che sembrano naturali ma riflettono la propria storia sociale."},
-           {"q": "Che cos'è il «capitale culturale»?", "options": ["Titoli di studio, conoscenze e gusti", "Il denaro e le proprietà che si ereditano", "Le persone importanti che si conoscono", "Le opere d'arte possedute da una famiglia"], "correct": 0,
+           {"q": "Nella teoria di Bourdieu, che cos'è il «capitale culturale»?", "options": ["Titoli di studio, conoscenze e gusti", "Il denaro e le proprietà che si ereditano", "Le persone importanti che si conoscono", "Le opere d'arte possedute da una famiglia"], "correct": 0,
             "expl": "Accanto al capitale economico e sociale, è una risorsa che la scuola tende a premiare."}])
 
 card(id="descrizione-densa", name="La descrizione densa", aka="Clifford Geertz, 1973", area="antropologia", sub="teoria-metodo",
@@ -389,9 +389,9 @@ card(id="descrizione-densa", name="La descrizione densa", aka="Clifford Geertz, 
      uses=["Etnografia e ricerca qualitativa", "Ricerca sugli utenti (UX)", "Giornalismo narrativo"],
      diagram="descrizione-densa",
      source={"title": "Wikipedia (inglese) – Thick description", "url": "https://en.wikipedia.org/wiki/Thick_description"},
-     quiz=[{"q": "Che cosa distingue un tic da un occhiolino?", "options": ["Il significato condiviso del gesto", "Il movimento della palpebra", "La velocità con cui si chiude la palpebra", "Nulla"], "correct": 0,
+     quiz=[{"q": "Un tic all'occhio e un occhiolino sono lo stesso movimento. Che cosa li distingue, secondo l'idea di «descrizione densa» di Geertz?", "options": ["Il significato condiviso del gesto", "Il movimento della palpebra", "La velocità con cui si chiude la palpebra", "Nulla"], "correct": 0,
             "expl": "Il movimento è identico: cambia il significato, che si capisce solo conoscendo il codice."},
-           {"q": "Che cos'è la cultura per Geertz?", "options": ["Una rete di significati da interpretare", "Un elenco di oggetti, usanze e tecniche di un popolo", "Un insieme di istinti ereditati dagli antenati", "Un sistema di regole da seguire e trasmettere"], "correct": 0,
+           {"q": "Per l'antropologo Geertz, che cos'è la cultura?", "options": ["Una rete di significati da interpretare", "Un elenco di oggetti, usanze e tecniche di un popolo", "Un insieme di istinti ereditati dagli antenati", "Un sistema di regole da seguire e trasmettere"], "correct": 0,
             "expl": "Le persone vivono in reti di significato che l'antropologo cerca di leggere come un testo."}])
 
 card(id="colonialismo", name="Antropologia e colonialismo", aka="Talal Asad, 1973 · la svolta riflessiva", area="antropologia", sub="teoria-metodo",
@@ -409,9 +409,9 @@ card(id="colonialismo", name="Antropologia e colonialismo", aka="Talal Asad, 197
      uses=["Etica della ricerca", "Cooperazione internazionale", "Musei e restituzione degli oggetti"],
      diagram="colonialismo",
      source={"title": "Wikipedia (inglese) – Antropologia e colonialismo", "url": "https://en.wikipedia.org/wiki/Anthropology_and_colonialism"},
-     quiz=[{"q": "Perché i governi coloniali erano interessati all'antropologia?", "options": ["Per conoscere e amministrare meglio i popoli governati", "Per proteggere lingue e tradizioni locali dal rischio di scomparire", "Per raccogliere oggetti da esporre nei grandi musei europei", "Per dimostrare l'uguaglianza tra tutti i popoli"], "correct": 0,
+     quiz=[{"q": "Perché i governi coloniali erano interessati alle ricerche degli antropologi?", "options": ["Per conoscere e amministrare meglio i popoli governati", "Per proteggere lingue e tradizioni locali dal rischio di scomparire", "Per raccogliere oggetti da esporre nei grandi musei europei", "Per dimostrare l'uguaglianza tra tutti i popoli"], "correct": 0,
             "expl": "Conoscere istituzioni e capi locali era utile al governo, soprattutto con il «governo indiretto»."},
-           {"q": "Che cosa si intende per riflessività?", "options": ["Dichiarare la propria posizione di ricercatore", "Ripetere uno studio per verificarne i risultati", "Usare solo dati che si possono misurare con numeri", "Lasciare che siano gli studiati a scrivere i testi"], "correct": 0,
+           {"q": "Nella ricerca antropologica di oggi, che cosa si intende per «riflessività»?", "options": ["Dichiarare la propria posizione di ricercatore", "Ripetere uno studio per verificarne i risultati", "Usare solo dati che si possono misurare con numeri", "Lasciare che siano gli studiati a scrivere i testi"], "correct": 0,
             "expl": "Chi studia fa parte della ricerca: riconoscerlo rende il lavoro più onesto."}])
 
 # ---------------- Ondata 8 ----------------
@@ -430,9 +430,9 @@ card(id="economie", name="Reciprocità, redistribuzione, mercato", aka="Karl Pol
      uses=["Economia e politiche pubbliche", "Studi su cooperative e beni comuni", "Capire le economie informali"],
      diagram="economie",
      source={"title": "Wikipedia – Karl Polanyi", "url": "https://it.wikipedia.org/wiki/Karl_Polanyi"},
-     quiz=[{"q": "Che cosa caratterizza la redistribuzione?", "options": ["I beni vanno verso un centro e poi vengono ridistribuiti", "Ognuno dona a chi ha donato, in un legame che dura", "Si scambia a prezzi fissati da domanda e offerta", "Si baratta tra sconosciuti senza usare il denaro"], "correct": 0,
+     quiz=[{"q": "Tra i modi di far circolare i beni (reciprocità, redistribuzione, mercato), che cosa caratterizza la redistribuzione?", "options": ["I beni vanno verso un centro e poi vengono ridistribuiti", "Ognuno dona a chi ha donato, in un legame che dura", "Si scambia a prezzi fissati da domanda e offerta", "Si baratta tra sconosciuti senza usare il denaro"], "correct": 0,
             "expl": "Un capo, un tempio o lo Stato raccolgono e ridistribuiscono."},
-           {"q": "Che cosa intende Polanyi dicendo che l'economia era «incastonata»?", "options": ["Che era inseparabile da parentela, religione e politica", "Che usava gioielli e conchiglie preziose al posto della moneta", "Che era tutta organizzata dal mercato e dai prezzi", "Che seguiva regole uguali in ogni società"], "correct": 0,
+           {"q": "Lo storico Polanyi diceva che nelle società del passato l'economia era «incastonata». Che cosa intendeva?", "options": ["Che era inseparabile da parentela, religione e politica", "Che usava gioielli e conchiglie preziose al posto della moneta", "Che era tutta organizzata dal mercato e dai prezzi", "Che seguiva regole uguali in ogni società"], "correct": 0,
             "expl": "Lo scambio seguiva le regole dei legami sociali, non una logica separata."}])
 
 # ---------------- Ondata 9 ----------------
@@ -451,9 +451,9 @@ card(id="origine-linguaggio", name="Le origini del linguaggio", aka="gesti, pett
      uses=["Linguistica ed evoluzione", "Educazione dei bambini sordi", "Comunicazione tra specie"],
      diagram="origine-linguaggio",
      source={"title": "Wikipedia – Origine del linguaggio", "url": "https://it.wikipedia.org/wiki/Origine_del_linguaggio"},
-     quiz=[{"q": "Perché la lingua dei segni nicaraguense è importante?", "options": ["Perché mostra una lingua nuova nascere tra bambini", "Perché è la lingua dei segni più antica del mondo", "Perché è stata inventata da un gruppo di insegnanti", "Perché è uguale in tutto il Centro America"], "correct": 0,
+     quiz=[{"q": "Negli anni '80 in Nicaragua bambini sordi riuniti in una scuola crearono una lingua dei segni. Perché questo caso è importante?", "options": ["Perché mostra una lingua nuova nascere tra bambini", "Perché è la lingua dei segni più antica del mondo", "Perché è stata inventata da un gruppo di insegnanti", "Perché è uguale in tutto il Centro America"], "correct": 0,
             "expl": "Bambini sordi riuniti in una scuola crearono una lingua sempre più regolare."},
-           {"q": "Che cosa sostiene Dunbar?", "options": ["Che il linguaggio sostituisce lo spulciarsi tra compagni", "Che il linguaggio nasce per coordinare la caccia", "Che il linguaggio deriva dal canto degli uccelli", "Che il linguaggio è nato per contare i beni"], "correct": 0,
+           {"q": "Secondo l'antropologo Dunbar, da quale abitudine dei primati deriverebbe il linguaggio?", "options": ["Che il linguaggio sostituisce lo spulciarsi tra compagni", "Che il linguaggio nasce per coordinare la caccia", "Che il linguaggio deriva dal canto degli uccelli", "Che il linguaggio è nato per contare i beni"], "correct": 0,
             "expl": "Con la voce si mantengono molti legami insieme e si scambiano informazioni sociali."}])
 
 card(id="coevoluzione", name="Geni e cultura evolvono insieme", aka="coevoluzione gene-cultura · il latte", area="antropologia", sub="antropologia-biologica",
@@ -471,9 +471,9 @@ card(id="coevoluzione", name="Geni e cultura evolvono insieme", aka="coevoluzion
      uses=["Medicina e nutrizione", "Genetica delle popolazioni", "Studio dell'evoluzione umana recente"],
      diagram="coevoluzione",
      source={"title": "Wikipedia (inglese) – Persistenza della lattasi", "url": "https://en.wikipedia.org/wiki/Lactase_persistence"},
-     quiz=[{"q": "Perché la persistenza della lattasi si è diffusa in alcune popolazioni?", "options": ["Perché allevare animali da latte la rendeva vantaggiosa", "Perché il latte cambia direttamente il DNA di chi lo beve", "Perché nei climi freddi serve più calcio per le ossa", "Per caso, con la stessa frequenza in tutto il mondo"], "correct": 0,
+     quiz=[{"q": "Molti adulti europei digeriscono il latte, gran parte degli adulti del mondo no. Perché questa capacità si è diffusa in alcune popolazioni?", "options": ["Perché allevare animali da latte la rendeva vantaggiosa", "Perché il latte cambia direttamente il DNA di chi lo beve", "Perché nei climi freddi serve più calcio per le ossa", "Per caso, con la stessa frequenza in tutto il mondo"], "correct": 0,
             "expl": "Una pratica culturale ha creato un ambiente in cui quella variante era utile."},
-           {"q": "Che cosa mostra il caso dell'Africa orientale?", "options": ["Che varianti diverse hanno avuto lo stesso effetto", "Che la variante europea è arrivata lì con i commerci", "Che in Africa orientale il latte non si beve da adulti", "Che la selezione non c'entra con la dieta"], "correct": 0,
+           {"q": "Anche alcuni popoli di pastori dell'Africa orientale digeriscono il latte da adulti. Che cosa mostra il loro caso?", "options": ["Che varianti diverse hanno avuto lo stesso effetto", "Che la variante europea è arrivata lì con i commerci", "Che in Africa orientale il latte non si beve da adulti", "Che la selezione non c'entra con la dieta"], "correct": 0,
             "expl": "È un caso di evoluzione convergente."}])
 
 card(id="oralita-scrittura", name="Oralità e scrittura", aka="Parry e Lord · Goody · Ong", area="antropologia", sub="antropologia-linguistica",
@@ -491,9 +491,9 @@ card(id="oralita-scrittura", name="Oralità e scrittura", aka="Parry e Lord · G
      uses=["Storia della comunicazione", "Educazione e alfabetizzazione", "Studio delle tradizioni orali"],
      diagram="oralita-scrittura",
      source={"title": "Wikipedia – Oralità e scrittura", "url": "https://it.wikipedia.org/wiki/Oralit%C3%A0_e_scrittura"},
-     quiz=[{"q": "Come componevano i cantori epici studiati da Parry e Lord?", "options": ["Improvvisando con formule e ritmi ricorrenti", "Leggendo un libro", "Imparando a memoria parola per parola un testo scritto", "Senza musica"], "correct": 0,
+     quiz=[{"q": "Studiando i cantori epici della Jugoslavia, due studiosi capirono come potevano esistere poemi come quelli di Omero senza scrittura. Come componevano?", "options": ["Improvvisando con formule e ritmi ricorrenti", "Leggendo un libro", "Imparando a memoria parola per parola un testo scritto", "Senza musica"], "correct": 0,
             "expl": "Le formule rendevano possibile comporre e ricordare mentre si cantava."},
-           {"q": "Che cosa temeva Socrate nel «Fedro»?", "options": ["Che la scrittura indebolisse la memoria", "Che i libri togliessero il lavoro ai cantori", "Che pochi avrebbero imparato a leggere e scrivere", "Che la poesia perdesse la sua musica e il suo ritmo"], "correct": 0,
+           {"q": "Nel dialogo «Fedro» di Platone, Socrate esprime un timore sulla scrittura appena diffusa. Quale?", "options": ["Che la scrittura indebolisse la memoria", "Che i libri togliessero il lavoro ai cantori", "Che pochi avrebbero imparato a leggere e scrivere", "Che la poesia perdesse la sua musica e il suo ritmo"], "correct": 0,
             "expl": "Un timore che ritorna con molte nuove tecnologie."}])
 
 card(id="strutturalismo", name="Lo strutturalismo e il mito", aka="Claude Lévi-Strauss, 1949–1971", area="antropologia", sub="teoria-metodo",
@@ -511,9 +511,9 @@ card(id="strutturalismo", name="Lo strutturalismo e il mito", aka="Claude Lévi-
      uses=["Analisi dei miti e delle narrazioni", "Semiotica, pubblicità e brand", "Studio della cucina e dei simboli"],
      diagram="strutturalismo",
      source={"title": "Wikipedia – Claude Lévi-Strauss", "url": "https://it.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss"},
-     quiz=[{"q": "Che cosa cerca lo strutturalismo nei miti?", "options": ["Le opposizioni e le relazioni nascoste", "La data e il luogo in cui sono nati", "Il messaggio morale per chi ascolta", "Gli eventi storici che li hanno ispirati"], "correct": 0,
+     quiz=[{"q": "Che cosa cerca lo strutturalismo di Lévi-Strauss nei miti?", "options": ["Le opposizioni e le relazioni nascoste", "La data e il luogo in cui sono nati", "Il messaggio morale per chi ascolta", "Gli eventi storici che li hanno ispirati"], "correct": 0,
             "expl": "Il significato nasce dalle relazioni tra elementi, come in una lingua."},
-           {"q": "Che cosa rappresenta il passaggio dal crudo al cotto?", "options": ["Il passaggio dalla natura alla cultura", "La scoperta di una nuova tecnica", "Il passaggio dalla caccia all'allevamento", "La differenza tra cibo dei ricchi e dei poveri"], "correct": 0,
+           {"q": "Nell'analisi strutturale dei miti, che cosa rappresenta il passaggio dal crudo al cotto?", "options": ["Il passaggio dalla natura alla cultura", "La scoperta di una nuova tecnica", "Il passaggio dalla caccia all'allevamento", "La differenza tra cibo dei ricchi e dei poveri"], "correct": 0,
             "expl": "La cucina trasforma ciò che è naturale in qualcosa di culturale."}])
 
 card(id="forme-politiche", name="Bande, tribù, chefferie e stati", aka="Elman Service, 1962", area="antropologia", sub="antropologia-sociale",
@@ -531,9 +531,9 @@ card(id="forme-politiche", name="Bande, tribù, chefferie e stati", aka="Elman S
      uses=["Archeologia e storia", "Studio dei conflitti e della governance", "Organizzazioni che crescono"],
      diagram="forme-politiche",
      source={"title": "Wikipedia (inglese) – Elman Service", "url": "https://en.wikipedia.org/wiki/Elman_Service"},
-     quiz=[{"q": "Che cosa caratterizza il «grande uomo» delle tribù?", "options": ["Ha prestigio perché dona e organizza, ma non comanda", "Comanda perché ha ereditato il titolo da suo padre", "È scelto dallo Stato per riscuotere le tasse nel villaggio", "È il più ricco perché accumula e non dona mai"], "correct": 0,
+     quiz=[{"q": "Nelle società senza Stato della Melanesia, che cosa caratterizza il «grande uomo»?", "options": ["Ha prestigio perché dona e organizza, ma non comanda", "Comanda perché ha ereditato il titolo da suo padre", "È scelto dallo Stato per riscuotere le tasse nel villaggio", "È il più ricco perché accumula e non dona mai"], "correct": 0,
             "expl": "La sua influenza dipende dalla generosità e dal consenso."},
-           {"q": "Perché la classificazione di Service è criticata?", "options": ["Perché le società non seguono una scala obbligata", "Perché ha troppe categorie e troppo complicate per essere usata", "Perché non considera le società con lo Stato", "Perché si basa solo sui dati archeologici"], "correct": 0,
+           {"q": "Una classificazione delle società in bande, tribù, chefferie e Stati è stata molto criticata. Perché?", "options": ["Perché le società non seguono una scala obbligata", "Perché ha troppe categorie e troppo complicate per essere usata", "Perché non considera le società con lo Stato", "Perché si basa solo sui dati archeologici"], "correct": 0,
             "expl": "Molte società hanno avuto forme miste o sono tornate indietro."}])
 
 card(id="sciamanesimo", name="Lo sciamanesimo", aka="Eliade 1951 · l'efficacia simbolica di Lévi-Strauss", area="antropologia", sub="antropologia-rito",
@@ -551,9 +551,9 @@ card(id="sciamanesimo", name="Lo sciamanesimo", aka="Eliade 1951 · l'efficacia 
      uses=["Antropologia medica", "Studio delle religioni", "Dialogo tra medicina e culture locali"],
      diagram="sciamanesimo",
      source={"title": "Wikipedia – Sciamanesimo", "url": "https://it.wikipedia.org/wiki/Sciamanesimo"},
-     quiz=[{"q": "Da dove viene la parola «sciamano»?", "options": ["Dalla lingua degli Evenchi della Siberia", "Dal sanscrito dell'India antica", "Dalla lingua degli Inuit dell'Artico", "Dal mongolo, la lingua di Gengis Khan"], "correct": 0,
-            "expl": "Fu poi estesa dagli studiosi a figure simili in altre culture."},
-           {"q": "Che cosa intende Lévi-Strauss per «efficacia simbolica»?", "options": ["Una cura che dà un racconto ordinato al dolore", "Una cura basata su erbe medicinali e decotti", "Un inganno che funziona solo su chi ci crede", "La forza magica che sta nei simboli dipinti"], "correct": 0,
+     quiz=[{"q": "Nelle società in cui è presente, che cosa fa di solito uno sciamano?", "options": ["Entra in stati di trance per curare e mediare con gli spiriti", "Amministra la giustizia come un giudice", "Guida l'esercito durante le guerre", "Custodisce i libri sacri della comunità"], "correct": 0,
+            "expl": "Lo sciamano è un mediatore tra il mondo umano e quello degli spiriti; la parola viene dagli Evenchi della Siberia."},
+           {"q": "Lévi-Strauss analizzò il canto di uno sciamano che aiuta una donna in un parto difficile. Che cosa intende per «efficacia simbolica»?", "options": ["Una cura che dà un racconto ordinato al dolore", "Una cura basata su erbe medicinali e decotti", "Un inganno che funziona solo su chi ci crede", "La forza magica che sta nei simboli dipinti"], "correct": 0,
             "expl": "Il canto organizzava il dolore in una storia comprensibile."}])
 
 card(id="morte-lutto", name="Morte e lutto", aka="Robert Hertz, 1907 · i legami che continuano", area="antropologia", sub="antropologia-rito",
@@ -571,9 +571,9 @@ card(id="morte-lutto", name="Morte e lutto", aka="Robert Hertz, 1907 · i legami
      uses=["Cure palliative e accompagnamento", "Sostegno nel lutto", "Studio delle religioni"],
      diagram="morte-lutto",
      source={"title": "Wikipedia (inglese) – Robert Hertz", "url": "https://en.wikipedia.org/wiki/Robert_Hertz"},
-     quiz=[{"q": "Che cosa notò Hertz nelle doppie esequie?", "options": ["Che la morte è vista come un passaggio che dura nel tempo", "Che il defunto viene dimenticato dopo la prima sepoltura provvisoria", "Che la seconda cerimonia serve a correggere un errore", "Che i vivi non partecipano al passaggio del defunto"], "correct": 0,
+     quiz=[{"q": "In alcune società si fanno due funerali, a distanza di mesi o anni. Che cosa notò l'antropologo Hertz?", "options": ["Che la morte è vista come un passaggio che dura nel tempo", "Che il defunto viene dimenticato dopo la prima sepoltura provvisoria", "Che la seconda cerimonia serve a correggere un errore", "Che i vivi non partecipano al passaggio del defunto"], "correct": 0,
             "expl": "La seconda cerimonia chiudeva il passaggio del defunto e dei vivi."},
-           {"q": "Che cosa dicono le ricerche sulle «cinque fasi» del lutto?", "options": ["Che non sono tappe fisse né obbligate", "Che sono sempre in quell'ordine", "Che durano una settimana", "Che valgono solo per i bambini"], "correct": 0,
+           {"q": "Si dice spesso che il lutto attraversi «cinque fasi» (negazione, rabbia…). Che cosa dicono le ricerche?", "options": ["Che non sono tappe fisse né obbligate", "Che sono sempre in quell'ordine", "Che durano una settimana", "Che valgono solo per i bambini"], "correct": 0,
             "expl": "Ognuno attraversa il lutto in modo diverso."}])
 
 card(id="globalizzazione", name="Globalizzazione e culture", aka="Arjun Appadurai, 1996", area="antropologia", sub="antropologia-sociale",
@@ -591,9 +591,9 @@ card(id="globalizzazione", name="Globalizzazione e culture", aka="Arjun Appadura
      uses=["Migrazioni e politiche culturali", "Marketing internazionale", "Media e industria creativa"],
      diagram="globalizzazione",
      source={"title": "Wikipedia – Arjun Appadurai", "url": "https://it.wikipedia.org/wiki/Arjun_Appadurai"},
-     quiz=[{"q": "Che cosa sostiene Appadurai?", "options": ["Che i flussi globali vengono reinterpretati localmente", "Che il mondo finirà per avere un'unica cultura comune a tutti", "Che le culture locali resistono senza cambiare", "Che i flussi globali riguardano solo il denaro"], "correct": 0,
+     quiz=[{"q": "Che cosa sostiene l'antropologo Appadurai sulla globalizzazione?", "options": ["Che i flussi globali vengono reinterpretati localmente", "Che il mondo finirà per avere un'unica cultura comune a tutti", "Che le culture locali resistono senza cambiare", "Che i flussi globali riguardano solo il denaro"], "correct": 0,
             "expl": "Il risultato sono mescolanze, non uniformità."},
-           {"q": "Che cosa trovò lo studio sui McDonald's in Asia orientale?", "options": ["Che venivano usati in modi locali", "Che erano identici ai locali americani in tutto", "Che pochissimi ci andavano, per diffidenza", "Che vendevano solo riso"], "correct": 0,
+           {"q": "Uno studio osservò come venivano usati i McDonald's in Asia orientale. Che cosa trovò?", "options": ["Che venivano usati in modi locali", "Che erano identici ai locali americani in tutto", "Che pochissimi ci andavano, per diffidenza", "Che vendevano solo riso"], "correct": 0,
             "expl": "Un prodotto globale con significati locali."}])
 
 card(id="antropologia-digitale", name="Antropologia del digitale", aka="Boellstorff 2008 · Miller e «Why We Post», 2016", area="antropologia", sub="teoria-metodo",
@@ -611,9 +611,9 @@ card(id="antropologia-digitale", name="Antropologia del digitale", aka="Boellsto
      uses=["Ricerca sugli utenti e design (UX)", "Comunicazione e community", "Politiche sui media"],
      diagram="antropologia-digitale",
      source={"title": "Wikipedia (inglese) – Digital anthropology", "url": "https://en.wikipedia.org/wiki/Digital_anthropology"},
-     quiz=[{"q": "Che cosa scoprì il progetto «Why We Post»?", "options": ["Che le stesse piattaforme si usano in modi diversi", "Che le piattaforme sono usate allo stesso modo ovunque", "Che i social contano di più nei paesi più ricchi", "Che le persone pubblicano soprattutto per lavoro"], "correct": 0,
+     quiz=[{"q": "Un grande progetto etnografico confrontò l'uso dei social in nove paesi del mondo. Che cosa scoprì?", "options": ["Che le stesse piattaforme si usano in modi diversi", "Che le piattaforme sono usate allo stesso modo ovunque", "Che i social contano di più nei paesi più ricchi", "Che le persone pubblicano soprattutto per lavoro"], "correct": 0,
             "expl": "I significati dipendono dalle comunità, non solo dalla tecnologia."},
-           {"q": "Che cosa fece Tom Boellstorff?", "options": ["Un'etnografia vivendo a lungo in Second Life", "Inventò uno dei primi social network per studiarlo", "Studiò la storia dei primi computer", "Scrisse un manuale di programmazione"], "correct": 0,
+           {"q": "Come studiò un antropologo la vita nei mondi virtuali?", "options": ["Un'etnografia vivendo a lungo in Second Life", "Inventò uno dei primi social network per studiarlo", "Studiò la storia dei primi computer", "Scrisse un manuale di programmazione"], "correct": 0,
             "expl": "Osservazione partecipante con un proprio avatar."}])
 
 # ---------------- Ondata 12: emozioni ----------------
@@ -632,9 +632,9 @@ card(id="emozioni-culture", name="Emozioni di altre culture", aka="Briggs (1970)
      uses=["Comunicazione interculturale", "Psicoterapia con migranti", "Traduzione e letteratura"],
      diagram="emozioni-culture",
      source={"title": "Wikipedia (inglese) – Anthropology of emotions", "url": "https://en.wikipedia.org/wiki/Anthropology_of_emotion"},
-     quiz=[{"q": "Che cos'è il «fago» di Ifaluk?", "options": ["Compassione, amore e tristezza insieme", "Una rabbia giusta per una regola violata", "La paura degli spiriti degli antenati", "La vergogna di essere visti dagli altri"], "correct": 0,
+     quiz=[{"q": "Sull'atollo di Ifaluk esiste un'emozione chiamata «fago». Che cosa indica, e che cosa mostra sulle emozioni?", "options": ["Compassione, amore e tristezza insieme", "Una rabbia giusta per una regola violata", "La paura degli spiriti degli antenati", "La vergogna di essere visti dagli altri"], "correct": 0,
             "expl": "Si prova verso chi è in difficoltà o lontano."},
-           {"q": "Che cosa osservò Jean Briggs tra gli Inuit Utku?", "options": ["Che gli adulti quasi non mostravano la rabbia", "Che la rabbia era mostrata in pubblico spesso", "Che non avevano parole per le emozioni", "Che i bambini non piangevano mai"], "correct": 0,
+           {"q": "Vivendo con una famiglia inuit, l'antropologa Jean Briggs notò qualcosa sulla rabbia. Che cosa?", "options": ["Che gli adulti quasi non mostravano la rabbia", "Che la rabbia era mostrata in pubblico spesso", "Che non avevano parole per le emozioni", "Che i bambini non piangevano mai"], "correct": 0,
             "expl": "Il suo libro si intitola «Never in Anger»."}])
 
 card(id="vergogna-colpa", name="Vergogna e colpa", aka="Ruth Benedict (1946) · June Tangney", area="antropologia", sub="antropologia-psicologica",
@@ -652,9 +652,9 @@ card(id="vergogna-colpa", name="Vergogna e colpa", aka="Ruth Benedict (1946) · 
      uses=["Educazione", "Psicoterapia", "Mediazione e giustizia riparativa"],
      diagram="vergogna-colpa",
      source={"title": "Wikipedia – Il crisantemo e la spada", "url": "https://it.wikipedia.org/wiki/Il_crisantemo_e_la_spada"},
-     quiz=[{"q": "Secondo Tangney, a che cosa spinge di solito la colpa?", "options": ["A rimediare a ciò che si è fatto", "A nascondersi dagli altri per non essere visti", "A reagire con rabbia", "A dimenticare l'accaduto"], "correct": 0,
+     quiz=[{"q": "Secondo le ricerche psicologiche sulla differenza tra vergogna e colpa, a che cosa spinge di solito la colpa?", "options": ["A rimediare a ciò che si è fatto", "A nascondersi dagli altri per non essere visti", "A reagire con rabbia", "A dimenticare l'accaduto"], "correct": 0,
             "expl": "La colpa riguarda un'azione; la vergogna il sé intero."},
-           {"q": "Perché la tesi di Benedict è stata criticata?", "options": ["Contrapponeva le culture in modo troppo netto", "Non parlava affatto del Giappone", "Si basava su esperimenti di laboratorio", "Negava che esistesse la colpa"], "correct": 0,
+           {"q": "Ruth Benedict divise le culture in «culture della vergogna» (come il Giappone) e «culture della colpa». Perché la tesi è stata criticata?", "options": ["Contrapponeva le culture in modo troppo netto", "Non parlava affatto del Giappone", "Si basava su esperimenti di laboratorio", "Negava che esistesse la colpa"], "correct": 0,
             "expl": "Ogni società conosce entrambe le emozioni, e Benedict non poté fare ricerca sul campo."}])
 
 # ---------------- Ondata 13 ----------------
@@ -673,9 +673,9 @@ card(id="capro-espiatorio", name="Il capro espiatorio", aka="René Girard, «La 
      uses=["Capire persecuzioni e bullismo", "Studio delle religioni e dei miti", "Letteratura"],
      diagram="capro-espiatorio",
      source={"title": "Wikipedia – René Girard", "url": "https://it.wikipedia.org/wiki/Ren%C3%A9_Girard"},
-     quiz=[{"q": "Che cos'è il desiderio mimetico per Girard?", "options": ["Desiderare qualcosa perché lo desiderano gli altri", "Desiderare ciò che è raro e costoso, per distinguersi", "Il desiderio di imitare gli animali", "Il desiderio di essere diversi da tutti"], "correct": 0,
+     quiz=[{"q": "Nella teoria di René Girard, che cos'è il «desiderio mimetico»?", "options": ["Desiderare qualcosa perché lo desiderano gli altri", "Desiderare ciò che è raro e costoso, per distinguersi", "Il desiderio di imitare gli animali", "Il desiderio di essere diversi da tutti"], "correct": 0,
             "expl": "Desideriamo secondo un modello, e questo crea rivalità."},
-           {"q": "Che funzione ha il capro espiatorio nella teoria di Girard?", "options": ["Unire il gruppo e riportare la pace dopo una crisi", "Punire il vero colpevole di un delitto davanti a tutti", "Rappresentare gli antenati del gruppo", "Dare inizio a una guerra con i vicini"], "correct": 0,
+           {"q": "Nella teoria di Girard, che funzione ha il capro espiatorio in un gruppo in crisi?", "options": ["Unire il gruppo e riportare la pace dopo una crisi", "Punire il vero colpevole di un delitto davanti a tutti", "Rappresentare gli antenati del gruppo", "Dare inizio a una guerra con i vicini"], "correct": 0,
             "expl": "La violenza di tutti contro uno ristabilisce l'ordine."}])
 
 # ---------------- Ondata 14 ----------------
@@ -694,9 +694,9 @@ card(id="stigma", name="Lo stigma", aka="Erving Goffman, «Stigma» (1963)", are
      uses=["Campagne contro lo stigma", "Servizi di salute mentale", "Linguaggio nei media"],
      diagram="stigma",
      source={"title": "Wikipedia – Stigma (sociologia)", "url": "https://it.wikipedia.org/wiki/Stigma_(sociologia)"},
-     quiz=[{"q": "Che cos'è lo stigma interiorizzato?", "options": ["Credere agli stereotipi su di sé e vergognarsene", "Nascondere una malattia per proteggere gli altri", "Uno stigma che si vede sul corpo, come una cicatrice", "Il pregiudizio dei medici verso i pazienti"], "correct": 0,
+     quiz=[{"q": "Parlando dello stigma che colpisce chi ha un disturbo mentale, che cos'è lo stigma «interiorizzato»?", "options": ["Credere agli stereotipi su di sé e vergognarsene", "Nascondere una malattia per proteggere gli altri", "Uno stigma che si vede sul corpo, come una cicatrice", "Il pregiudizio dei medici verso i pazienti"], "correct": 0,
             "expl": "Spesso porta a rinunciare a cercare cure."},
-           {"q": "Che cosa ha fatto la legge 180 del 1978 in Italia?", "options": ["Ha chiuso gradualmente i manicomi", "Ha introdotto il DSM negli ospedali", "Ha vietato gli psicofarmaci", "Ha reso obbligatoria la psicoterapia"], "correct": 0,
+           {"q": "In Italia, che cosa ha fatto la legge 180 del 1978, detta legge Basaglia?", "options": ["Ha chiuso gradualmente i manicomi", "Ha introdotto il DSM negli ospedali", "Ha vietato gli psicofarmaci", "Ha reso obbligatoria la psicoterapia"], "correct": 0,
             "expl": "È nota come legge Basaglia."}])
 
 # ---------------- Ondata 15: identità e corpo ----------------
@@ -715,9 +715,9 @@ card(id="razza-costrutto", name="La razza è un costrutto sociale", aka="Lewonti
      uses=["Contrasto al razzismo", "Medicina e genetica", "Educazione"],
      diagram="razza-costrutto",
      source={"title": "Wikipedia – Razza (classificazione degli esseri umani)", "url": "https://it.wikipedia.org/wiki/Razza_umana"},
-     quiz=[{"q": "Dove si trova la maggior parte della variazione genetica umana?", "options": ["All'interno delle popolazioni", "Tra i grandi gruppi continentali", "Solo nel colore della pelle", "Tra uomini e donne"], "correct": 0,
+     quiz=[{"q": "Gli studi genetici sulle popolazioni umane mostrano dove si trova la maggior parte della variazione. Dove?", "options": ["All'interno delle popolazioni", "Tra i grandi gruppi continentali", "Solo nel colore della pelle", "Tra uomini e donne"], "correct": 0,
             "expl": "Circa l'85%, secondo Lewontin e gli studi successivi."},
-           {"q": "In quale regione la diversità genetica umana è massima?", "options": ["In Africa", "In Europa", "In Asia orientale", "Nelle Americhe"], "correct": 0,
+           {"q": "In quale regione del mondo la diversità genetica umana è massima, e perché conta?", "options": ["In Africa", "In Europa", "In Asia orientale", "Nelle Americhe"], "correct": 0,
             "expl": "Perché gli esseri umani moderni hanno vissuto lì più a lungo e da lì sono partiti."}])
 
 card(id="etnicita", name="Etnicità e confini", aka="Fredrik Barth, «Ethnic Groups and Boundaries» (1969)", area="antropologia", sub="antropologia-sociale",
@@ -735,9 +735,9 @@ card(id="etnicita", name="Etnicità e confini", aka="Fredrik Barth, «Ethnic Gro
      uses=["Studi sulle migrazioni", "Prevenzione dei conflitti", "Politiche multiculturali"],
      diagram="etnicita",
      source={"title": "Wikipedia – Etnicità", "url": "https://it.wikipedia.org/wiki/Etnicit%C3%A0"},
-     quiz=[{"q": "Che cosa definisce un gruppo etnico secondo Barth?", "options": ["Il confine tra «noi» e «loro»", "La somma completa delle sue usanze", "La discendenza biologica comune", "La lingua parlata in casa"], "correct": 0,
+     quiz=[{"q": "Secondo l'antropologo Fredrik Barth, che cosa definisce un gruppo etnico?", "options": ["Il confine tra «noi» e «loro»", "La somma completa delle sue usanze", "La discendenza biologica comune", "La lingua parlata in casa"], "correct": 0,
             "expl": "Bastano pochi segni per mantenere il confine."},
-           {"q": "Le usanze di un gruppo possono cambiare senza che il gruppo scompaia?", "options": ["Sì: il confine resta anche se le usanze cambiano", "No: se cambiano le usanze, il gruppo finisce per sparire", "Solo se cambia anche la lingua", "Solo nei gruppi molto piccoli"], "correct": 0,
+           {"q": "Le usanze di un gruppo etnico possono cambiare senza che il gruppo scompaia?", "options": ["Sì: il confine resta anche se le usanze cambiano", "No: se cambiano le usanze, il gruppo finisce per sparire", "Solo se cambia anche la lingua", "Solo nei gruppi molto piccoli"], "correct": 0,
             "expl": "Ciò che conta è il mantenimento della distinzione."}])
 
 card(id="nazione-immaginata", name="Comunità immaginate", aka="Benedict Anderson (1983)", area="antropologia", sub="antropologia-sociale",
@@ -755,9 +755,9 @@ card(id="nazione-immaginata", name="Comunità immaginate", aka="Benedict Anderso
      uses=["Storia contemporanea", "Studi sul nazionalismo", "Media e comunicazione"],
      diagram="nazione-immaginata",
      source={"title": "Wikipedia – Comunità immaginate", "url": "https://it.wikipedia.org/wiki/Comunit%C3%A0_immaginate"},
-     quiz=[{"q": "Perché Anderson chiama la nazione «immaginata»?", "options": ["I suoi membri non si conosceranno mai quasi tutti", "Perché è un'invenzione falsa e non esiste davvero", "Perché nasce da un sogno collettivo", "Perché esiste solo nei romanzi"], "correct": 0,
+     quiz=[{"q": "Lo storico Benedict Anderson chiama la nazione una «comunità immaginata». Perché?", "options": ["I suoi membri non si conosceranno mai quasi tutti", "Perché è un'invenzione falsa e non esiste davvero", "Perché nasce da un sogno collettivo", "Perché esiste solo nei romanzi"], "correct": 0,
             "expl": "Immaginata non significa falsa, ma costruita."},
-           {"q": "Quale strumento ebbe un ruolo centrale per Anderson?", "options": ["La stampa nelle lingue parlate", "La televisione", "Le carte geografiche medievali", "La musica popolare"], "correct": 0,
+           {"q": "Secondo Anderson, quale strumento ebbe un ruolo centrale nel far nascere il sentimento nazionale?", "options": ["La stampa nelle lingue parlate", "La televisione", "Le carte geografiche medievali", "La musica popolare"], "correct": 0,
             "expl": "Libri e giornali crearono pubblici che leggevano le stesse cose."}])
 
 card(id="famiglie-matrimonio", name="Famiglie e matrimoni", aka="dall'Ethnographic Atlas ai Na della Cina", area="antropologia", sub="antropologia-sociale",
@@ -775,9 +775,9 @@ card(id="famiglie-matrimonio", name="Famiglie e matrimoni", aka="dall'Ethnograph
      uses=["Diritto di famiglia", "Servizi sociali", "Comprendere famiglie migranti"],
      diagram="famiglie-matrimonio",
      source={"title": "Wikipedia – Matrimonio", "url": "https://it.wikipedia.org/wiki/Matrimonio"},
-     quiz=[{"q": "Come vivono le coppie tra i Na della Cina?", "options": ["Si fanno visita, ma ognuno resta con la famiglia della madre", "Vivono sempre con i genitori del marito, nella sua casa", "Un uomo sposa più sorelle insieme e vive nella loro casa", "Vivono in villaggi separati per sesso"], "correct": 0,
+     quiz=[{"q": "Tra i Na della Cina sudoccidentale non esiste il matrimonio come lo conosciamo. Come vivono le coppie?", "options": ["Si fanno visita, ma ognuno resta con la famiglia della madre", "Vivono sempre con i genitori del marito, nella sua casa", "Un uomo sposa più sorelle insieme e vive nella loro casa", "Vivono in villaggi separati per sesso"], "correct": 0,
             "expl": "I figli crescono con la madre e i suoi fratelli."},
-           {"q": "Dove si trova soprattutto la poliandria fraterna?", "options": ["Dove la terra è scarsa e va mantenuta unita", "Nelle grandi città industriali con molti immigrati", "Nelle società di cacciatori del deserto", "Dove ci sono più donne che uomini"], "correct": 0,
+           {"q": "La poliandria fraterna (più fratelli sposano la stessa moglie) si trova soprattutto dove?", "options": ["Dove la terra è scarsa e va mantenuta unita", "Nelle grandi città industriali con molti immigrati", "Nelle società di cacciatori del deserto", "Dove ci sono più donne che uomini"], "correct": 0,
             "expl": "Come tra i Nyinba del Nepal."}])
 
 card(id="cibo-cultura", name="Il cibo", aka="Marvin Harris contro Lévi-Strauss e Douglas", area="antropologia", sub="antropologia-sociale",
@@ -795,9 +795,9 @@ card(id="cibo-cultura", name="Il cibo", aka="Marvin Harris contro Lévi-Strauss 
      uses=["Nutrizione e salute pubblica", "Turismo e gastronomia", "Dialogo interculturale"],
      diagram="cibo-cultura",
      source={"title": "Wikipedia (inglese) – Antropologia dell'alimentazione", "url": "https://en.wikipedia.org/wiki/Anthropology_of_food"},
-     quiz=[{"q": "Come spiega Harris la vacca sacra in India?", "options": ["I bovini valgono più vivi: lavoro, latte, sterco", "È solo un simbolo religioso senza ragioni pratiche", "Le vacche indiane non sono commestibili per gli esseri umani", "È una regola imposta dai colonizzatori britannici"], "correct": 0,
+     quiz=[{"q": "In India la vacca è sacra e non si mangia. Come lo spiega l'antropologo materialista Marvin Harris?", "options": ["I bovini valgono più vivi: lavoro, latte, sterco", "È solo un simbolo religioso senza ragioni pratiche", "Le vacche indiane non sono commestibili per gli esseri umani", "È una regola imposta dai colonizzatori britannici"], "correct": 0,
             "expl": "Per Harris molte regole alimentari hanno ragioni ecologiche ed economiche."},
-           {"q": "Che cosa significa che un cibo è «buono da pensare»?", "options": ["Porta significati e segna categorie e confini", "È particolarmente nutriente", "Aiuta la concentrazione", "Si cucina in fretta"], "correct": 0,
+           {"q": "Lévi-Strauss scrisse che certi cibi sono «buoni da pensare», non solo da mangiare. Che cosa significa?", "options": ["Porta significati e segna categorie e confini", "È particolarmente nutriente", "Aiuta la concentrazione", "Si cucina in fretta"], "correct": 0,
             "expl": "È la prospettiva di Lévi-Strauss e Mary Douglas."}])
 
 card(id="corpo-segni", name="Il corpo come superficie sociale", aka="Terence Turner, «la pelle sociale» (1980)", area="antropologia", sub="genere",
@@ -815,9 +815,9 @@ card(id="corpo-segni", name="Il corpo come superficie sociale", aka="Terence Tur
      uses=["Studi sulla moda e sul corpo", "Musei e archeologia", "Comprendere riti e identità"],
      diagram="corpo-segni",
      source={"title": "Wikipedia – Modificazione corporea", "url": "https://it.wikipedia.org/wiki/Modificazione_corporea"},
-     quiz=[{"q": "Che cosa intende Turner con «pelle sociale»?", "options": ["La superficie del corpo come luogo di segni sociali", "La pelle che cambia colore con il sole, secondo la stagione", "Le malattie della pelle nelle società antiche e moderne", "Gli abiti usati solo nelle feste"], "correct": 0,
+     quiz=[{"q": "Parlando di tatuaggi, pitture e ornamenti, che cosa intende l'antropologo Terence Turner con «pelle sociale»?", "options": ["La superficie del corpo come luogo di segni sociali", "La pelle che cambia colore con il sole, secondo la stagione", "Le malattie della pelle nelle società antiche e moderne", "Gli abiti usati solo nelle feste"], "correct": 0,
             "expl": "Età, genere, stato e passaggi si scrivono sul corpo."},
-           {"q": "Perché i tatuaggi di Ötzi sono importanti?", "options": ["Mostrano che i tatuaggi esistevano già 5300 anni fa", "Sono i primi tatuaggi a colori conosciuti in Europa", "Rappresentano animali sacri", "Indicavano che era un capo"], "correct": 0,
+           {"q": "Ötzi, l'uomo dei ghiacci trovato sulle Alpi, ha decine di tatuaggi. Perché sono importanti?", "options": ["Mostrano che i tatuaggi esistevano già 5300 anni fa", "Sono i primi tatuaggi a colori conosciuti in Europa", "Rappresentano animali sacri", "Indicavano che era un capo"], "correct": 0,
             "expl": "Forse avevano uno scopo terapeutico."}])
 
 card(id="modelli-cultura", name="Modelli di cultura", aka="Ruth Benedict, «Modelli di cultura» (1934)", area="antropologia", sub="antropologia-psicologica",
@@ -835,9 +835,9 @@ card(id="modelli-cultura", name="Modelli di cultura", aka="Ruth Benedict, «Mode
      uses=["Storia dell'antropologia", "Riflettere su che cosa è «normale»", "Comunicazione interculturale"],
      diagram="modelli-cultura",
      source={"title": "Wikipedia – Ruth Benedict", "url": "https://it.wikipedia.org/wiki/Ruth_Benedict"},
-     quiz=[{"q": "Come descrisse Benedict i Kwakiutl?", "options": ["Dionisiaci, competitivi e amanti dell'eccesso", "Apollinei, misurati e moderati in ogni cosa", "Pacifici, cooperativi e senza alcuna gerarchia interna", "Diffidenti e solitari"], "correct": 0,
+     quiz=[{"q": "Nei «Modelli di cultura», Ruth Benedict descrisse ogni società con un carattere dominante. Come descrisse i Kwakiutl del Nord America?", "options": ["Dionisiaci, competitivi e amanti dell'eccesso", "Apollinei, misurati e moderati in ogni cosa", "Pacifici, cooperativi e senza alcuna gerarchia interna", "Diffidenti e solitari"], "correct": 0,
             "expl": "Pensava per esempio alle grandi feste del potlatch."},
-           {"q": "Qual è la critica principale ai «modelli di cultura»?", "options": ["Descrivevano le società in modo troppo omogeneo", "Non parlavano mai del relativismo culturale", "Usavano solo esperimenti di laboratorio e nessun lavoro sul campo", "Riguardavano solo l'Europa"], "correct": 0,
+           {"q": "Qual è la critica principale all'idea di descrivere ogni cultura con un «modello» o carattere unico?", "options": ["Descrivevano le società in modo troppo omogeneo", "Non parlavano mai del relativismo culturale", "Usavano solo esperimenti di laboratorio e nessun lavoro sul campo", "Riguardavano solo l'Europa"], "correct": 0,
             "expl": "Ogni società ha al suo interno molte differenze."}])
 
 card(id="mead-samoa", name="Margaret Mead a Samoa", aka="«L'adolescenza in Samoa» (1928) e la polemica con Freeman (1983)", area="antropologia", sub="antropologia-psicologica",
@@ -855,9 +855,9 @@ card(id="mead-samoa", name="Margaret Mead a Samoa", aka="«L'adolescenza in Samo
      uses=["Storia dell'antropologia", "Discussione su natura e cultura", "Metodo della ricerca sul campo"],
      diagram="mead-samoa",
      source={"title": "Wikipedia – Margaret Mead", "url": "https://it.wikipedia.org/wiki/Margaret_Mead"},
-     quiz=[{"q": "Quale domanda voleva verificare Mead a Samoa?", "options": ["Se le crisi dell'adolescenza sono universali o culturali", "Se i samoani parlavano ancora una lingua antica del Pacifico", "Se la poligamia era diffusa e accettata dai giovani", "Come si costruivano le canoe"], "correct": 0,
+     quiz=[{"q": "Margaret Mead andò a Samoa negli anni '20 per verificare un'idea sull'adolescenza. Quale domanda voleva verificare?", "options": ["Se le crisi dell'adolescenza sono universali o culturali", "Se i samoani parlavano ancora una lingua antica del Pacifico", "Se la poligamia era diffusa e accettata dai giovani", "Come si costruivano le canoe"], "correct": 0,
             "expl": "Un caso per mettere alla prova un'idea che si credeva biologica."},
-           {"q": "Che cosa sostenne Derek Freeman nel 1983?", "options": ["Che Mead aveva descritto Samoa in modo troppo idilliaco", "Che Mead non era mai stata davvero a Samoa e aveva inventato tutto", "Che a Samoa non esistevano adolescenti", "Che Mead aveva ragione su tutto"], "correct": 0,
+           {"q": "Nel 1983 l'antropologo Derek Freeman criticò il libro di Margaret Mead su Samoa. Che cosa sostenne?", "options": ["Che Mead aveva descritto Samoa in modo troppo idilliaco", "Che Mead non era mai stata davvero a Samoa e aveva inventato tutto", "Che a Samoa non esistevano adolescenti", "Che Mead aveva ragione su tutto"], "correct": 0,
             "expl": "La polemica continua ancora oggi."}])
 
 card(id="lingue-pericolo", name="Lingue in pericolo", aka="circa 7000 lingue nel mondo", area="antropologia", sub="antropologia-linguistica",
@@ -875,9 +875,9 @@ card(id="lingue-pericolo", name="Lingue in pericolo", aka="circa 7000 lingue nel
      uses=["Politiche linguistiche", "Scuola e bilinguismo", "Tutela del patrimonio culturale"],
      diagram="lingue-pericolo",
      source={"title": "Wikipedia – Lingua in pericolo", "url": "https://it.wikipedia.org/wiki/Lingua_in_pericolo"},
-     quiz=[{"q": "Qual è il segnale principale che una lingua è in pericolo?", "options": ["I genitori smettono di parlarla ai figli", "Non ha una grammatica scritta", "Ha meno di un milione di parlanti", "Non si usa su internet"], "correct": 0,
+     quiz=[{"q": "Delle circa 7000 lingue del mondo, molte rischiano di sparire. Qual è il segnale principale che una lingua è in pericolo?", "options": ["I genitori smettono di parlarla ai figli", "Non ha una grammatica scritta", "Ha meno di un milione di parlanti", "Non si usa su internet"], "correct": 0,
             "expl": "Senza trasmissione ai bambini, in poche generazioni sparisce."},
-           {"q": "Quale lingua è tornata a essere parlata dopo secoli di uso soprattutto scritto e religioso?", "options": ["L'ebraico", "Il latino", "Il sanscrito", "Il greco antico"], "correct": 0,
+           {"q": "Una lingua usata per secoli quasi solo per scrivere e pregare è tornata a essere parlata ogni giorno da milioni di persone. Quale?", "options": ["L'ebraico", "Il latino", "Il sanscrito", "Il greco antico"], "correct": 0,
             "expl": "Un esempio di rinascita linguistica riuscita."}])
 
 # ---------------- Ondata 16: potere, scambio, conflitto ----------------
@@ -896,9 +896,9 @@ card(id="debito", name="Il debito", aka="David Graeber, «Debito. I primi 5000 a
      uses=["Economia e storia della moneta", "Politiche sul debito", "Etica"],
      diagram="debito",
      source={"title": "Wikipedia – David Graeber", "url": "https://it.wikipedia.org/wiki/David_Graeber"},
-     quiz=[{"q": "Che cosa sostiene Graeber sul baratto?", "options": ["Non è mai stato la forma principale di scambio tra vicini", "È stato la prima forma di economia ovunque, prima della moneta", "È stato inventato dopo le monete d'oro", "Esiste solo nelle società moderne"], "correct": 0,
+     quiz=[{"q": "I manuali di economia raccontano che prima della moneta c'era il baratto. Che cosa sostiene l'antropologo Graeber?", "options": ["Non è mai stato la forma principale di scambio tra vicini", "È stato la prima forma di economia ovunque, prima della moneta", "È stato inventato dopo le monete d'oro", "Esiste solo nelle società moderne"], "correct": 0,
             "expl": "Gli etnografi non hanno trovato le «economie di baratto» dei manuali."},
-           {"q": "Che cosa facevano periodicamente i re mesopotamici?", "options": ["Cancellavano i debiti", "Coniavano nuove monete d'oro", "Vietavano il credito", "Raddoppiavano le tasse"], "correct": 0,
+           {"q": "Nell'antica Mesopotamia i debiti erano diffusi e pesanti. Che cosa facevano periodicamente i re?", "options": ["Cancellavano i debiti", "Coniavano nuove monete d'oro", "Vietavano il credito", "Raddoppiavano le tasse"], "correct": 0,
             "expl": "Per evitare che troppe persone finissero in schiavitù per debiti."}])
 
 card(id="resistenza", name="Le armi dei deboli", aka="James C. Scott (1985, 1990)", area="antropologia", sub="antropologia-sociale",
@@ -916,9 +916,9 @@ card(id="resistenza", name="Le armi dei deboli", aka="James C. Scott (1985, 1990
      uses=["Storia sociale", "Organizzazioni e lavoro", "Studi su potere e disuguaglianze"],
      diagram="resistenza",
      source={"title": "Wikipedia (inglese) – James C. Scott", "url": "https://en.wikipedia.org/wiki/James_C._Scott"},
-     quiz=[{"q": "Che cosa sono le «armi dei deboli» per Scott?", "options": ["Forme quotidiane e nascoste di resistenza", "Le armi usate nelle rivoluzioni contadine", "Le leggi pensate per proteggere i più poveri", "Gli scioperi generali organizzati dai sindacati"], "correct": 0,
+     quiz=[{"q": "L'antropologo James Scott studiò i contadini della Malesia. Che cosa sono per lui le «armi dei deboli»?", "options": ["Forme quotidiane e nascoste di resistenza", "Le armi usate nelle rivoluzioni contadine", "Le leggi pensate per proteggere i più poveri", "Gli scioperi generali organizzati dai sindacati"], "correct": 0,
             "expl": "Rallentare, fingere ignoranza, pettegolezzi, piccoli sabotaggi."},
-           {"q": "Che cos'è il «copione nascosto»?", "options": ["Ciò che i subordinati dicono tra loro, lontano dal potere", "Il regolamento segreto di un'azienda, non scritto", "Il piano segreto di una rivolta armata contro chi comanda", "Il discorso ufficiale dei potenti"], "correct": 0,
+           {"q": "Nella teoria della resistenza di James Scott, che cos'è il «copione nascosto»?", "options": ["Ciò che i subordinati dicono tra loro, lontano dal potere", "Il regolamento segreto di un'azienda, non scritto", "Il piano segreto di una rivolta armata contro chi comanda", "Il discorso ufficiale dei potenti"], "correct": 0,
             "expl": "Diverso da ciò che mostrano in pubblico."}])
 
 card(id="guerra-violenza", name="Guerra e violenza", aka="un dibattito tra Keeley, Chagnon, Fry e altri", area="antropologia", sub="antropologia-sociale",
@@ -936,9 +936,9 @@ card(id="guerra-violenza", name="Guerra e violenza", aka="un dibattito tra Keele
      uses=["Studi sulla pace e sui conflitti", "Archeologia", "Dibattito su natura umana e politica"],
      diagram="guerra-violenza",
      source={"title": "Wikipedia (inglese) – Origini della guerra", "url": "https://en.wikipedia.org/wiki/Prehistoric_warfare"},
-     quiz=[{"q": "Che cosa trovarono Fry e Söderberg nei cacciatori-raccoglitori nomadi?", "options": ["La maggior parte delle uccisioni nasceva da dispute personali", "Guerre continue e organizzate tra gruppi vicini", "Nessuna forma di violenza tra persone, né dentro né fuori dal gruppo", "Violenza rivolta solo contro gli animali da cacciare"], "correct": 0,
+     quiz=[{"q": "Uno studio sui gruppi di cacciatori-raccoglitori nomadi analizzò le cause delle uccisioni. Che cosa trovò?", "options": ["La maggior parte delle uccisioni nasceva da dispute personali", "Guerre continue e organizzate tra gruppi vicini", "Nessuna forma di violenza tra persone, né dentro né fuori dal gruppo", "Violenza rivolta solo contro gli animali da cacciare"], "correct": 0,
             "expl": "Pochi casi erano conflitti tra gruppi."},
-           {"q": "Quando diventano molto più frequenti i segni di guerra organizzata?", "options": ["Con agricoltura, fortezze e primi Stati", "Solo nel Novecento", "Prima della comparsa di Homo sapiens", "Con l'invenzione della scrittura in Grecia"], "correct": 0,
+           {"q": "Secondo l'archeologia, quando diventano molto più frequenti i segni di guerra organizzata tra gruppi?", "options": ["Con agricoltura, fortezze e primi Stati", "Solo nel Novecento", "Prima della comparsa di Homo sapiens", "Con l'invenzione della scrittura in Grecia"], "correct": 0,
             "expl": "Anche se la violenza tra gruppi era già presente prima."}])
 
 card(id="diritto-conflitti", name="Risolvere i conflitti", aka="antropologia del diritto · giustizia riparativa", area="antropologia", sub="antropologia-sociale",
@@ -956,9 +956,9 @@ card(id="diritto-conflitti", name="Risolvere i conflitti", aka="antropologia del
      uses=["Giustizia riparativa e mediazione", "Scuola e conflitti tra pari", "Cooperazione internazionale"],
      diagram="diritto-conflitti",
      source={"title": "Wikipedia – Giustizia riparativa", "url": "https://it.wikipedia.org/wiki/Giustizia_riparativa"},
-     quiz=[{"q": "Che cosa faceva il «capo dalla pelle di leopardo» tra i Nuer?", "options": ["Mediava un risarcimento per evitare la vendetta", "Giudicava e condannava i colpevoli", "Guidava la guerra contro i vicini", "Celebrava i matrimoni"], "correct": 0,
+     quiz=[{"q": "Tra i Nuer del Sudan, società senza Stato, un mediatore chiamato «capo dalla pelle di leopardo» interveniva dopo un omicidio. Che cosa faceva?", "options": ["Mediava un risarcimento per evitare la vendetta", "Giudicava e condannava i colpevoli", "Guidava la guerra contro i vicini", "Celebrava i matrimoni"], "correct": 0,
             "expl": "Non aveva potere di imporre, ma di mediare."},
-           {"q": "Che cosa cerca la giustizia riparativa?", "options": ["Riparare il danno coinvolgendo vittima, autore e comunità", "Punire più severamente i colpevoli, perché non ripetano il reato", "Sostituire del tutto i tribunali", "Evitare che le vittime parlino"], "correct": 0,
+           {"q": "Che cosa cerca la «giustizia riparativa», diversa da quella che si limita a punire?", "options": ["Riparare il danno coinvolgendo vittima, autore e comunità", "Punire più severamente i colpevoli, perché non ripetano il reato", "Sostituire del tutto i tribunali", "Evitare che le vittime parlino"], "correct": 0,
             "expl": "Affianca il processo penale, non lo sostituisce del tutto."}])
 
 card(id="lavoro-tempo", name="Lavoro e tempo", aka="E. P. Thompson (1967) · Max Weber (1905)", area="antropologia", sub="antropologia-sociale",
@@ -976,9 +976,9 @@ card(id="lavoro-tempo", name="Lavoro e tempo", aka="E. P. Thompson (1967) · Max
      uses=["Organizzazione del lavoro", "Storia sociale", "Equilibrio tra vita e lavoro"],
      diagram="lavoro-tempo",
      source={"title": "Wikipedia – E. P. Thompson", "url": "https://it.wikipedia.org/wiki/Edward_Palmer_Thompson"},
-     quiz=[{"q": "Che cosa intende Thompson per «tempo dei compiti»?", "options": ["Lavorare seguendo ciò che va fatto, non l'orologio", "Lavorare sempre otto ore al giorno", "Dividere il lavoro in compiti uguali", "Il tempo dedicato ai compiti di scuola"], "correct": 0,
+     quiz=[{"q": "Lo storico E. P. Thompson descrisse il lavoro prima delle fabbriche come «tempo dei compiti». Che cosa intendeva?", "options": ["Lavorare seguendo ciò che va fatto, non l'orologio", "Lavorare sempre otto ore al giorno", "Dividere il lavoro in compiti uguali", "Il tempo dedicato ai compiti di scuola"], "correct": 0,
             "expl": "Un ritmo irregolare, legato a stagioni e necessità."},
-           {"q": "A che cosa collegò Weber lo spirito del capitalismo?", "options": ["All'etica protestante", "Alla scoperta dell'America", "All'invenzione dell'orologio", "Al diritto romano"], "correct": 0,
+           {"q": "Il sociologo Max Weber collegò lo «spirito del capitalismo» a che cosa?", "options": ["All'etica protestante", "Alla scoperta dell'America", "All'invenzione dell'orologio", "Al diritto romano"], "correct": 0,
             "expl": "Lavoro metodico e risparmio come segni di salvezza."}])
 
 card(id="citta", name="La città", aka="Georg Simmel (1903) · la scuola di Chicago", area="antropologia", sub="antropologia-sociale",
@@ -996,9 +996,9 @@ card(id="citta", name="La città", aka="Georg Simmel (1903) · la scuola di Chic
      uses=["Urbanistica e design dei servizi", "Politiche per i quartieri", "Studi sulle migrazioni"],
      diagram="citta",
      source={"title": "Wikipedia – La metropoli e la vita dello spirito", "url": "https://it.wikipedia.org/wiki/Georg_Simmel"},
-     quiz=[{"q": "Che cos'è l'atteggiamento «blasé» per Simmel?", "options": ["Una riservata indifferenza per difendersi dagli stimoli", "L'entusiasmo continuo per tutte le novità della città", "La nostalgia per il villaggio di origine che rende tristi e chiusi", "La passione per la moda e per l'apparire"], "correct": 0,
+     quiz=[{"q": "Il sociologo Simmel descrisse l'atteggiamento «blasé» di chi vive nelle grandi città. Che cos'è?", "options": ["Una riservata indifferenza per difendersi dagli stimoli", "L'entusiasmo continuo per tutte le novità della città", "La nostalgia per il villaggio di origine che rende tristi e chiusi", "La passione per la moda e per l'apparire"], "correct": 0,
             "expl": "Un modo di proteggersi dal bombardamento di impressioni."},
-           {"q": "Con quale metodo la scuola di Chicago studiava la città?", "options": ["L'etnografia dei quartieri e dei gruppi", "Solo statistiche nazionali", "Esperimenti di laboratorio", "L'analisi dei romanzi"], "correct": 0,
+           {"q": "Con quale metodo la scuola di Chicago, all'inizio del Novecento, studiava la città?", "options": ["L'etnografia dei quartieri e dei gruppi", "Solo statistiche nazionali", "Esperimenti di laboratorio", "L'analisi dei romanzi"], "correct": 0,
             "expl": "La città come mosaico di mondi diversi."}])
 
 card(id="sviluppo-economico", name="Lo sviluppo", aka="Ferguson (1990) · Amartya Sen (1999)", area="antropologia", sub="antropologia-sociale",
@@ -1016,9 +1016,9 @@ card(id="sviluppo-economico", name="Lo sviluppo", aka="Ferguson (1990) · Amarty
      uses=["Cooperazione internazionale", "Politiche pubbliche", "Valutazione dei progetti"],
      diagram="sviluppo-economico",
      source={"title": "Wikipedia (inglese) – Antropologia dello sviluppo", "url": "https://en.wikipedia.org/wiki/Anthropology_of_development"},
-     quiz=[{"q": "Che cosa scoprì Ferguson in Lesotho?", "options": ["Il progetto fallì gli obiettivi ma rafforzò lo Stato", "Il progetto raddoppiò i raccolti", "Il progetto fu rifiutato da tutti", "Il progetto non fu mai avviato"], "correct": 0,
+     quiz=[{"q": "Un antropologo studiò un grande progetto di sviluppo in Lesotho. Che cosa scoprì?", "options": ["Il progetto fallì gli obiettivi ma rafforzò lo Stato", "Il progetto raddoppiò i raccolti", "Il progetto fu rifiutato da tutti", "Il progetto non fu mai avviato"], "correct": 0,
             "expl": "Lo chiamò «macchina antipolitica»."},
-           {"q": "Come propone di misurare lo sviluppo Amartya Sen?", "options": ["Con le capacità reali delle persone", "Solo con il reddito medio", "Con il numero di fabbriche", "Con la crescita delle città"], "correct": 0,
+           {"q": "Come propone di misurare lo sviluppo l'economista Amartya Sen?", "options": ["Con le capacità reali delle persone", "Solo con il reddito medio", "Con il numero di fabbriche", "Con la crescita delle città"], "correct": 0,
             "expl": "Salute, istruzione, libertà di scelta."}])
 
 # ---------------- Ondata 17: Italia, natura, religione ----------------
@@ -1037,9 +1037,9 @@ card(id="tarantismo", name="La terra del rimorso", aka="Ernesto de Martino nel S
      uses=["Antropologia italiana", "Antropologia medica", "Musica popolare e patrimonio"],
      diagram="tarantismo",
      source={"title": "Wikipedia – Tarantismo", "url": "https://it.wikipedia.org/wiki/Tarantismo"},
-     quiz=[{"q": "Come veniva curata la tarantata?", "options": ["Con giorni di musica e danza", "Con un antidoto al veleno del ragno", "Con l'isolamento in una stanza buia", "Con un pellegrinaggio a Roma"], "correct": 0,
+     quiz=[{"q": "Nel Salento, chi si credeva morso dalla taranta (la «tarantata») come veniva curata?", "options": ["Con giorni di musica e danza", "Con un antidoto al veleno del ragno", "Con l'isolamento in una stanza buia", "Con un pellegrinaggio a Roma"], "correct": 0,
             "expl": "Al ritmo della pizzica, finché il ragno «moriva»."},
-           {"q": "Come interpretò de Martino il tarantismo?", "options": ["Un sistema simbolico per dare forma a sofferenze e conflitti", "Una malattia causata solo dal veleno", "Una forma di follia collettiva", "Un'invenzione dei turisti"], "correct": 0,
+           {"q": "Come interpretò l'antropologo Ernesto de Martino il tarantismo pugliese?", "options": ["Un sistema simbolico per dare forma a sofferenze e conflitti", "Una malattia causata solo dal veleno", "Una forma di follia collettiva", "Un'invenzione dei turisti"], "correct": 0,
             "expl": "Il ragno non spiegava i sintomi; il rito dava forma alla crisi."}])
 
 card(id="crisi-presenza", name="La crisi della presenza", aka="Ernesto de Martino, «Morte e pianto rituale» (1958), «Sud e magia» (1959)", area="antropologia", sub="antropologia-rito",
@@ -1057,9 +1057,9 @@ card(id="crisi-presenza", name="La crisi della presenza", aka="Ernesto de Martin
      uses=["Antropologia italiana", "Accompagnamento nel lutto", "Studio del folklore"],
      diagram="crisi-presenza",
      source={"title": "Wikipedia – Ernesto de Martino", "url": "https://it.wikipedia.org/wiki/Ernesto_de_Martino"},
-     quiz=[{"q": "Che cos'è la «crisi della presenza» per de Martino?", "options": ["Il rischio di non riuscire più a esserci e ad agire", "L'assenza fisica di una persona", "Una malattia del cervello", "Il calo della popolazione nei paesi"], "correct": 0,
+     quiz=[{"q": "Che cos'è la «crisi della presenza» per l'antropologo Ernesto de Martino?", "options": ["Il rischio di non riuscire più a esserci e ad agire", "L'assenza fisica di una persona", "Una malattia del cervello", "Il calo della popolazione nei paesi"], "correct": 0,
             "expl": "Accade nei momenti critici come il lutto."},
-           {"q": "A che cosa serviva il pianto rituale lucano?", "options": ["A esprimere il dolore dentro una forma che proteggeva", "A dimenticare in fretta il defunto e tornare al lavoro", "A mostrare la ricchezza della famiglia", "A chiedere un'eredità"], "correct": 0,
+           {"q": "Nella Lucania studiata da de Martino, a che cosa serviva il pianto rituale ai funerali?", "options": ["A esprimere il dolore dentro una forma che proteggeva", "A dimenticare in fretta il defunto e tornare al lavoro", "A mostrare la ricchezza della famiglia", "A chiedere un'eredità"], "correct": 0,
             "expl": "Il dolore non veniva negato, ma trasformato."}])
 
 card(id="animismo", name="L'animismo", aka="da Tylor (1871) al «nuovo animismo»", area="antropologia", sub="antropologia-rito",
@@ -1077,9 +1077,9 @@ card(id="animismo", name="L'animismo", aka="da Tylor (1871) al «nuovo animismo�
      uses=["Studio delle religioni", "Ecologia e diritti della natura", "Dialogo con popoli indigeni"],
      diagram="animismo",
      source={"title": "Wikipedia – Animismo", "url": "https://it.wikipedia.org/wiki/Animismo"},
-     quiz=[{"q": "Come vedeva Tylor l'animismo?", "options": ["Come la religione più antica, nata da un errore", "Come la religione più evoluta, arrivata per ultima", "Come una prima forma di scienza naturale", "Come una forma di arte"], "correct": 0,
+     quiz=[{"q": "Come vedeva l'animismo l'antropologo ottocentesco Tylor?", "options": ["Come la religione più antica, nata da un errore", "Come la religione più evoluta, arrivata per ultima", "Come una prima forma di scienza naturale", "Come una forma di arte"], "correct": 0,
             "expl": "Una visione evoluzionista oggi abbandonata."},
-           {"q": "Che cosa sottolinea il «nuovo animismo»?", "options": ["Le relazioni con persone non umane", "La credenza che ogni cosa abbia un'anima uguale", "L'errore di chi crede negli spiriti", "La superiorità della scienza"], "correct": 0,
+           {"q": "Che cosa sottolinea il «nuovo animismo» degli antropologi di oggi?", "options": ["Le relazioni con persone non umane", "La credenza che ogni cosa abbia un'anima uguale", "L'errore di chi crede negli spiriti", "La superiorità della scienza"], "correct": 0,
             "expl": "Conta la relazione, non una teoria generale sulle anime."}])
 
 card(id="religione-geertz", name="Che cos'è una religione", aka="Clifford Geertz (1966) · Talal Asad (1993) · scienza cognitiva della religione", area="antropologia", sub="antropologia-rito",
@@ -1097,9 +1097,9 @@ card(id="religione-geertz", name="Che cos'è una religione", aka="Clifford Geert
      uses=["Studio delle religioni", "Dialogo interreligioso", "Sociologia e politica"],
      diagram="religione-geertz",
      source={"title": "Wikipedia – Antropologia della religione", "url": "https://it.wikipedia.org/wiki/Antropologia_della_religione"},
-     quiz=[{"q": "Che cosa critica Asad nella definizione di Geertz?", "options": ["Mette al centro le credenze, trascurando pratiche e istituzioni", "Parla troppo di potere, di politica e di conflitti tra gruppi", "Ignora i simboli religiosi e guarda solo alle istituzioni della Chiesa", "Vale solo per le religioni orientali"], "correct": 0,
+     quiz=[{"q": "Geertz definì la religione come un sistema di simboli e credenze. Che cosa critica l'antropologo Talal Asad in questa definizione?", "options": ["Mette al centro le credenze, trascurando pratiche e istituzioni", "Parla troppo di potere, di politica e di conflitti tra gruppi", "Ignora i simboli religiosi e guarda solo alle istituzioni della Chiesa", "Vale solo per le religioni orientali"], "correct": 0,
             "expl": "Per Asad la definizione riflette un modello cristiano protestante."},
-           {"q": "Perché per Boyer le idee religiose si diffondono facilmente?", "options": ["Sfruttano capacità mentali comuni", "Sono imposte dai governi attraverso la scuola", "Sono sempre le più logiche e coerenti", "Sono le più semplici da capire"], "correct": 0,
+           {"q": "Secondo l'antropologo cognitivo Pascal Boyer, perché le idee religiose si diffondono facilmente?", "options": ["Sfruttano capacità mentali comuni", "Sono imposte dai governi attraverso la scuola", "Sono sempre le più logiche e coerenti", "Sono le più semplici da capire"], "correct": 0,
             "expl": "Per esempio la tendenza a vedere intenzioni ovunque."}])
 
 card(id="festa-carnevale", name="La festa e il carnevale", aka="Bachtin (1965) · Gluckman (1954) · Turner", area="antropologia", sub="antropologia-rito",
@@ -1117,9 +1117,9 @@ card(id="festa-carnevale", name="La festa e il carnevale", aka="Bachtin (1965) �
      uses=["Studio delle tradizioni popolari", "Turismo culturale", "Comprendere la satira"],
      diagram="festa-carnevale",
      source={"title": "Wikipedia – Carnevalesco", "url": "https://it.wikipedia.org/wiki/Carnevalesco"},
-     quiz=[{"q": "Che cosa sosteneva Gluckman sui «riti di ribellione»?", "options": ["Mettere in scena il conflitto aiuta a mantenere l'ordine", "Portavano sempre a vere rivoluzioni contro i re", "Erano solo un divertimento senza alcun effetto sulla società", "Servivano a scegliere un nuovo re per l'anno"], "correct": 0,
+     quiz=[{"q": "L'antropologo Gluckman studiò feste in cui per qualche giorno si derideva il re. Che cosa sosteneva su questi «riti di ribellione»?", "options": ["Mettere in scena il conflitto aiuta a mantenere l'ordine", "Portavano sempre a vere rivoluzioni contro i re", "Erano solo un divertimento senza alcun effetto sulla società", "Servivano a scegliere un nuovo re per l'anno"], "correct": 0,
             "expl": "Una sorta di valvola di sicurezza."},
-           {"q": "Che cosa vedeva Bachtin nel carnevale medievale?", "options": ["Una seconda vita del popolo, fatta di riso e abbondanza", "Una festa religiosa molto severa, fatta di digiuni e preghiere", "Una cerimonia riservata ai nobili", "Un mercato di animali"], "correct": 0,
+           {"q": "Che cosa vedeva il filosofo russo Bachtin nel carnevale medievale?", "options": ["Una seconda vita del popolo, fatta di riso e abbondanza", "Una festa religiosa molto severa, fatta di digiuni e preghiere", "Una cerimonia riservata ai nobili", "Un mercato di animali"], "correct": 0,
             "expl": "Il riso mostrava la relatività di ogni potere."}])
 
 card(id="primatologia", name="Le culture delle scimmie", aka="Jane Goodall (1960) · Frans de Waal", area="antropologia", sub="antropologia-biologica",
@@ -1137,9 +1137,9 @@ card(id="primatologia", name="Le culture delle scimmie", aka="Jane Goodall (1960
      uses=["Biologia e conservazione", "Origini della cultura", "Etica animale"],
      diagram="primatologia",
      source={"title": "Wikipedia – Jane Goodall", "url": "https://it.wikipedia.org/wiki/Jane_Goodall"},
-     quiz=[{"q": "Che cosa osservò Goodall nel 1960?", "options": ["Uno scimpanzé che preparava e usava strumenti", "Uno scimpanzé che parlava con i gesti", "Uno scimpanzé che coltivava piante", "Uno scimpanzé che contava"], "correct": 0,
+     quiz=[{"q": "Che cosa osservò Jane Goodall in Tanzania nel 1960, cambiando l'idea di che cosa distingue l'essere umano?", "options": ["Uno scimpanzé che preparava e usava strumenti", "Uno scimpanzé che parlava con i gesti", "Uno scimpanzé che coltivava piante", "Uno scimpanzé che contava"], "correct": 0,
             "expl": "Steli d'erba per pescare termiti."},
-           {"q": "In che cosa la cultura umana è diversa da quella degli scimpanzé?", "options": ["È cumulativa: ogni generazione aggiunge qualcosa", "È l'unica che si trasmette socialmente da una generazione all'altra", "È l'unica che usa strumenti per procurarsi il cibo", "Non ha differenze tra un gruppo e l'altro"], "correct": 0,
+           {"q": "Anche gli scimpanzé hanno tradizioni locali. In che cosa la cultura umana è diversa?", "options": ["È cumulativa: ogni generazione aggiunge qualcosa", "È l'unica che si trasmette socialmente da una generazione all'altra", "È l'unica che usa strumenti per procurarsi il cibo", "Non ha differenze tra un gruppo e l'altro"], "correct": 0,
             "expl": "Linguaggio e insegnamento la fanno crescere."}])
 
 card(id="ontologie", name="Quattro modi di abitare il mondo", aka="Philippe Descola, «Oltre natura e cultura» (2005)", area="antropologia", sub="teoria-metodo",
@@ -1157,9 +1157,9 @@ card(id="ontologie", name="Quattro modi di abitare il mondo", aka="Philippe Desc
      uses=["Antropologia comparata", "Ecologia e filosofia dell'ambiente", "Dialogo con popoli indigeni"],
      diagram="ontologie",
      source={"title": "Wikipedia – Philippe Descola", "url": "https://it.wikipedia.org/wiki/Philippe_Descola"},
-     quiz=[{"q": "Che cosa caratterizza il naturalismo secondo Descola?", "options": ["Stessa fisicità per tutti, interiorità solo umana", "Stessa interiorità per tutti, corpi diversi", "Tutto è diverso ma collegato da corrispondenze", "Umani e animali discendono dallo stesso antenato del clan"], "correct": 0,
+     quiz=[{"q": "L'antropologo Descola distingue quattro modi di vedere il rapporto tra umani e altri esseri. Che cosa caratterizza il «naturalismo» dell'Occidente moderno?", "options": ["Stessa fisicità per tutti, interiorità solo umana", "Stessa interiorità per tutti, corpi diversi", "Tutto è diverso ma collegato da corrispondenze", "Umani e animali discendono dallo stesso antenato del clan"], "correct": 0,
             "expl": "È l'ontologia della scienza moderna occidentale."},
-           {"q": "Che cosa caratterizza l'animismo?", "options": ["Interiorità simile alla nostra, corpi diversi", "Nessuna interiorità per i non umani, solo corpi", "Le stesse leggi fisiche per tutti", "Corrispondenze tra cielo e terra"], "correct": 0,
+           {"q": "Nella classificazione di Descola, che cosa caratterizza l'«animismo» (per esempio degli Achuar dell'Amazzonia)?", "options": ["Interiorità simile alla nostra, corpi diversi", "Nessuna interiorità per i non umani, solo corpi", "Le stesse leggi fisiche per tutti", "Corrispondenze tra cielo e terra"], "correct": 0,
             "expl": "Piante e animali sono persone con corpi diversi."}])
 
 card(id="musica-culture", name="La musica", aka="John Blacking (1973) · Mehr e colleghi (2019)", area="antropologia", sub="antropologia-linguistica",
@@ -1177,9 +1177,9 @@ card(id="musica-culture", name="La musica", aka="John Blacking (1973) · Mehr e 
      uses=["Educazione musicale", "Musicoterapia", "Patrimonio culturale"],
      diagram="musica-culture",
      source={"title": "Wikipedia – Etnomusicologia", "url": "https://it.wikipedia.org/wiki/Etnomusicologia"},
-     quiz=[{"q": "Che cosa trovò lo studio su 315 società?", "options": ["La musica era presente in tutte", "La musica mancava in molte società piccole", "La musica era uguale ovunque", "La musica serviva solo nelle feste"], "correct": 0,
+     quiz=[{"q": "Uno studio comparò registrazioni ed etnografie di 315 società di tutto il mondo. Che cosa trovò sulla musica?", "options": ["La musica era presente in tutte", "La musica mancava in molte società piccole", "La musica era uguale ovunque", "La musica serviva solo nelle feste"], "correct": 0,
             "expl": "Legata a danza, cura dei bambini, guarigione, amore, lutto."},
-           {"q": "Che cosa sosteneva Blacking?", "options": ["La musicalità è una capacità umana di base", "Solo pochi talenti naturali sanno fare davvero musica", "La musica nasce con la scrittura delle note", "La musica è identica in tutte le culture umane"], "correct": 0,
+           {"q": "Che cosa sosteneva l'etnomusicologo John Blacking sulla musicalità?", "options": ["La musicalità è una capacità umana di base", "Solo pochi talenti naturali sanno fare davvero musica", "La musica nasce con la scrittura delle note", "La musica è identica in tutte le culture umane"], "correct": 0,
             "expl": "La divisione tra musicisti e ascoltatori è una scelta culturale."}])
 
 card(id="antropocene", name="L'Antropocene", aka="Crutzen e Stoermer (2000) · Anna Tsing (2015)", area="antropologia", sub="antropologia-biologica",
@@ -1197,9 +1197,9 @@ card(id="antropocene", name="L'Antropocene", aka="Crutzen e Stoermer (2000) · A
      uses=["Educazione ambientale", "Politiche sul clima", "Nuove ricerche interdisciplinari"],
      diagram="antropocene",
      source={"title": "Wikipedia – Antropocene", "url": "https://it.wikipedia.org/wiki/Antropocene"},
-     quiz=[{"q": "Che cosa decisero i geologi nel 2024 sull'Antropocene?", "options": ["Respinsero l'introduzione formale come nuova epoca", "Lo adottarono come nuova epoca iniziata nel 1950", "Lo fecero iniziare con il Neolitico e l'agricoltura, 10 000 anni fa", "Lo eliminarono anche come concetto"], "correct": 0,
+     quiz=[{"q": "Si discute se chiamare «Antropocene» l'epoca in cui gli umani sono diventati una forza geologica. Che cosa decisero i geologi nel 2024?", "options": ["Respinsero l'introduzione formale come nuova epoca", "Lo adottarono come nuova epoca iniziata nel 1950", "Lo fecero iniziare con il Neolitico e l'agricoltura, 10 000 anni fa", "Lo eliminarono anche come concetto"], "correct": 0,
             "expl": "La parola resta molto usata come concetto."},
-           {"q": "Che cosa studia Anna Tsing con il fungo matsutake?", "options": ["Come la vita continua in ambienti trasformati dagli umani", "Le proprietà mediche dei funghi e il loro uso nelle cure", "La cucina giapponese tradizionale e i suoi ingredienti più rari e costosi", "La genetica dei funghi velenosi"], "correct": 0,
+           {"q": "Che cosa studia l'antropologa Anna Tsing seguendo il fungo matsutake, che cresce nelle foreste disturbate dall'uomo?", "options": ["Come la vita continua in ambienti trasformati dagli umani", "Le proprietà mediche dei funghi e il loro uso nelle cure", "La cucina giapponese tradizionale e i suoi ingredienti più rari e costosi", "La genetica dei funghi velenosi"], "correct": 0,
             "expl": "Specie, mercati e persone intrecciati nelle rovine."}])
 
 # ---------------- Ondata 21: antropologia di oggi ----------------
@@ -1218,9 +1218,9 @@ card(id="antropologia-medica", name="Malattia, cultura e cura", aka="antropologi
      uses=["Professioni sanitarie", "Medicina in contesti multiculturali", "Capire le scelte di cura"],
      diagram="antropologia-medica",
      source={"title": "Wikipedia – Antropologia medica", "url": "https://it.wikipedia.org/wiki/Antropologia_medica"},
-     quiz=[{"q": "Che cosa indica «illness» nella distinzione di Kleinman?", "options": ["La malattia come esperienza vissuta", "La malattia come la misurano gli esami del medico", "Il ruolo sociale del malato nella comunità", "Una malattia contagiosa che si diffonde"], "correct": 0,
+     quiz=[{"q": "In antropologia medica (Kleinman) si distinguono disease, illness e sickness. Che cosa indica «illness»?", "options": ["La malattia come esperienza vissuta", "La malattia come la misurano gli esami del medico", "Il ruolo sociale del malato nella comunità", "Una malattia contagiosa che si diffonde"], "correct": 0,
             "expl": "«Disease» è il punto di vista biomedico, «sickness» quello sociale."},
-           {"q": "Che cos'è il pluralismo medico?", "options": ["Usare insieme più sistemi di cura", "Avere più medici nello stesso ospedale", "Curare più malattie insieme", "Prendere molti farmaci"], "correct": 0,
+           {"q": "In antropologia medica, che cos'è il «pluralismo medico»?", "options": ["Usare insieme più sistemi di cura", "Avere più medici nello stesso ospedale", "Curare più malattie insieme", "Prendere molti farmaci"], "correct": 0,
             "expl": "Biomedicina, rimedi tradizionali, religione, guaritori."}])
 
 card(id="migrazioni", name="Le migrazioni", aka="transnazionalismo · Abdelmalek Sayad, «La doppia assenza» (1999)", area="antropologia", sub="antropologia-sociale",
@@ -1238,9 +1238,9 @@ card(id="migrazioni", name="Le migrazioni", aka="transnazionalismo · Abdelmalek
      uses=["Accoglienza e servizi sociali", "Scuola multiculturale", "Leggere il dibattito pubblico"],
      diagram="migrazioni",
      source={"title": "Wikipedia (inglese) – Transnationalism", "url": "https://en.wikipedia.org/wiki/Transnationalism"},
-     quiz=[{"q": "Che cosa descrive il «transnazionalismo»?", "options": ["Vite legate a due paesi insieme", "La fine delle frontiere", "Il ritorno definitivo al paese", "La nascita di una nuova nazione"], "correct": 0,
+     quiz=[{"q": "Negli studi sulle migrazioni, che cosa descrive il «transnazionalismo»?", "options": ["Vite legate a due paesi insieme", "La fine delle frontiere", "Il ritorno definitivo al paese", "La nascita di una nuova nazione"], "correct": 0,
             "expl": "Rimesse, feste, decisioni, case al paese."},
-           {"q": "Quale strategia di acculturazione è di solito associata a più benessere?", "options": ["L'integrazione", "La separazione", "La marginalizzazione", "L'assimilazione forzata"], "correct": 0,
+           {"q": "Per chi si trasferisce in un altro paese, quale strategia di adattamento culturale è di solito associata a più benessere?", "options": ["L'integrazione", "La separazione", "La marginalizzazione", "L'assimilazione forzata"], "correct": 0,
             "expl": "Mantenere la propria cultura e partecipare a quella nuova."}])
 
 card(id="turismo", name="Il turismo", aka="Dean MacCannell, «Il turista» (1976) · John Urry", area="antropologia", sub="antropologia-sociale",
@@ -1258,9 +1258,9 @@ card(id="turismo", name="Il turismo", aka="Dean MacCannell, «Il turista» (1976
      uses=["Turismo sostenibile", "Viaggiare con più consapevolezza", "Politiche urbane"],
      diagram="turismo",
      source={"title": "Wikipedia (inglese) – Anthropology of tourism", "url": "https://en.wikipedia.org/wiki/Anthropology_of_tourism"},
-     quiz=[{"q": "Che cos'è l'«autenticità messa in scena»?", "options": ["Retroscena preparati per essere visti", "Un falso storico costruito apposta per i visitatori", "Un teatro per turisti stranieri", "Una tradizione mai esistita"], "correct": 0,
+     quiz=[{"q": "Negli studi sul turismo, che cos'è l'«autenticità messa in scena»?", "options": ["Retroscena preparati per essere visti", "Un falso storico costruito apposta per i visitatori", "Un teatro per turisti stranieri", "Una tradizione mai esistita"], "correct": 0,
             "expl": "Spazi che sembrano autentici, adattati al visitatore."},
-           {"q": "Per Graburn la vacanza somiglia a:", "options": ["Un rito, un tempo separato dalla vita ordinaria", "Un lavoro faticoso e ripetitivo, come quello di ogni giorno", "Una forma moderna di colonialismo armato e violento", "Un semplice consumo di beni e servizi come tanti"], "correct": 0,
+           {"q": "Per l'antropologo Graburn, la vacanza somiglia a:", "options": ["Un rito, un tempo separato dalla vita ordinaria", "Un lavoro faticoso e ripetitivo, come quello di ogni giorno", "Una forma moderna di colonialismo armato e violento", "Un semplice consumo di beni e servizi come tanti"], "correct": 0,
             "expl": "Da cui si torna cambiati."}])
 
 card(id="vita-oggetti", name="La vita sociale delle cose", aka="Arjun Appadurai, Igor Kopytoff (1986)", area="antropologia", sub="antropologia-sociale",
@@ -1278,9 +1278,9 @@ card(id="vita-oggetti", name="La vita sociale delle cose", aka="Arjun Appadurai,
      uses=["Musei e patrimonio", "Studi sul consumo", "Riflettere sugli oggetti cari"],
      diagram="vita-oggetti",
      source={"title": "Wikipedia (inglese) – The Social Life of Things", "url": "https://en.wikipedia.org/wiki/The_Social_Life_of_Things"},
-     quiz=[{"q": "Che cosa significa la «biografia culturale» di un oggetto?", "options": ["Seguire come cambiano valore e significato", "La storia dell'azienda che lo produce", "Il manuale d'uso", "L'elenco dei materiali"], "correct": 0,
+     quiz=[{"q": "Negli studi sulla «vita sociale delle cose», che cosa significa scrivere la «biografia culturale» di un oggetto?", "options": ["Seguire come cambiano valore e significato", "La storia dell'azienda che lo produce", "Il manuale d'uso", "L'elenco dei materiali"], "correct": 0,
             "expl": "Un oggetto può entrare e uscire dallo stato di merce."},
-           {"q": "Che cosa succede a un orologio regalato dal nonno?", "options": ["Diventa un ricordo che non si vende", "Perde ogni valore", "Resta una merce come le altre, con il suo prezzo", "Diventa proprietà comune"], "correct": 0,
+           {"q": "Un orologio comprato in negozio è una merce. Che cosa diventa quando lo regala il nonno al nipote?", "options": ["Diventa un ricordo che non si vende", "Perde ogni valore", "Resta una merce come le altre, con il suo prezzo", "Diventa proprietà comune"], "correct": 0,
             "expl": "Viene «singolarizzato»."}])
 
 card(id="laboratorio-scienza", name="Etnografia di un laboratorio", aka="Bruno Latour e Steve Woolgar, «Laboratory Life» (1979)", area="antropologia", sub="teoria-metodo",
@@ -1298,9 +1298,9 @@ card(id="laboratorio-scienza", name="Etnografia di un laboratorio", aka="Bruno L
      uses=["Capire come lavora la scienza", "Leggere le notizie scientifiche", "Sociologia della scienza"],
      diagram="laboratorio-scienza",
      source={"title": "Wikipedia (inglese) – Laboratory Life", "url": "https://en.wikipedia.org/wiki/Laboratory_Life"},
-     quiz=[{"q": "Quando un'affermazione diventa un «fatto», secondo Latour e Woolgar?", "options": ["Quando smette di essere contestata", "Quando la pronuncia un premio Nobel", "Quando esce sui giornali e in televisione", "Quando la approva un comitato di esperti"], "correct": 0,
+     quiz=[{"q": "Due studiosi osservarono un laboratorio scientifico come etnografi. Quando un'affermazione diventa un «fatto», secondo loro?", "options": ["Quando smette di essere contestata", "Quando la pronuncia un premio Nobel", "Quando esce sui giornali e in televisione", "Quando la approva un comitato di esperti"], "correct": 0,
             "expl": "Perde le modalità e il nome di chi l'ha proposta."},
-           {"q": "Che cosa sono le «iscrizioni» in un laboratorio?", "options": ["Grafici, tabelle e testi prodotti dagli strumenti", "Le quote d'iscrizione dei ricercatori", "Le etichette delle provette", "I nomi incisi sugli strumenti"], "correct": 0,
+           {"q": "Nell'etnografia di un laboratorio scientifico, che cosa sono le «iscrizioni»?", "options": ["Grafici, tabelle e testi prodotti dagli strumenti", "Le quote d'iscrizione dei ricercatori", "Le etichette delle provette", "I nomi incisi sugli strumenti"], "correct": 0,
             "expl": "Il lavoro scientifico trasforma campioni in tracce scritte."}])
 
 card(id="writing-culture", name="Scrivere le culture", aka="James Clifford e George Marcus, «Writing Culture» (1986)", area="antropologia", sub="teoria-metodo",
@@ -1318,9 +1318,9 @@ card(id="writing-culture", name="Scrivere le culture", aka="James Clifford e Geo
      uses=["Leggere criticamente un'etnografia", "Scrivere ricerche qualitative", "Storia dell'antropologia"],
      diagram="writing-culture",
      source={"title": "Wikipedia (inglese) – Writing Culture", "url": "https://en.wikipedia.org/wiki/Writing_Culture"},
-     quiz=[{"q": "Che cosa sostiene «Writing Culture»?", "options": ["Le etnografie sono testi con scelte e punti di vista", "Le culture non si possono studiare", "Gli antropologi devono smettere di scrivere", "Le etnografie sono sempre false"], "correct": 0,
+     quiz=[{"q": "Che cosa sostiene il libro «Writing Culture» (1986), che fece discutere tutta l'antropologia?", "options": ["Le etnografie sono testi con scelte e punti di vista", "Le culture non si possono studiare", "Gli antropologi devono smettere di scrivere", "Le etnografie sono sempre false"], "correct": 0,
             "expl": "Non fotografie neutre, ma racconti scritti da qualcuno."},
-           {"q": "Che cosa rivelò il diario di Malinowski?", "options": ["Frustrazioni e giudizi assenti dalle opere", "Che non era mai stato davvero alle isole Trobriand", "Un nuovo metodo statistico", "Lettere d'amore alla moglie"], "correct": 0,
+           {"q": "Malinowski era il modello dell'antropologo sul campo. Che cosa rivelò il suo diario privato, pubblicato nel 1967?", "options": ["Frustrazioni e giudizi assenti dalle opere", "Che non era mai stato davvero alle isole Trobriand", "Un nuovo metodo statistico", "Lettere d'amore alla moglie"], "correct": 0,
             "expl": "Fu un colpo al mito dell'osservatore neutrale."}])
 
 card(id="eta-generazioni", name="Età e generazioni", aka="classi d'età · Margaret Mead, «Generazioni in conflitto» (1970)", area="antropologia", sub="antropologia-sociale",
@@ -1338,9 +1338,9 @@ card(id="eta-generazioni", name="Età e generazioni", aka="classi d'età · Marg
      uses=["Educazione e famiglia", "Capire i conflitti tra generazioni", "Politiche per l'invecchiamento"],
      diagram="eta-generazioni",
      source={"title": "Wikipedia (inglese) – Age set", "url": "https://en.wikipedia.org/wiki/Age_set"},
-     quiz=[{"q": "Che cos'è una classe d'età tra i Maasai?", "options": ["Un gruppo che attraversa insieme i gradi della vita", "Una classe scolastica", "Un gruppo di parenti della stessa famiglia", "Una categoria di lavoratori"], "correct": 0,
+     quiz=[{"q": "Tra i Maasai dell'Africa orientale esistono le «classi d'età». Che cosa sono?", "options": ["Un gruppo che attraversa insieme i gradi della vita", "Una classe scolastica", "Un gruppo di parenti della stessa famiglia", "Una categoria di lavoratori"], "correct": 0,
             "expl": "Ragazzi, guerrieri, anziani: sempre insieme."},
-           {"q": "In una cultura «prefigurativa», chi impara da chi?", "options": ["Gli adulti dai giovani", "I giovani dagli anziani", "Ognuno da solo", "Solo i bambini dai maestri"], "correct": 0,
+           {"q": "Margaret Mead distinse le culture secondo chi trasmette il sapere. In una cultura «prefigurativa», chi impara da chi?", "options": ["Gli adulti dai giovani", "I giovani dagli anziani", "Ognuno da solo", "Solo i bambini dai maestri"], "correct": 0,
             "expl": "Il cambiamento è troppo rapido per gli adulti."}])
 
 card(id="tempo-culture", name="Il tempo nelle culture", aka="Evans-Pritchard, «I Nuer» (1940) · Edward Hall · Robert Levine", area="antropologia", sub="antropologia-sociale",
@@ -1358,9 +1358,9 @@ card(id="tempo-culture", name="Il tempo nelle culture", aka="Evans-Pritchard, «
      uses=["Lavoro in team internazionali", "Capire i malintesi sulla puntualità", "Storia del lavoro"],
      diagram="tempo-culture",
      source={"title": "Wikipedia (inglese) – The Nuer", "url": "https://en.wikipedia.org/wiki/The_Nuer"},
-     quiz=[{"q": "Come si dicevano le ore del giorno tra i Nuer?", "options": ["Con le attività del bestiame", "Con orologi solari piantati nel villaggio", "Con numeri da uno a dodici", "Con i nomi degli dèi"], "correct": 0,
+     quiz=[{"q": "Tra i Nuer, pastori del Sudan, le ore del giorno non si dicevano con l'orologio. Come si dicevano?", "options": ["Con le attività del bestiame", "Con orologi solari piantati nel villaggio", "Con numeri da uno a dodici", "Con i nomi degli dèi"], "correct": 0,
             "expl": "È il tempo «ecologico»."},
-           {"q": "Che cosa caratterizza una cultura «policronica» secondo Hall?", "options": ["Molte cose insieme, relazioni prima dell'agenda", "Orari rigidi, puntualità e una sola cosa alla volta", "Un calendario religioso che fissa le feste dell'anno", "Il rifiuto di ogni orario e di ogni appuntamento"], "correct": 0,
+           {"q": "L'antropologo Edward Hall distingue culture «monocroniche» e «policroniche». Che cosa caratterizza una cultura policronica?", "options": ["Molte cose insieme, relazioni prima dell'agenda", "Orari rigidi, puntualità e una sola cosa alla volta", "Un calendario religioso che fissa le feste dell'anno", "Il rifiuto di ogni orario e di ogni appuntamento"], "correct": 0,
             "expl": "Il contrario è il tempo «monocronico»."}])
 
 card(id="spazio-prossemica", name="Lo spazio e le distanze", aka="Edward T. Hall, «La dimensione nascosta» (1966)", area="antropologia", sub="antropologia-linguistica",
@@ -1380,7 +1380,7 @@ card(id="spazio-prossemica", name="Lo spazio e le distanze", aka="Edward T. Hall
      source={"title": "Wikipedia – Prossemica", "url": "https://it.wikipedia.org/wiki/Prossemica"},
      quiz=[{"q": "Che cosa studia la prossemica?", "options": ["L'uso dello spazio e delle distanze tra persone", "La pronuncia delle parole nelle diverse lingue del mondo", "I gesti delle mani che accompagnano le parole", "L'architettura delle città e delle case moderne"], "correct": 0,
             "expl": "Il termine è di Edward T. Hall."},
-           {"q": "Le misure delle quattro zone di Hall valgono ovunque?", "options": ["No, cambiano tra culture", "Sì, sono biologiche", "Sì, ma solo per gli adulti", "No, cambiano solo con l'età"], "correct": 0,
+           {"q": "Edward Hall descrisse quattro zone di distanza (intima, personale, sociale, pubblica) con misure precise. Quelle misure valgono ovunque?", "options": ["No, cambiano tra culture", "Sì, sono biologiche", "Sì, ma solo per gli adulti", "No, cambiano solo con l'età"], "correct": 0,
             "expl": "Le aveva misurate su un gruppo preciso."}])
 
 card(id="colori-lingue", name="I nomi dei colori", aka="Brent Berlin e Paul Kay, «Basic Color Terms» (1969)", area="antropologia", sub="antropologia-linguistica",
@@ -1398,9 +1398,9 @@ card(id="colori-lingue", name="I nomi dei colori", aka="Brent Berlin e Paul Kay,
      uses=["Linguistica", "Design e comunicazione visiva", "Discutere il rapporto tra lingua e pensiero"],
      diagram="colori-lingue",
      source={"title": "Wikipedia (inglese) – Basic Color Terms", "url": "https://en.wikipedia.org/wiki/Basic_Color_Terms:_Their_Universality_and_Evolution"},
-     quiz=[{"q": "Quali termini di colore hanno quasi tutte le lingue?", "options": ["Chiaro e scuro", "Blu e viola", "Arancione e rosa", "Verde e marrone"], "correct": 0,
+     quiz=[{"q": "Confrontando i nomi dei colori in molte lingue, quali termini hanno quasi tutte?", "options": ["Chiaro e scuro", "Blu e viola", "Arancione e rosa", "Verde e marrone"], "correct": 0,
             "expl": "Sono il primo stadio della sequenza di Berlin e Kay."},
-           {"q": "Che cosa mostrò l'esperimento sui blu in russo?", "options": ["La lingua influenza un po' la percezione", "I russi vedono meno colori degli altri popoli", "Il colore blu non ha alcun nome in russo", "La lingua non conta per niente nel vedere"], "correct": 0,
+           {"q": "Il russo ha due parole di base diverse per il blu chiaro e il blu scuro. Che cosa mostrò un esperimento con parlanti russi?", "options": ["La lingua influenza un po' la percezione", "I russi vedono meno colori degli altri popoli", "Il colore blu non ha alcun nome in russo", "La lingua non conta per niente nel vedere"], "correct": 0,
             "expl": "Due blu in categorie diverse si distinguono più in fretta."}])
 
 card(id="antropologia-visiva", name="L'antropologia visiva", aka="Flaherty (1922) · Bateson e Mead (1942) · Jean Rouch", area="antropologia", sub="teoria-metodo",
@@ -1418,9 +1418,9 @@ card(id="antropologia-visiva", name="L'antropologia visiva", aka="Flaherty (1922
      uses=["Documentari e fotografia", "Ricerca sul campo", "Leggere criticamente le immagini"],
      diagram="antropologia-visiva",
      source={"title": "Wikipedia – Antropologia visuale", "url": "https://it.wikipedia.org/wiki/Antropologia_visuale"},
-     quiz=[{"q": "Che cosa chiese Flaherty a Nanuk?", "options": ["Di cacciare con l'arpione invece del fucile", "Di non guardare mai la cinepresa durante le riprese", "Di parlare in inglese davanti alla cinepresa", "Di trasferirsi in città per le riprese finali"], "correct": 0,
-            "expl": "Voleva mostrare un passato «autentico»."},
-           {"q": "Che cosa intendeva Rouch con «antropologia condivisa»?", "options": ["Mostrare i film alle persone filmate e coinvolgerle", "Dividere i diritti d'autore con le persone filmate", "Girare film in più paesi insieme a registi locali", "Pubblicare i film gratis"], "correct": 0,
+     quiz=[{"q": "Nel primo grande documentario etnografico, «Nanuk l'eschimese» (1922), il regista fece ricostruire una caccia all'antica. Che cosa insegna questo caso sulle immagini?", "options": ["Che anche un documentario sceglie e costruisce ciò che mostra", "Che il cinema muto non può documentare una cultura", "Che gli Inuit non sapevano più cacciare", "Che le riprese all'aperto erano impossibili"], "correct": 0,
+            "expl": "Flaherty chiese a Nanuk di usare l'arpione invece del fucile che ormai usava: ogni film è anche una scelta."},
+           {"q": "Il regista ed etnografo Jean Rouch parlava di «antropologia condivisa». Che cosa intendeva?", "options": ["Mostrare i film alle persone filmate e coinvolgerle", "Dividere i diritti d'autore con le persone filmate", "Girare film in più paesi insieme a registi locali", "Pubblicare i film gratis"], "correct": 0,
             "expl": "Le persone filmate commentano e partecipano."}])
 
 card(id="egualitarismo", name="Società egualitarie e gerarchie", aka="Richard Lee (1969) · Christopher Boehm (1993)", area="antropologia", sub="antropologia-sociale",
@@ -1438,7 +1438,7 @@ card(id="egualitarismo", name="Società egualitarie e gerarchie", aka="Richard L
      uses=["Capire le origini della disuguaglianza", "Organizzazione dei gruppi", "Leadership e potere"],
      diagram="egualitarismo",
      source={"title": "Wikipedia (inglese) – Reverse dominance hierarchy", "url": "https://en.wikipedia.org/wiki/Reverse_dominance_hierarchy"},
-     quiz=[{"q": "Che cos'è la «gerarchia di dominanza rovesciata»?", "options": ["Il gruppo tiene a bada chi vuole dominare", "I giovani comandano sugli anziani", "Le donne comandano sugli uomini", "Il capo cambia ogni giorno"], "correct": 0,
+     quiz=[{"q": "Nei gruppi di cacciatori-raccoglitori, che cos'è la «gerarchia di dominanza rovesciata»?", "options": ["Il gruppo tiene a bada chi vuole dominare", "I giovani comandano sugli anziani", "Le donne comandano sugli uomini", "Il capo cambia ogni giorno"], "correct": 0,
             "expl": "I molti dominano chi vorrebbe dominare."},
-           {"q": "Perché i !Kung prendevano in giro il cacciatore fortunato?", "options": ["Per evitare che si sentisse superiore", "Perché la carne era cattiva", "Per scherzo senza motivo", "Per punirlo di aver cacciato"], "correct": 0,
+           {"q": "Tra i !Kung del Kalahari, chi tornava con una grande preda veniva preso in giro. Perché?", "options": ["Per evitare che si sentisse superiore", "Perché la carne era cattiva", "Per scherzo senza motivo", "Per punirlo di aver cacciato"], "correct": 0,
             "expl": "Un modo di mantenere l'uguaglianza."}])

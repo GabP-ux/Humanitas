@@ -70,4 +70,8 @@ YEARS = {
     "bioetica": 1979, "etica-ricerca": 1947, "etica-animali": 1975, "etica-ambientale": 1949, "etica-cura": 1982,
     "kohlberg": 1958, "altruismo-efficace": 1972, "etica-ia": 2016, "capacita": 1979, "diritti-umani": 1948,
     "beni-comuni": 1990, "disobbedienza-civile": 1849,
+    # ondata 21
+    "antropologia-medica": 1980, "migrazioni": 1992, "turismo": 1976, "vita-oggetti": 1986, "laboratorio-scienza": 1979,
+    "writing-culture": 1986, "eta-generazioni": 1970, "tempo-culture": 1940, "spazio-prossemica": 1966,
+    "colori-lingue": 1969, "antropologia-visiva": 1922, "egualitarismo": 1993,
 }

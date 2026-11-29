@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**222 schede scritte su 222.**
+**234 schede scritte su 234.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -15,6 +15,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Nasce l'antropologia** — Da «selvaggi» e «civilizzati» a «vivere con le persone che studi»
 - ✅ **Il mito della caverna** — Prigionieri che scambiano le ombre per la realtà
 - ✅ **William James** — La coscienza non è una catena di anelli: è un fiume
+- ✅ **L'antropologia visiva** — Il primo grande documentario etnografico era in parte recitato
 
 ## 2. Da dove veniamo
 *Come siamo diventati la specie che parla, collabora e crea culture?*
@@ -104,6 +105,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Oralità e scrittura** — Scrivere non è solo registrare il pensiero: lo cambia
 - ✅ **Lingue in pericolo** — Quando muore l'ultimo parlante, che cosa si perde?
 - ✅ **I giochi linguistici** — Che cosa hanno in comune tutti i giochi? Forse niente
+- ✅ **I nomi dei colori** — Alcune lingue hanno due nomi di colore, altre undici. In che ordine si aggiungono?
 
 ## 7. Come cresciamo
 *Come cambiano il pensiero e i legami dall'infanzia all'età adulta, e quanto dipende dalla cultura?*
@@ -116,6 +118,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Le fasi della vita** — Si cresce per tutta la vita, una crisi alla volta
 - ✅ **Rousseau e l'educazione** — Il bambino non è un adulto in piccolo
 - ✅ **Gli stadi del giudizio morale** — La moglie di Heinz sta morendo. Il farmacista vuole troppi soldi. Che cosa deve fare Heinz?
+- ✅ **Età e generazioni** — Chi insegna a chi? A volte i figli insegnano ai genitori
 
 ## 8. Emozioni e motivazione
 *Che cosa sono le emozioni, che cosa ci spinge ad agire, e quanto è universale?*
@@ -179,6 +182,10 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Quattro modi di abitare il mondo** — E se la distinzione tra natura e cultura fosse solo una delle possibilità?
 - ✅ **La musica** — Una ninna nanna di un popolo lontano si riconosce anche senza capirne le parole?
 - ✅ **Simone de Beauvoir** — «Donna non si nasce, lo si diventa»
+- ✅ **La vita sociale delle cose** — Un oggetto può essere merce, regalo, ricordo, reliquia. Nella stessa vita
+- ✅ **Il tempo nelle culture** — «Ci vediamo dopo la mungitura»: un orario senza orologio
+- ✅ **Lo spazio e le distanze** — Quanto vicino ti metti per parlare? Dipende da dove sei cresciuto
+- ✅ **Scrivere le culture** — Un'etnografia è anche un racconto: chi lo scrive, e per chi?
 
 ## 11. Scambio, parentela e potere
 *Che cosa tiene insieme una società: famiglia, scambi, regole, autorità?*
@@ -199,6 +206,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Foucault e la disciplina** — Dal supplizio in piazza all'orario della prigione: come cambia il modo di punire
 - ✅ **Mill e la libertà** — Su se stesso, sul proprio corpo e la propria mente, l'individuo è sovrano
 - ✅ **I beni comuni** — Un pascolo di tutti finisce rovinato? Non sempre
+- ✅ **Società egualitarie e gerarchie** — «Hai portato a casa un mucchio di ossa»: come si tiene a bada chi si vanta
 
 ## 12. Rito, sacro e magia
 *Perché tutte le società hanno riti, cose sacre e spiegazioni del destino?*
@@ -277,6 +285,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Le psicoterapie funzionano?** — «Tutti hanno vinto e tutti devono avere un premio»
 - ✅ **Gli psicofarmaci** — Funzionano? Sì, spesso. Quanto? Meno di quanto dicono alcuni, più di quanto dicono altri
 - ✅ **La mindfulness** — Prestare attenzione al momento presente, senza giudicare
+- ✅ **Malattia, cultura e cura** — Il medico vede una malattia. Il paziente vive un'altra cosa
 
 ## 18. Il mondo connesso
 *Che cosa succede alle culture e alle menti in un mondo globale e digitale?*
@@ -289,6 +298,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Lo sviluppo** — Un progetto per far crescere l'agricoltura finì per rafforzare lo Stato
 - ✅ **L'Antropocene** — Quando l'umanità diventa una forza geologica
 - ✅ **L'industria culturale** — Film, canzoni e programmi prodotti in serie, come automobili
+- ✅ **Le migrazioni** — Vivere tra due luoghi, e sentirsi a volte assenti da entrambi
+- ✅ **Il turismo** — Cerchiamo luoghi autentici. E chi ci vive li mette in scena per noi
 
 ## 19. Come sappiamo che è vero
 *Che cosa rende una conoscenza affidabile, e quando la scienza cambia idea?*
@@ -301,3 +312,4 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La rivoluzione copernicana di Kant** — Non è la mente che si adatta agli oggetti: sono gli oggetti che si adattano alla mente
 - ✅ **Il rasoio di Ockham** — Tra due spiegazioni, prova prima quella che richiede meno ipotesi
 - ✅ **La fenomenologia** — «Tornare alle cose stesse»: descrivere l'esperienza così come si presenta
+- ✅ **Etnografia di un laboratorio** — Un antropologo tra le provette: come nasce un fatto scientifico?

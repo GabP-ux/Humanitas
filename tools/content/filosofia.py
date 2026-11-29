@@ -307,7 +307,7 @@ card(id="coscienza", name="Che effetto fa essere un pipistrello?", aka="Thomas N
                {"name": "Risposte diverse", "text": "Alcuni pensano che la coscienza sarà spiegata dalle neuroscienze; altri che il problema nasca da come lo poniamo; altri ancora che serva una nuova teoria."}],
      uses=["Neuroscienze della coscienza", "Anestesia e stati vegetativi", "Dibattito su animali e intelligenza artificiale"],
      diagram="coscienza",
-     source={"title": "Wikipedia – Che cosa si prova a essere un pipistrello?", "url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F"},
+     source={"title": "Wikipedia (inglese) – Che cosa si prova a essere un pipistrello?", "url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F"},
      quiz=[{"q": "Che cosa sono i qualia?", "options": ["Le qualità dell'esperienza vissuta, come il rosso visto", "Le cellule del cervello legate alla vista e al tatto", "Le unità con cui si misura l'attività cerebrale", "I ricordi delle esperienze vissute nel passato"], "correct": 0,
             "expl": "Sono il «che effetto fa» di un'esperienza."},
            {"q": "Che cosa vuole mostrare l'esempio di Mary?", "options": ["Che conoscere i fatti fisici forse non basta a conoscere l'esperienza", "Che chi vive senza colori non può capire la fisica", "Che il cervello percepisce il colore solo da adulto", "Che la scienza ha già spiegato tutta l'esperienza"], "correct": 0,

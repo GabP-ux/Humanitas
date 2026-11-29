@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**234 schede scritte su 234.**
+**246 schede scritte su 246.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -72,6 +72,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Apprendimento per rinforzo e IA** — Le IA che imparano dai premi: l'eredità del comportamentismo
 - ✅ **Ripassare a intervalli** — Un'ora di studio divisa in quattro giorni vale più di un'ora tutta insieme
 - ✅ **Mettersi alla prova** — Per ricordare, è meglio provare a ricordare che rileggere
+- ✅ **Le abitudini** — Circa metà di ciò che facciamo ogni giorno lo facciamo senza decidere
 
 ## 5. Memoria, pensiero, intelligenza
 *Come ricordiamo, ragioniamo e risolviamo problemi, e quanto ci si può fidare della nostra mente?*
@@ -106,6 +107,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Lingue in pericolo** — Quando muore l'ultimo parlante, che cosa si perde?
 - ✅ **I giochi linguistici** — Che cosa hanno in comune tutti i giochi? Forse niente
 - ✅ **I nomi dei colori** — Alcune lingue hanno due nomi di colore, altre undici. In che ordine si aggiungono?
+- ✅ **Come i bambini imparano a parlare** — A otto mesi un bambino calcola statistiche sulle sillabe che sente
 
 ## 7. Come cresciamo
 *Come cambiano il pensiero e i legami dall'infanzia all'età adulta, e quanto dipende dalla cultura?*
@@ -119,6 +121,9 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Rousseau e l'educazione** — Il bambino non è un adulto in piccolo
 - ✅ **Gli stadi del giudizio morale** — La moglie di Heinz sta morendo. Il farmacista vuole troppi soldi. Che cosa deve fare Heinz?
 - ✅ **Età e generazioni** — Chi insegna a chi? A volte i figli insegnano ai genitori
+- ✅ **L'adolescenza** — Con gli amici che guardano, gli adolescenti rischiano di più. Gli adulti no
+- ✅ **Invecchiare** — Con gli anni la velocità cala. La saggezza e il buonumore, spesso, no
+- ✅ **Il gioco** — Anche gli animali giocano, e sanno dire «questo è un gioco»
 
 ## 8. Emozioni e motivazione
 *Che cosa sono le emozioni, che cosa ci spinge ad agire, e quanto è universale?*
@@ -138,6 +143,9 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **L'amore** — Intimità, passione, impegno: quanti tipi di amore ci sono?
 - ✅ **Il test del marshmallow** — Un marshmallow subito o due se aspetti: che cosa dice del tuo futuro?
 - ✅ **La ragione e le passioni** — «La ragione è, e deve solo essere, schiava delle passioni»
+- ✅ **L'autoefficacia** — Non conta solo saper fare: conta credere di riuscirci
+- ✅ **Il flusso** — Quando sei così assorbito che perdi la cognizione del tempo
+- ✅ **La procrastinazione** — Rimandare non è pigrizia: è un modo di scappare da un'emozione
 
 ## 9. Noi e gli altri
 *Quanto il comportamento dipende dalla situazione, dal gruppo e da chi consideriamo «dei nostri»?*
@@ -161,6 +169,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Il capro espiatorio** — Desideriamo ciò che desiderano gli altri, e questo genera rivalità
 - ✅ **Servo e padrone** — Diventiamo noi stessi solo se qualcuno ci riconosce
 - ✅ **La banalità del male** — Si aspettava un mostro. Trovò un funzionario
+- ✅ **La solitudine** — Si può essere soli in mezzo agli altri, e in pace da soli
 
 ## 10. Che cos'è una cultura
 *Che cosa impariamo vivendo in una società, e quanto cambia il modo stesso di pensare?*
@@ -269,6 +278,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **L'esistenzialismo** — «L'esistenza precede l'essenza»: prima ci siamo, poi decidiamo chi essere
 - ✅ **Le tre parti dell'anima** — Un auriga e due cavalli che tirano in direzioni opposte
 - ✅ **Nietzsche** — «Dio è morto»: e adesso, da dove vengono i valori?
+- ✅ **L'autostima** — E se l'autostima fosse un indicatore, come la spia della benzina?
+- ✅ **Il racconto di sé** — Chi sei? Per rispondere, quasi tutti raccontano una storia
 
 ## 17. Disagio psichico e cura
 *Che cos'è un disturbo mentale, come si cura, e quanto conta la cultura?*
@@ -313,3 +324,4 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Il rasoio di Ockham** — Tra due spiegazioni, prova prima quella che richiede meno ipotesi
 - ✅ **La fenomenologia** — «Tornare alle cose stesse»: descrivere l'esperienza così come si presenta
 - ✅ **Etnografia di un laboratorio** — Un antropologo tra le provette: come nasce un fatto scientifico?
+- ✅ **Misurare la mente** — Un test può dare sempre lo stesso risultato ed essere comunque sbagliato

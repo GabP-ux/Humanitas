@@ -74,4 +74,8 @@ YEARS = {
     "antropologia-medica": 1980, "migrazioni": 1992, "turismo": 1976, "vita-oggetti": 1986, "laboratorio-scienza": 1979,
     "writing-culture": 1986, "eta-generazioni": 1970, "tempo-culture": 1940, "spazio-prossemica": 1966,
     "colori-lingue": 1969, "antropologia-visiva": 1922, "egualitarismo": 1993,
+    # ondata 22
+    "adolescenza": 1904, "invecchiamento": 1992, "autoefficacia": 1977, "flow": 1975, "abitudini": 2002,
+    "autostima": 1965, "identita-narrativa": 1985, "gioco": 1938, "solitudine": 2008,
+    "acquisizione-linguaggio": 1996, "psicometria": 1904, "procrastinazione": 2007,
 }

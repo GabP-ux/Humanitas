@@ -36,7 +36,6 @@ glossary = {
     "operante": ("Comportamento operante", "Un comportamento che agisce sull'ambiente e la cui frequenza dipende dalle conseguenze che produce, come premere una leva (Skinner)."),
     "contingenza": ("Contingenza", "Una relazione «se… allora» tra quello che succede prima, il comportamento e la conseguenza. Nella contingenza a tre termini: antecedente → comportamento → conseguenza."),
     "registro-cumulativo": ("Registro cumulativo", "Un grafico in cui una penna sale di un gradino a ogni risposta: più la linea è ripida, più il comportamento è frequente. Strumento tipico di Skinner."),
-    "autoefficacia": ("Autoefficacia", "La convinzione di riuscire in un compito (Bandura). Influenza quanto ci si impegna, quanto si insiste e quanto si soffre lo stress."),
     "rinforzo-vicario": ("Rinforzo vicario", "Imparare dalle conseguenze che si vedono ricevere agli altri: vedere qualcuno premiato rende più probabile imitarlo."),
     "aba": ("Analisi del comportamento applicata (ABA)", "L'uso dei principi del condizionamento operante nell'educazione e nella terapia, molto diffuso con bambini autistici. Alcuni metodi del passato e certi obiettivi sono oggi discussi, anche dalle persone autistiche stesse."),
     "empirismo": ("Empirismo", "La corrente filosofica secondo cui la conoscenza viene dall'esperienza: Locke, Berkeley, Hume. Si contrappone all'innatismo e al razionalismo."),

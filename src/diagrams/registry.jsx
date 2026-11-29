@@ -23,6 +23,7 @@ import * as O18 from './ondata18'
 import * as O19 from './ondata19'
 import * as O20 from './ondata20'
 import * as O21 from './ondata21'
+import * as O22 from './ondata22'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -264,6 +265,18 @@ export const VIS = {
   'colori-lingue': vis(O21.ColoriLingue),
   'antropologia-visiva': vis(O21.AntropologiaVisiva),
   'egualitarismo': vis(O21.Egualitarismo),
+  'adolescenza': vis(O22.Adolescenza),
+  'invecchiamento': vis(O22.Invecchiamento),
+  'autoefficacia': vis(O22.Autoefficacia),
+  'flow': vis(O22.Flow),
+  'abitudini': vis(O22.Abitudini),
+  'autostima': vis(O22.Autostima),
+  'identita-narrativa': vis(O22.IdentitaNarrativa),
+  'gioco': vis(O22.Gioco),
+  'solitudine': vis(O22.Solitudine),
+  'acquisizione-linguaggio': vis(O22.AcquisizioneLinguaggio),
+  'psicometria': vis(O22.Psicometria),
+  'procrastinazione': vis(O22.Procrastinazione),
 }
 
 export function Visual ({ k, mode }) {

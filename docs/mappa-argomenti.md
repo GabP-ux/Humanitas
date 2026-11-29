@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**177 schede scritte su 177.**
+**186 schede scritte su 186.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -26,6 +26,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La rivoluzione neolitica** — Coltivare la terra ha cambiato tutto: villaggi, proprietà, disuguaglianza
 - ✅ **Geni e cultura evolvono insieme** — Un'usanza, allevare animali da latte, ha cambiato il nostro DNA
 - ✅ **Geni e ambiente** — Geni o ambiente? La domanda giusta è: come si intrecciano?
+- ✅ **Le culture delle scimmie** — Uno scimpanzé che pesca termiti con un filo d'erba cambiò la definizione di essere umano
 
 ## 3. Cervello, sensi e percezione
 *Come fa un organo di un chilo e mezzo a produrre il mondo che vediamo?*
@@ -165,6 +166,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Comunità immaginate** — Non conoscerai mai la maggior parte dei tuoi connazionali, eppure ti senti legato a loro
 - ✅ **Il cibo** — In India le vacche non si mangiano: per ragioni religiose o pratiche?
 - ✅ **Il corpo come superficie sociale** — Ötzi, l'uomo del Similaun, aveva più di 60 tatuaggi 5300 anni fa
+- ✅ **Quattro modi di abitare il mondo** — E se la distinzione tra natura e cultura fosse solo una delle possibilità?
+- ✅ **La musica** — Una ninna nanna di un popolo lontano si riconosce anche senza capirne le parole?
 
 ## 11. Scambio, parentela e potere
 *Che cosa tiene insieme una società: famiglia, scambi, regole, autorità?*
@@ -193,6 +196,11 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Puro e impuro** — Lo sporco è materia fuori posto
 - ✅ **Lo sciamanesimo** — Il guaritore che viaggia nel mondo degli spiriti
 - ✅ **Morte e lutto** — Ogni società trasforma la perdita in un passaggio condiviso
+- ✅ **La terra del rimorso** — Un morso di ragno, giorni di danza, e una cura che parla di altro
+- ✅ **La crisi della presenza** — Quando il dolore è troppo, si rischia di perdere se stessi: il rito aiuta a restare
+- ✅ **L'animismo** — «Tutte le pietre sono vive?» «No, ma alcune sì»
+- ✅ **Che cos'è una religione** — Definire la religione è più difficile di quanto sembri
+- ✅ **La festa e il carnevale** — Per qualche giorno il mondo va alla rovescia: poi tutto torna come prima?
 
 ## 13. Il bene e il giusto
 *Come si decide che cosa è giusto fare, e da dove vengono le nostre intuizioni morali?*
@@ -238,6 +246,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Le reti neurali artificiali** — Neuroni finti che imparano regolando le loro connessioni
 - ✅ **La città** — In città siamo più liberi e più soli? Simmel lo chiedeva già nel 1903
 - ✅ **Lo sviluppo** — Un progetto per far crescere l'agricoltura finì per rafforzare lo Stato
+- ✅ **L'Antropocene** — Quando l'umanità diventa una forza geologica
 
 ## 17. Come sappiamo che è vero
 *Che cosa rende una conoscenza affidabile, e quando la scienza cambia idea?*

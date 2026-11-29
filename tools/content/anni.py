@@ -55,4 +55,7 @@ YEARS = {
     # ondata 16
     "debito": 2011, "resistenza": 1985, "guerra-violenza": 1996, "diritto-conflitti": 1940, "lavoro-tempo": 1967,
     "citta": 1903, "sviluppo-economico": 1990, "marx-alienazione": 1844, "foucault-potere": 1975,
+    # ondata 17
+    "tarantismo": 1961, "crisi-presenza": 1958, "animismo": 1999, "religione-geertz": 1966, "festa-carnevale": 1965,
+    "primatologia": 1960, "ontologie": 2005, "musica-culture": 1973, "antropocene": 2000,
 }

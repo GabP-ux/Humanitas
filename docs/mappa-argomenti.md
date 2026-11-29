@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**159 schede scritte su 159.**
+**168 schede scritte su 168.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -97,6 +97,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La lingua cambia il pensiero?** — Parlare una lingua diversa fa vedere il mondo in modo diverso?
 - ✅ **Significante e significato** — Perché «albero» si dice così? Per nessuna ragione, ed è proprio questo il punto
 - ✅ **Oralità e scrittura** — Scrivere non è solo registrare il pensiero: lo cambia
+- ✅ **Lingue in pericolo** — Quando muore l'ultimo parlante, che cosa si perde?
 
 ## 7. Come cresciamo
 *Come cambiano il pensiero e i legami dall'infanzia all'età adulta, e quanto dipende dalla cultura?*
@@ -157,6 +158,13 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **L'habitus** — Il gusto sembra personale, ma porta la firma della propria storia sociale
 - ✅ **La descrizione densa** — Che differenza c'è tra un tic e un occhiolino?
 - ✅ **Lo strutturalismo e il mito** — Dietro miti e usanze diversissimi, le stesse coppie di opposti
+- ✅ **Modelli di cultura** — Una cultura è come una personalità, ma scritta in grande?
+- ✅ **Margaret Mead a Samoa** — L'adolescenza è per forza un'età di tempeste?
+- ✅ **La razza è un costrutto sociale** — Due persone dello stesso continente possono essere geneticamente più diverse di due di continenti lontani
+- ✅ **Etnicità e confini** — Un gruppo etnico non è definito da ciò che c'è dentro, ma dal confine che lo separa
+- ✅ **Comunità immaginate** — Non conoscerai mai la maggior parte dei tuoi connazionali, eppure ti senti legato a loro
+- ✅ **Il cibo** — In India le vacche non si mangiano: per ragioni religiose o pratiche?
+- ✅ **Il corpo come superficie sociale** — Ötzi, l'uomo del Similaun, aveva più di 60 tatuaggi 5300 anni fa
 
 ## 11. Scambio, parentela e potere
 *Che cosa tiene insieme una società: famiglia, scambi, regole, autorità?*
@@ -167,6 +175,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Reciprocità, redistribuzione, mercato** — Il mercato è solo uno dei modi in cui gli esseri umani si scambiano le cose
 - ✅ **Bande, tribù, chefferie e stati** — Come cambia il potere quando un gruppo cresce
 - ✅ **Il contratto sociale** — Perché accettiamo leggi e governi?
+- ✅ **Famiglie e matrimoni** — Esistono società senza matrimonio?
 
 ## 12. Rito, sacro e magia
 *Perché tutte le società hanno riti, cose sacre e spiegazioni del destino?*

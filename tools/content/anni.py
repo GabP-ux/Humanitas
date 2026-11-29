@@ -49,4 +49,7 @@ YEARS = {
     # ondata 14
     "ansia": 1980, "depressione": 1980, "trauma": 1980, "psicosi": 2015, "neurodiversita": 1998, "stigma": 1963,
     "efficacia-terapie": 1936, "psicofarmaci": 2018, "mindfulness": 1979,
+    # ondata 15
+    "razza-costrutto": 1972, "etnicita": 1969, "nazione-immaginata": 1983, "famiglie-matrimonio": 1967, "cibo-cultura": 1974,
+    "corpo-segni": 1980, "modelli-cultura": 1934, "mead-samoa": 1928, "lingue-pericolo": 1992,
 }

@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**210 schede scritte su 210.**
+**222 schede scritte su 222.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -115,6 +115,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Crescere in culture diverse** — Quello che sembra «normale» con i bambini è solo uno dei modi possibili
 - ✅ **Le fasi della vita** — Si cresce per tutta la vita, una crisi alla volta
 - ✅ **Rousseau e l'educazione** — Il bambino non è un adulto in piccolo
+- ✅ **Gli stadi del giudizio morale** — La moglie di Heinz sta morendo. Il farmacista vuole troppi soldi. Che cosa deve fare Heinz?
 
 ## 8. Emozioni e motivazione
 *Che cosa sono le emozioni, che cosa ci spinge ad agire, e quanto è universale?*
@@ -197,6 +198,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Marx e l'alienazione** — Quando il lavoro rende estranei a ciò che si produce, e a se stessi
 - ✅ **Foucault e la disciplina** — Dal supplizio in piazza all'orario della prigione: come cambia il modo di punire
 - ✅ **Mill e la libertà** — Su se stesso, sul proprio corpo e la propria mente, l'individuo è sovrano
+- ✅ **I beni comuni** — Un pascolo di tutti finisce rovinato? Non sempre
 
 ## 12. Rito, sacro e magia
 *Perché tutte le società hanno riti, cose sacre e spiegazioni del destino?*
@@ -234,8 +236,22 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Il dilemma del carrello** — Devieresti un tram per salvare cinque persone, sacrificandone una?
 - ✅ **Le basi della morale** — Prima sentiamo che qualcosa è sbagliato, poi cerchiamo le ragioni
 - ✅ **Il velo d'ignoranza** — Scegli le regole della società senza sapere chi sarai
+- ✅ **L'etica della cura** — Non solo regole e diritti: anche relazioni e responsabilità
 
-## 15. Il sé e la libertà
+## 15. Etica nel mondo reale
+*Come si ragiona davanti a problemi concreti: la medicina, la ricerca, gli animali, l'ambiente, la tecnologia?*
+
+- ✅ **La bioetica** — Quattro principi per decidere al letto del malato
+- ✅ **L'etica della ricerca** — Esperimenti che oggi nessun comitato approverebbe
+- ✅ **Gli animali contano?** — «La domanda non è: possono ragionare? Ma: possono soffrire?»
+- ✅ **L'etica dell'ambiente** — Abbiamo doveri verso chi non è ancora nato?
+- ✅ **L'altruismo efficace** — Salveresti un bambino che annega, rovinandoti le scarpe? E se fosse lontano?
+- ✅ **L'approccio delle capacità** — Possedere una bicicletta non basta, se non puoi usarla
+- ✅ **Diritti umani e culture** — Se ogni cultura ha i suoi valori, possono esistere diritti di tutti?
+- ✅ **La disobbedienza civile** — Violare una legge ingiusta, apertamente, e accettarne le conseguenze
+- ✅ **L'etica dell'intelligenza artificiale** — Un algoritmo può essere ingiusto? E se sbaglia, di chi è la colpa?
+
+## 16. Il sé e la libertà
 *Chi siamo, che cosa ci rende diversi, e quanto siamo liberi?*
 
 - ✅ **Freud e l'inconscio** — Gran parte della mente lavora dove non la vediamo
@@ -246,7 +262,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Le tre parti dell'anima** — Un auriga e due cavalli che tirano in direzioni opposte
 - ✅ **Nietzsche** — «Dio è morto»: e adesso, da dove vengono i valori?
 
-## 16. Disagio psichico e cura
+## 17. Disagio psichico e cura
 *Che cos'è un disturbo mentale, come si cura, e quanto conta la cultura?*
 
 - ✅ **Salute mentale e culture** — Il disagio psichico è uguale ovunque? E chi decide che cosa è un disturbo?
@@ -262,7 +278,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Gli psicofarmaci** — Funzionano? Sì, spesso. Quanto? Meno di quanto dicono alcuni, più di quanto dicono altri
 - ✅ **La mindfulness** — Prestare attenzione al momento presente, senza giudicare
 
-## 17. Il mondo connesso
+## 18. Il mondo connesso
 *Che cosa succede alle culture e alle menti in un mondo globale e digitale?*
 
 - ✅ **Antropologia e colonialismo** — Chi studia chi, e per conto di chi?
@@ -274,7 +290,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **L'Antropocene** — Quando l'umanità diventa una forza geologica
 - ✅ **L'industria culturale** — Film, canzoni e programmi prodotti in serie, come automobili
 
-## 18. Come sappiamo che è vero
+## 19. Come sappiamo che è vero
 *Che cosa rende una conoscenza affidabile, e quando la scienza cambia idea?*
 
 - ✅ **Hume e il problema dell'induzione** — Perché sei sicuro che domani il sole sorgerà?

@@ -21,6 +21,7 @@ import * as O16 from './ondata16'
 import * as O17 from './ondata17'
 import * as O18 from './ondata18'
 import * as O19 from './ondata19'
+import * as O20 from './ondata20'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -238,6 +239,18 @@ export const VIS = {
   'arendt-male': vis(O19.Arendt),
   'industria-culturale': vis(O19.IndustriaCulturale),
   'mill-liberta': vis(O19.MillLiberta),
+  'bioetica': vis(O20.Bioetica),
+  'etica-ricerca': vis(O20.EticaRicerca),
+  'etica-animali': vis(O20.EticaAnimali),
+  'etica-ambientale': vis(O20.EticaAmbientale),
+  'etica-cura': vis(O20.EticaCura),
+  'kohlberg': vis(O20.Kohlberg),
+  'altruismo-efficace': vis(O20.AltruismoEfficace),
+  'etica-ia': vis(O20.EticaIA),
+  'capacita': vis(O20.Capacita),
+  'diritti-umani': vis(O20.DirittiUmani),
+  'beni-comuni': vis(O20.BeniComuni),
+  'disobbedienza-civile': vis(O20.Disobbedienza),
 }
 
 export function Visual ({ k, mode }) {

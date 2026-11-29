@@ -66,4 +66,8 @@ YEARS = {
     "rousseau-educazione": 1762, "hume-passioni": 1739, "hegel-riconoscimento": 1807, "nietzsche": 1882,
     "william-james": 1890, "fenomenologia": 1913, "merleau-ponty": 1945, "giochi-linguistici": 1953,
     "de-beauvoir": 1949, "arendt-male": 1963, "industria-culturale": 1947, "mill-liberta": 1859,
+    # ondata 20
+    "bioetica": 1979, "etica-ricerca": 1947, "etica-animali": 1975, "etica-ambientale": 1949, "etica-cura": 1982,
+    "kohlberg": 1958, "altruismo-efficace": 1972, "etica-ia": 2016, "capacita": 1979, "diritti-umani": 1948,
+    "beni-comuni": 1990, "disobbedienza-civile": 1849,
 }

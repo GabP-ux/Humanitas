@@ -2,7 +2,7 @@
 
 Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ = scheda scritta · numero = ondata in cui verrà scritta (prima le più importanti).
 
-**198 schede scritte su 198.**
+**210 schede scritte su 210.**
 
 ## 1. Orientarsi
 *Di che cosa si occupano queste discipline, e come fanno a sapere quello che sanno?*
@@ -14,6 +14,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Nasce la psicologia** — Il giorno in cui la mente entrò in laboratorio
 - ✅ **Nasce l'antropologia** — Da «selvaggi» e «civilizzati» a «vivere con le persone che studi»
 - ✅ **Il mito della caverna** — Prigionieri che scambiano le ombre per la realtà
+- ✅ **William James** — La coscienza non è una catena di anelli: è un fiume
 
 ## 2. Da dove veniamo
 *Come siamo diventati la specie che parla, collabora e crea culture?*
@@ -51,6 +52,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Cartesio: penso, dunque sono** — Dubitare di tutto per trovare una sola certezza
 - ✅ **L'anima come forma del corpo** — Se l'occhio fosse un animale, la vista sarebbe la sua anima
 - ✅ **L'uomo volante di Avicenna** — Sospeso nel vuoto, senza sentire nulla: sapresti ancora di esistere?
+- ✅ **Il corpo vissuto** — Per un cieco, il bastone smette di essere un oggetto e diventa una mano
 
 ## 4. Come impariamo
 *Che cosa cambia in noi quando impariamo qualcosa, e che ruolo hanno l'ambiente e gli altri?*
@@ -101,6 +103,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Significante e significato** — Perché «albero» si dice così? Per nessuna ragione, ed è proprio questo il punto
 - ✅ **Oralità e scrittura** — Scrivere non è solo registrare il pensiero: lo cambia
 - ✅ **Lingue in pericolo** — Quando muore l'ultimo parlante, che cosa si perde?
+- ✅ **I giochi linguistici** — Che cosa hanno in comune tutti i giochi? Forse niente
 
 ## 7. Come cresciamo
 *Come cambiano il pensiero e i legami dall'infanzia all'età adulta, e quanto dipende dalla cultura?*
@@ -111,6 +114,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La teoria della mente** — Capire che gli altri possono credere cose diverse da ciò che sappiamo noi
 - ✅ **Crescere in culture diverse** — Quello che sembra «normale» con i bambini è solo uno dei modi possibili
 - ✅ **Le fasi della vita** — Si cresce per tutta la vita, una crisi alla volta
+- ✅ **Rousseau e l'educazione** — Il bambino non è un adulto in piccolo
 
 ## 8. Emozioni e motivazione
 *Che cosa sono le emozioni, che cosa ci spinge ad agire, e quanto è universale?*
@@ -129,6 +133,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La psicologia positiva** — Studiare non solo ciò che va male, ma ciò che fa stare bene
 - ✅ **L'amore** — Intimità, passione, impegno: quanti tipi di amore ci sono?
 - ✅ **Il test del marshmallow** — Un marshmallow subito o due se aspetti: che cosa dice del tuo futuro?
+- ✅ **La ragione e le passioni** — «La ragione è, e deve solo essere, schiava delle passioni»
 
 ## 9. Noi e gli altri
 *Quanto il comportamento dipende dalla situazione, dal gruppo e da chi consideriamo «dei nostri»?*
@@ -150,6 +155,8 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Perché aiutiamo** — «Darei la vita per due fratelli o otto cugini»
 - ✅ **L'aggressività** — Siamo più violenti dei nostri antenati? Per molti aspetti, molto meno
 - ✅ **Il capro espiatorio** — Desideriamo ciò che desiderano gli altri, e questo genera rivalità
+- ✅ **Servo e padrone** — Diventiamo noi stessi solo se qualcuno ci riconosce
+- ✅ **La banalità del male** — Si aspettava un mostro. Trovò un funzionario
 
 ## 10. Che cos'è una cultura
 *Che cosa impariamo vivendo in una società, e quanto cambia il modo stesso di pensare?*
@@ -170,6 +177,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Il corpo come superficie sociale** — Ötzi, l'uomo del Similaun, aveva più di 60 tatuaggi 5300 anni fa
 - ✅ **Quattro modi di abitare il mondo** — E se la distinzione tra natura e cultura fosse solo una delle possibilità?
 - ✅ **La musica** — Una ninna nanna di un popolo lontano si riconosce anche senza capirne le parole?
+- ✅ **Simone de Beauvoir** — «Donna non si nasce, lo si diventa»
 
 ## 11. Scambio, parentela e potere
 *Che cosa tiene insieme una società: famiglia, scambi, regole, autorità?*
@@ -188,6 +196,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Lavoro e tempo** — Prima dell'orologio, si lavorava «finché il lavoro era fatto»
 - ✅ **Marx e l'alienazione** — Quando il lavoro rende estranei a ciò che si produce, e a se stessi
 - ✅ **Foucault e la disciplina** — Dal supplizio in piazza all'orario della prigione: come cambia il modo di punire
+- ✅ **Mill e la libertà** — Su se stesso, sul proprio corpo e la propria mente, l'individuo è sovrano
 
 ## 12. Rito, sacro e magia
 *Perché tutte le società hanno riti, cose sacre e spiegazioni del destino?*
@@ -235,6 +244,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **Libero arbitrio e determinismo** — Se ogni azione ha una causa, sei ancora libero?
 - ✅ **L'esistenzialismo** — «L'esistenza precede l'essenza»: prima ci siamo, poi decidiamo chi essere
 - ✅ **Le tre parti dell'anima** — Un auriga e due cavalli che tirano in direzioni opposte
+- ✅ **Nietzsche** — «Dio è morto»: e adesso, da dove vengono i valori?
 
 ## 16. Disagio psichico e cura
 *Che cos'è un disturbo mentale, come si cura, e quanto conta la cultura?*
@@ -262,6 +272,7 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La città** — In città siamo più liberi e più soli? Simmel lo chiedeva già nel 1903
 - ✅ **Lo sviluppo** — Un progetto per far crescere l'agricoltura finì per rafforzare lo Stato
 - ✅ **L'Antropocene** — Quando l'umanità diventa una forza geologica
+- ✅ **L'industria culturale** — Film, canzoni e programmi prodotti in serie, come automobili
 
 ## 18. Come sappiamo che è vero
 *Che cosa rende una conoscenza affidabile, e quando la scienza cambia idea?*
@@ -273,3 +284,4 @@ Generata da `tools/build_data.py` a partire da `tools/content/percorso.py`. ✅ 
 - ✅ **La logica di Aristotele** — Se tutti gli uomini sono mortali e Socrate è un uomo…
 - ✅ **La rivoluzione copernicana di Kant** — Non è la mente che si adatta agli oggetti: sono gli oggetti che si adattano alla mente
 - ✅ **Il rasoio di Ockham** — Tra due spiegazioni, prova prima quella che richiede meno ipotesi
+- ✅ **La fenomenologia** — «Tornare alle cose stesse»: descrivere l'esperienza così come si presenta

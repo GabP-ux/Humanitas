@@ -20,6 +20,7 @@ import * as O15 from './ondata15'
 import * as O16 from './ondata16'
 import * as O17 from './ondata17'
 import * as O18 from './ondata18'
+import * as O19 from './ondata19'
 
 const vis = (C, interactive = true) => ({ C, interactive })
 
@@ -225,6 +226,18 @@ export const VIS = {
   'confucio': vis(O18.Confucio),
   'buddhismo-se': vis(O18.BuddhismoSe),
   'taoismo': vis(O18.Taoismo),
+  'rousseau-educazione': vis(O19.Rousseau),
+  'hume-passioni': vis(O19.HumePassioni),
+  'hegel-riconoscimento': vis(O19.Hegel),
+  'nietzsche': vis(O19.Nietzsche),
+  'william-james': vis(O19.WilliamJames),
+  'fenomenologia': vis(O19.Fenomenologia),
+  'merleau-ponty': vis(O19.MerleauPonty),
+  'giochi-linguistici': vis(O19.GiochiLinguistici),
+  'de-beauvoir': vis(O19.DeBeauvoir),
+  'arendt-male': vis(O19.Arendt),
+  'industria-culturale': vis(O19.IndustriaCulturale),
+  'mill-liberta': vis(O19.MillLiberta),
 }
 
 export function Visual ({ k, mode }) {

@@ -62,4 +62,8 @@ YEARS = {
     "presocratici": -585, "sofisti": -440, "platone-anima": -370, "aristotele-anima": -350, "epicuro": -306,
     "scetticismo": -320, "agostino-tempo": 398, "avicenna-uomo-volante": 1027, "rasoio-ockham": 1323,
     "confucio": -500, "buddhismo-se": -450, "taoismo": -400,
+    # ondata 19
+    "rousseau-educazione": 1762, "hume-passioni": 1739, "hegel-riconoscimento": 1807, "nietzsche": 1882,
+    "william-james": 1890, "fenomenologia": 1913, "merleau-ponty": 1945, "giochi-linguistici": 1953,
+    "de-beauvoir": 1949, "arendt-male": 1963, "industria-culturale": 1947, "mill-liberta": 1859,
 }
